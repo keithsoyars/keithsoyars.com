@@ -87,7 +87,7 @@ Leave the block out entirely when there is no recording. Never show a player wit
 
 Site copy comes from the approved Phase 2 copy. Book links:
 
-- *Stop Re-Explaining Yourself to AI*: Kindle https://www.amazon.com/Stop-Re-Explaining-Yourself-Templates-Check-Ins-ebook/dp/B0HW9ZPYKX · Paperback https://www.amazon.com/dp/B0HWYYK13Z
-- *A Shadow Beside You* (Poetry): Kindle https://www.amazon.com/dp/B0HVKPSQTY · Paperback https://www.amazon.com/dp/B0HWZL9J4Q
+- *Stop Re-Explaining Yourself to AI*: https://www.amazon.com/dp/B0HW9ZPYKX
+- *A Shadow Beside You* (Poetry): https://www.amazon.com/dp/B0HVKPSQTY
 - Amazon Author page: https://www.amazon.com/stores/author/B0HW2MSX62
 - X: https://x.com/Keithmmb
