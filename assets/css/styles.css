@@ -1,0 +1,301 @@
+/* keithsoyars.com — Hybrid literary design (Paper / Day / Night) */
+
+@font-face { font-family: "Fraunces"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("/assets/fonts/fraunces-normal.woff2") format("woff2"); }
+@font-face { font-family: "Fraunces"; font-style: italic; font-weight: 400 700; font-display: swap; src: url("/assets/fonts/fraunces-italic.woff2") format("woff2"); }
+@font-face { font-family: "Source Serif 4"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("/assets/fonts/source-serif-4-normal.woff2") format("woff2"); }
+@font-face { font-family: "Source Serif 4"; font-style: italic; font-weight: 400 700; font-display: swap; src: url("/assets/fonts/source-serif-4-italic.woff2") format("woff2"); }
+
+/* ---------- Themes ---------- */
+:root,
+:root[data-theme="paper"] {
+  --bg: #FBF7EF;
+  --ink: #1C1B18;
+  --muted: #6A645B;
+  --accent: #7A2E2A;
+  --rule: #E5DCCB;
+  --panel: #F4EEE1;
+  --field: #FFFEFB;
+  --field-border: #857C6E;
+  --on-ink: #FBF7EF;
+  color-scheme: light;
+}
+:root[data-theme="day"] {
+  --bg: #FFFFFF;
+  --ink: #1A1A1A;
+  --muted: #5F5F5F;
+  --accent: #7A2E2A;
+  --rule: #E6E6E6;
+  --panel: #F6F6F6;
+  --field: #FFFFFF;
+  --field-border: #857C6E;
+  --on-ink: #FFFFFF;
+  color-scheme: light;
+}
+:root[data-theme="night"] {
+  --bg: #161513;
+  --ink: #EAE5DB;
+  --muted: #B0AAA0;
+  --accent: #D9A19A;
+  --rule: #2E2C28;
+  --panel: #1F1D1A;
+  --field: #1F1D1A;
+  --field-border: #7C756A;
+  --on-ink: #161513;
+  color-scheme: dark;
+}
+
+/* Essay text size steps (essays only; set by A− / A+) */
+:root { --essay-size: 19.5px; }
+:root[data-size="0"] { --essay-size: 17px; }
+:root[data-size="1"] { --essay-size: 18.25px; }
+:root[data-size="2"] { --essay-size: 19.5px; }
+:root[data-size="3"] { --essay-size: 20.75px; }
+:root[data-size="4"] { --essay-size: 22px; }
+
+/* ---------- Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; background: var(--bg); }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Source Serif 4", "Iowan Old Style", Georgia, "Times New Roman", serif;
+  font-size: 19px;
+  line-height: 1.64;
+  font-optical-sizing: auto;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
+.skip-link {
+  position: absolute; left: 12px; top: -80px; z-index: 10;
+  background: var(--ink); color: var(--on-ink); padding: 10px 16px; min-height: 44px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px;
+  text-decoration: none; border-radius: 4px;
+}
+.skip-link:focus { top: 10px; }
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.ui { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+.label {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 12px; letter-spacing: 1.6px; text-transform: uppercase; color: var(--muted);
+}
+
+/* ---------- Header ---------- */
+.site-header { max-width: 1040px; margin: 0 auto; padding: 26px 24px 0; }
+.header-inner {
+  display: flex; align-items: center; justify-content: space-between; gap: 4px 20px; flex-wrap: wrap;
+  padding-bottom: 8px; border-bottom: 1px solid var(--rule);
+}
+.brand {
+  font-family: "Fraunces", "Iowan Old Style", Palatino, Georgia, serif; font-weight: 600;
+  font-size: 28px; line-height: 1.1; letter-spacing: -0.3px; color: var(--ink); text-decoration: none;
+  display: inline-flex; align-items: center; min-height: 44px;
+}
+.header-tools { display: flex; align-items: center; gap: 4px 18px; flex-wrap: wrap; }
+.site-nav { display: flex; align-items: center; gap: 2px; }
+.site-nav a {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; padding: 0 10px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 14.5px;
+  color: var(--ink); text-decoration: none;
+}
+.site-nav a:hover { color: var(--accent); }
+.site-nav a[aria-current="page"] { color: var(--accent); text-decoration: underline; text-underline-offset: 6px; }
+
+/* Theme toggle: one compact button that cycles Paper → Day → Night */
+.theme-toggle {
+  display: inline-flex; align-items: center; gap: 7px; min-height: 44px; min-width: 44px; padding: 0 11px;
+  border: 1px solid var(--rule); border-radius: 999px; background: transparent; color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13.5px; cursor: pointer;
+}
+.theme-toggle:hover { border-color: var(--field-border); }
+.theme-toggle .theme-dot { width: 13px; height: 13px; border-radius: 50%; border: 1.5px solid currentColor; background: transparent; }
+:root[data-theme="day"] .theme-toggle .theme-dot { background: currentColor; }
+:root[data-theme="night"] .theme-toggle .theme-dot { background: linear-gradient(90deg, currentColor 50%, transparent 50%); }
+.theme-toggle[hidden] { display: none; }
+
+/* ---------- Layout ---------- */
+.wrap { max-width: 660px; margin: 0 auto; padding: 44px 24px 0; }
+.wrap-essay { max-width: 680px; }
+main:focus { outline: none; }
+
+h1, h2, h3 { font-family: "Fraunces", "Iowan Old Style", Palatino, Georgia, serif; font-weight: 600; color: var(--ink); }
+.page-title { font-size: 38px; line-height: 1.12; margin: 0 0 8px; letter-spacing: -0.3px; }
+.page-dek { font-style: italic; color: var(--muted); font-size: 17px; margin: 0 0 22px; }
+
+/* ---------- Home ---------- */
+.intro { font-size: 20px; line-height: 1.6; margin: 0 0 38px; }
+.feature { margin-top: 8px; }
+.feature h2 { font-size: 34px; line-height: 1.15; margin: 10px 0 10px; letter-spacing: -0.3px; }
+.feature h2 a { color: var(--ink); text-decoration: none; }
+.feature h2 a:hover { text-decoration: underline; }
+.feature .excerpt { font-size: 18.5px; line-height: 1.58; margin: 0; }
+.feature .meta { color: var(--muted); font-size: 15px; font-style: italic; margin: 8px 0 0; }
+.read-link {
+  display: inline-flex; align-items: center; min-height: 44px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 14.5px;
+  color: var(--accent); text-decoration: none;
+}
+.read-link:hover { text-decoration: underline; }
+.more-note { font-style: italic; color: var(--muted); font-size: 16px; margin: 22px 0 0; }
+.section { margin-top: 44px; }
+.section > .label { margin-bottom: 14px; }
+
+/* ---------- Books ---------- */
+.book-list { display: grid; gap: 26px; }
+.book {
+  display: grid; grid-template-columns: 92px 1fr; gap: 18px; align-items: start;
+}
+.book-cover { display: block; border-radius: 2px; box-shadow: 0 1px 3px rgba(0,0,0,.18), 0 0 0 1px var(--rule); overflow: hidden; }
+.book-cover img { width: 100%; height: auto; }
+.book-title { font-family: "Fraunces", "Iowan Old Style", Palatino, Georgia, serif; font-weight: 600; font-size: 19px; line-height: 1.22; margin: 0; }
+.book-title a { color: var(--ink); text-decoration: none; }
+.book-tag { margin: 4px 0 0; }
+.book-line { font-style: italic; color: var(--muted); font-size: 15.5px; line-height: 1.45; margin: 6px 0 0; }
+.book-links { display: flex; flex-wrap: wrap; gap: 0 18px; margin-top: 2px; }
+.book-links a {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 14px; color: var(--accent);
+}
+
+.book-full { display: grid; grid-template-columns: 150px 1fr; gap: 30px; align-items: start; border-top: 1px solid var(--rule); padding: 28px 0; }
+.book-full .book-title { font-size: 27px; line-height: 1.15; }
+.book-sub { color: var(--muted); font-size: 16px; line-height: 1.4; margin: 6px 0 0; font-style: italic; }
+.book-full .book-line { font-style: normal; color: var(--ink); font-size: 17.5px; line-height: 1.55; margin-top: 12px; }
+.formats { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13.5px; color: var(--muted); margin-top: 8px; }
+
+.companion { border-top: 1px solid var(--rule); padding: 28px 0 4px; }
+.companion h2 { font-size: 26px; margin: 0 0 10px; }
+.companion p { margin: 0 0 8px; }
+
+/* ---------- Essay ---------- */
+.essay-head { margin-top: 6px; display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 12px; }
+.essay-head > .label { grid-column: 1; grid-row: 1; margin: 0; }
+.essay-title { grid-column: 1 / -1; grid-row: 2; }
+.essay-meta { display: contents; }
+.essay-meta .byline { grid-column: 1 / -1; grid-row: 3; margin: 0 0 22px; }
+.essay-head .size-controls { grid-column: 2; grid-row: 1; justify-self: end; }
+.essay-head .label { color: var(--accent); }
+.essay-title { font-size: 42px; line-height: 1.1; letter-spacing: -0.4px; margin: 8px 0 8px; }
+.essay-meta .byline { color: var(--muted); font-style: italic; font-size: 16px; }
+.size-controls { display: inline-flex; align-items: center; gap: 4px; font-style: normal; }
+.size-controls[hidden] { display: none; }
+.size-controls button {
+  min-width: 44px; min-height: 44px; padding: 0 8px; border: 1px solid var(--rule); border-radius: 6px;
+  background: transparent; color: var(--ink); cursor: pointer;
+  font-family: "Source Serif 4", Georgia, serif; line-height: 1;
+}
+.size-controls button[data-size-step="-1"] { font-size: 14px; }
+.size-controls button[data-size-step="1"] { font-size: 19px; }
+.size-controls button:hover { border-color: var(--field-border); }
+.size-controls button:disabled { opacity: .4; cursor: default; }
+
+.essay-body { font-size: var(--essay-size); line-height: 1.64; }
+.essay-body p { margin: 0 0 1em; }
+.essay-body h2 { font-size: calc(var(--essay-size) * 1.32); line-height: 1.25; margin: 2em 0 .7em; letter-spacing: -0.2px; }
+.essay-end { font-style: italic; color: var(--muted); }
+
+/* Optional audio: rendered only when an essay supplies a real recording */
+.essay-audio { margin: 0 0 26px; padding: 12px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.essay-audio .label { display: block; margin-bottom: 8px; }
+.essay-audio audio { width: 100%; min-height: 44px; }
+
+.essay-books { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--rule); }
+.essay-books > .label { margin-bottom: 14px; }
+
+/* ---------- Archive ---------- */
+.essay-list { list-style: none; padding: 0; margin: 10px 0 0; }
+.essay-list li { border-top: 1px solid var(--rule); padding: 22px 0; }
+.essay-list h2 { font-size: 26px; line-height: 1.2; margin: 0 0 6px; }
+.essay-list h2 a { color: var(--ink); text-decoration: none; }
+.essay-list h2 a:hover { text-decoration: underline; }
+.essay-list .meta { color: var(--muted); font-style: italic; font-size: 15px; margin: 0 0 6px; }
+.essay-list p.excerpt { margin: 0; font-size: 17.5px; }
+
+/* ---------- About ---------- */
+.prose p { margin: 0 0 1em; font-size: 19.5px; }
+.prose ul { padding-left: 1.2em; margin: 0 0 1em; }
+.prose li { margin: 0 0 .3em; }
+.link-row { display: flex; flex-wrap: wrap; gap: 0 22px; }
+
+/* ---------- Signup ---------- */
+.signup { margin-top: 40px; padding-top: 22px; border-top: 1px solid var(--rule); }
+.signup h2 { font-size: 23px; margin: 0 0 6px; line-height: 1.2; }
+.signup .signup-line { font-size: 17px; line-height: 1.5; margin: 0 0 14px; }
+.signup form { display: flex; gap: 8px; flex-wrap: wrap; max-width: 500px; }
+.signup label { flex-basis: 100%; }
+.signup input[type="email"] {
+  flex: 1 1 220px; min-height: 48px; padding: 10px 14px;
+  border: 1.5px solid var(--field-border); border-radius: 4px; background: var(--field); color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 16px;
+}
+.signup input[type="email"]::placeholder { color: var(--muted); opacity: 1; }
+.signup input[type="email"]:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-color: var(--accent); }
+.signup button {
+  min-height: 48px; min-width: 44px; padding: 10px 20px; border: 1.5px solid var(--ink); border-radius: 4px;
+  background: var(--ink); color: var(--on-ink); cursor: pointer;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15.5px;
+}
+.signup button:hover { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+.signup .signup-note { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; color: var(--muted); margin: 8px 0 0; }
+
+/* ---------- 404 ---------- */
+.notfound-links { display: flex; flex-wrap: wrap; gap: 0 22px; margin-top: 10px; }
+.notfound-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 18px; }
+
+/* ---------- Footer ---------- */
+.site-footer {
+  max-width: 960px; margin: 56px auto 0; padding: 6px 24px 28px; border-top: 1px solid var(--rule);
+  text-align: center; color: var(--muted);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13.5px;
+}
+.site-footer nav { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0 4px; }
+.site-footer a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 8px; color: var(--muted); text-decoration: none; }
+.site-footer a:hover { color: var(--accent); text-decoration: underline; }
+.site-footer .sep { color: var(--rule); }
+.site-footer .copy { margin: 0; }
+
+/* ---------- Mobile ---------- */
+@media (max-width: 640px) {
+  body { font-size: 18px; }
+  .site-header { padding: 12px 18px 0; }
+  .brand { font-size: 24px; }
+  .header-tools { gap: 2px 8px; }
+  .site-nav a { padding: 0 8px; font-size: 14px; }
+  .wrap { padding: 26px 18px 0; }
+  .intro { font-size: 18.5px; margin-bottom: 30px; }
+  .page-title { font-size: 31px; }
+  .feature h2 { font-size: 28px; }
+  .feature .excerpt { font-size: 17.5px; }
+  .essay-title { font-size: 31px; }
+  .essay-head { margin-top: 0; }
+  .essay-meta .byline { margin-bottom: 14px; }
+  .essay-meta .byline { font-size: 15px; }
+  :root { --essay-size: 18.5px; }
+  :root[data-size="0"] { --essay-size: 16px; }
+  :root[data-size="1"] { --essay-size: 17.25px; }
+  :root[data-size="2"] { --essay-size: 18.5px; }
+  :root[data-size="3"] { --essay-size: 19.75px; }
+  :root[data-size="4"] { --essay-size: 21px; }
+  .book { grid-template-columns: 76px 1fr; gap: 14px; }
+  .book-full { grid-template-columns: 100px 1fr; gap: 16px; }
+  .book-full .book-title { font-size: 21px; }
+  .book-full .book-line { font-size: 16.5px; }
+  .prose p { font-size: 18.5px; }
+  .section { margin-top: 36px; }
+}
+@media (max-width: 430px) {
+  .header-inner { row-gap: 0; }
+  .header-tools { width: 100%; justify-content: space-between; }
+  .site-nav { margin-left: -8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body { transition: none; }
+}
+@media print {
+  .site-header .header-tools, .size-controls, .signup, .skip-link { display: none !important; }
+  body { background: #fff; color: #000; }
+}
