@@ -1,0 +1,2198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>(function(){var d=document.documentElement;try{var t=localStorage.getItem('ks-theme');if(t!=='paper'&&t!=='day'&&t!=='night'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'night':'paper';}d.setAttribute('data-theme',t);if(d.hasAttribute('data-essay')){var s=parseInt(localStorage.getItem('ks-essay-size'),10);if(s>=0&&s<=4){d.setAttribute('data-size',String(s));}}}catch(e){d.setAttribute('data-theme','paper');}})();</script>
+  <title>The Reader's Companion — Keith Soyars</title>
+  <meta name="description" content="The Reader's Companion: plain-text templates, checklists, editing tests, prompts, and maps for Stop Re-Explaining Yourself to AI.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://keithsoyars.com/readers-companion/">
+  <meta name="author" content="Keith Soyars">
+  <meta name="theme-color" content="#FBF7EF">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/source-serif-4-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/fraunces-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="alternate" type="application/rss+xml" title="Keith Soyars — Essays" href="/rss.xml">
+  <meta property="og:site_name" content="Keith Soyars">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="The Reader&#x27;s Companion — Keith Soyars">
+  <meta property="og:description" content="The Reader's Companion: plain-text templates, checklists, editing tests, prompts, and maps for Stop Re-Explaining Yourself to AI.">
+  <meta property="og:url" content="https://keithsoyars.com/readers-companion/">
+  <meta property="og:image" content="https://keithsoyars.com/assets/images/og-default.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Keith Soyars — Essays on reading, human nature, and the ideas that shape how we see, with his two book covers">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@Keithmmb">
+  <meta name="twitter:creator" content="@Keithmmb">
+  <meta name="twitter:title" content="The Reader&#x27;s Companion — Keith Soyars">
+  <meta name="twitter:description" content="The Reader's Companion: plain-text templates, checklists, editing tests, prompts, and maps for Stop Re-Explaining Yourself to AI.">
+  <meta name="twitter:image" content="https://keithsoyars.com/assets/images/og-default.jpg">
+  <script src="/assets/js/site.js" defer></script>
+
+  <style>
+  /* Reader's Companion page only. Uses the site's theme variables, so Paper / Day / Night all apply. */
+  .rc-head { margin-bottom: 8px; }
+  .rc-head .label { margin: 0 0 8px; }
+  .rc-sub { color: var(--ink); }
+  .rc-dek { font-size: 18.5px; line-height: 1.5; margin: 10px 0 20px; max-width: 40em; }
+  .rc-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin: 0 0 8px; }
+  .rc-download {
+    display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 10px 20px;
+    border: 1.5px solid var(--ink); border-radius: 4px; background: var(--ink); color: var(--on-ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 600;
+    text-decoration: none; text-align: center;
+  }
+  .rc-download:hover { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+  .rc-note { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 14px; color: var(--muted); margin: 6px 0 0; }
+  .rc-toc { margin: 30px 0 10px; padding: 16px 18px; background: var(--panel); border: 1px solid var(--rule); border-radius: 6px; }
+  .rc-toc .label { margin: 0 0 4px; }
+  .rc-toc ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0 20px; }
+  .rc-toc a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; font-size: 17px; }
+  .rc-section { margin-top: 34px; scroll-margin-top: 16px; }
+  .rc-section > h2 { font-family: "Fraunces", "Iowan Old Style", Palatino, Georgia, serif; font-weight: 600; font-size: 26px; line-height: 1.2; margin: 0 0 6px; }
+  .rc-section > p { margin: 0 0 12px; font-size: 17px; color: var(--muted); }
+  .rc-file { border: 1px solid var(--rule); border-radius: 6px; background: var(--panel); margin: 0 0 10px; scroll-margin-top: 16px; }
+  .rc-file > summary {
+    display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 8px 16px; cursor: pointer;
+    list-style: none; border-radius: 6px;
+  }
+  .rc-file > summary::-webkit-details-marker { display: none; }
+  .rc-file > summary::before { content: "+"; flex: 0 0 auto; width: 22px; text-align: center; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 22px; line-height: 1; color: var(--accent); }
+  .rc-file[open] > summary::before { content: "\2212"; }
+  .rc-file > summary:hover .rc-file-title { text-decoration: underline; }
+  .rc-sum-text { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+  .rc-file-title { font-family: "Source Serif 4", Georgia, serif; font-weight: 600; font-size: 18.5px; line-height: 1.3; margin: 0; color: var(--ink); }
+  .rc-file-meta { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; color: var(--muted); overflow-wrap: anywhere; }
+  .rc-file-meta code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; }
+  .rc-file-body { padding: 0 12px 12px; }
+  .rc-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin: 0 0 8px; }
+  .rc-copy {
+    min-height: 44px; min-width: 88px; padding: 8px 18px; border: 1.5px solid var(--ink); border-radius: 4px;
+    background: var(--field); color: var(--ink); cursor: pointer;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; font-weight: 600;
+  }
+  .rc-copy:hover { background: var(--ink); color: var(--on-ink); }
+  .rc-tools .rc-sub { font-size: 15.5px; font-style: italic; color: var(--muted); }
+  .rc-text {
+    margin: 0; padding: 14px 16px; background: var(--field); color: var(--ink); border: 1px solid var(--rule); border-radius: 4px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 14.5px; line-height: 1.5;
+    white-space: pre; overflow-x: auto; tab-size: 4; -webkit-overflow-scrolling: touch;
+  }
+  .rc-text:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .rc-status { position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%); z-index: 20;
+    background: var(--ink); color: var(--on-ink); padding: 10px 16px; border-radius: 4px; max-width: calc(100vw - 32px);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 15px; }
+  .rc-status:empty { display: none; }
+  @media (max-width: 640px) {
+    .rc-section > h2 { font-size: 23px; }
+    .rc-file > summary { padding: 8px 12px; gap: 8px; }
+    .rc-file-body { padding: 0 8px 8px; }
+    .rc-text { font-size: 13.5px; padding: 12px; }
+    .rc-download { width: 100%; }
+  }
+  @media print { .rc-copy, .rc-download, .rc-toc { display: none !important; } .rc-text { white-space: pre-wrap; } }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/">Keith Soyars</a>
+      <div class="header-tools">
+        <nav class="site-nav" aria-label="Main">
+          <a href="/essays/">Essays</a>
+          <a href="/books/">Books</a>
+          <a href="/about/">About</a>
+        </nav>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Color theme: Paper. Switch to Day." title="Color theme: Paper" hidden><span class="theme-dot" aria-hidden="true"></span><span data-theme-name>Paper</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="wrap">
+      <div class="rc-head">
+        <p class="label">For subscribers</p>
+        <h1 class="page-title">The Reader's Companion</h1>
+        <p class="rc-dek">Plain-text templates, checklists, editing tests, prompts, and maps for <em>Stop Re-Explaining Yourself to AI</em> (Second Edition).</p>
+        <div class="rc-actions">
+          <a class="rc-download" href="/assets/downloads/the-readers-companion.zip" download>Download all 23 plain-text files (.zip)</a>
+        </div>
+        <p class="rc-note">35 KB · 36,250 bytes. Or read and copy any file below.</p>
+      </div>
+
+      <nav class="rc-toc" aria-label="On this page">
+        <p class="label">Contents</p>
+        <ul>
+          <li><a href="#start-here">Start here</a></li>
+          <li><a href="#checklists">Checklists</a></li>
+          <li><a href="#editing-tests">Editing tests</a></li>
+          <li><a href="#prompts">Prompts</a></li>
+          <li><a href="#maps">Maps</a></li>
+          <li><a href="#experienced">For experienced users</a></li>
+          <li><a href="#templates">Starter Kit templates</a></li>
+          <li><a href="#examples">Filled examples</a></li>
+        </ul>
+      </nav>
+
+      <section class="rc-section" id="start-here" aria-labelledby="start-here-title">
+        <h2 id="start-here-title">Start here</h2>
+        <details class="rc-file" id="file-00-start-here-txt" open>
+          <summary><span class="rc-sum-text"><h3 class="rc-file-title">Start here: the 5-minute quick start</h3><span class="rc-file-meta"><code>00-START-HERE.txt</code> · 6.4 KB</span></span></summary>
+          <div class="rc-file-body">
+            <div class="rc-tools"><button class="rc-copy" type="button" data-copy="f01" aria-label="Copy Start here: the 5-minute quick start">Copy</button><span class="rc-sub">Open this one first.</span></div>
+            <pre class="rc-text" id="f01" tabindex="0" aria-label="Start here: the 5-minute quick start, plain text">THE READER&#x27;S COMPANION
+A free toolkit that goes with &quot;Stop Re-Explaining Yourself to AI&quot;
+by Keith Soyars
+
+Open this file first. Everything here is plain text. It works in
+ChatGPT, Claude, Grok, Gemini, your notes app, or a text file on
+your computer. Nothing to install, nothing to sign up for.
+
+You don&#x27;t need to have read the book to use this. If you have,
+the chapter and kit-item numbers tell you where each piece comes
+from. (They follow the Second Edition, with 16 chapters. The first
+edition, published as &quot;The Art of AI Orchestration,&quot; had 14
+chapters in a different order, so the numbers won&#x27;t match that
+one.)
+
+
+YOUR 5-MINUTE QUICK START
+-------------------------
+Pick a question you actually have this week. Something where the
+answer depends on your situation: a purchase, a plan, a form, a
+decision at work.
+
+Minute 1. Open a fresh chat in your usual assistant. Ask the
+          question the way you normally would. Keep the answer.
+
+Minutes 2-3. If you have an &quot;About me, for AI&quot; note (the ten lines
+          from the book&#x27;s &quot;Start here&quot;), copy it. If you don&#x27;t,
+          fill in the ten lines below. Short answers are fine,
+          and skipping lines is fine.
+
+          ABOUT ME, FOR AI
+          1. Where I live (state or region only):
+          2. Who&#x27;s in my household (roles only, no names or ages):
+          3. My work or daily rhythm, in one line:
+          4. How I like answers:
+          5. What I&#x27;m working on this season:
+          6. Something else I&#x27;m working on (if there is one):
+          7. Always needs my yes:
+          8. Already decided (please don&#x27;t suggest again):
+          9. Also already decided (if there is one):
+          10. Ask me first about:
+
+          Leave out passwords, account and ID numbers, detailed
+          health information, exact income, balances and debts,
+          and other people&#x27;s private details.
+
+          (The full version, with labels and dates, is
+          templates/01-about-me-for-ai.txt. Use it later.)
+
+Minute 4. Open a second fresh chat. Paste your note, then paste
+          this, then the same question, word for word:
+
+          [COPY FROM HERE]
+          This is some context about me. Use it where it
+          matters, and tell me if anything in it seems out
+          of date.
+
+          Answer my question below. For anything that
+          changes (rules, prices, deadlines), give the
+          source and the date. End with a short list of
+          what you couldn&#x27;t check, and what would change
+          your answer.
+          [COPY TO HERE]
+
+Minute 5. Put the two answers side by side and ask yourself:
+          - Which one needed less explaining from me?
+          - Which one told me where its facts came from, and what
+            it couldn&#x27;t check?
+          - Did the note make the answer narrower in a way I
+            didn&#x27;t want? (If so, that&#x27;s worth knowing too.)
+
+That&#x27;s the whole idea of the book in five minutes: stop paying
+the small daily tax of re-explaining yourself, and ask for answers
+that show their work.
+
+
+WHAT&#x27;S IN THIS FOLDER
+---------------------
+00-START-HERE.txt        This file.
+README.txt               The full list, and which chapter each
+                         piece goes with.
+templates/               14 copy-paste templates, the same 14 kit
+                         items as the Starter Kit at the back of
+                         the book, cleaned up for pasting.
+                         Plus two filled-in examples.
+02-CHECKLISTS.txt        Five short checklists:
+                         1. Before you paste (context check)
+                         2. Before you hand off a job
+                         3. Before you say yes
+                         4. 60-second memory check
+                         5. When it says &quot;nothing new&quot;
+03-EDITING-TESTS.txt     Five tests you run on an answer or draft:
+                         1. Voice and bloat test
+                         2. What&#x27;s missing test
+                         3. Source and date test
+                         4. Leading question test
+                         5. Prompt failure diagnostic
+04-PROMPTS.txt           12 prompts tied to real jobs in the book.
+05-MAPS.txt              Five maps of the system, drawn in plain
+                         text so they open anywhere.
+06-FOR-EXPERIENCED-USERS.txt
+                         Sharper notes for people who already use
+                         AI every day.
+
+
+WHERE TO GO NEXT
+----------------
+If you&#x27;re new to this:
+  Do the 5-minute start above. Then, when you have 20 minutes,
+  fill in templates/01, templates/03 and templates/06. Those three
+  plus the weekly review (templates/13) are the smallest system
+  that works (the book&#x27;s four-item starter path).
+
+If you use AI every day:
+  Start with 03-EDITING-TESTS.txt, test 5 (the prompt failure
+  diagnostic), and 06-FOR-EXPERIENCED-USERS.txt. Then run a
+  planted-flaw check (templates/10) on whatever checks your work.
+
+If you only ever use one thing:
+  Use checklist 3, &quot;Before you say yes,&quot; any time an assistant
+  wants to send, spend, post, sign up or delete something.
+
+
+HOW TO USE THE TEMPLATES
+------------------------
+- Copy, don&#x27;t retype. Paste a template into a place you own.
+- Anything in [square brackets] is a blank. Replace it, brackets
+  and all. &quot;( )&quot; is a box to tick: change it to &quot;(x)&quot;.
+- &quot;a / b / c&quot; means keep one and delete the others.
+- Lines that say ===== COPY FROM HERE ===== and
+  ===== COPY TO HERE ===== mark what to paste. Leave those two
+  lines out, or leave them in; either works.
+- On a phone, open the .txt files in your notes app or any text
+  viewer. If your phone won&#x27;t open the zip, a free file manager
+  app will, or open it on a computer.
+- Facts get a source and a date if they can change: a rule, a
+  price, a deadline, a plan.
+- Correct by adding. When something changes, add a dated line and
+  mark the old one &quot;replaced.&quot; Don&#x27;t erase it, unless you&#x27;re
+  removing something on purpose.
+
+Leave out, everywhere:
+  Passwords and anything that unlocks an account. Account and ID
+  numbers. Detailed health information. Exact income, balances and
+  debts. Other people&#x27;s private details. At work, treat customers&#x27;,
+  coworkers&#x27; and clients&#x27; details the same way, and follow your
+  employer&#x27;s rules before pasting work material into any assistant.
+
+A note on promises: these are forms for what only you know. They
+aren&#x27;t a promise that any assistant will do better with them.
+Chapter 13 of the book, and the fair-test plan (templates/12),
+show how to test any piece of it for yourself.
+
+
+Keith Soyars
+keithsoyars.com
+</pre>
+          </div>
+        </details>
+        <details class="rc-file" id="file-readme-txt">
+          <summary><span class="rc-sum-text"><h3 class="rc-file-title">README: the full list of files</h3><span class="rc-file-meta"><code>README.txt</code> · 3.5 KB</span></span></summary>
+          <div class="rc-file-body">
+            <div class="rc-tools"><button class="rc-copy" type="button" data-copy="f02" aria-label="Copy README: the full list of files">Copy</button><span class="rc-sub">Which chapter each piece goes with.</span></div>
+            <pre class="rc-text" id="f02" tabindex="0" aria-label="README: the full list of files, plain text">README
+The Reader&#x27;s Companion
+A free set of plain-text templates, checklists and editing tests
+that go with &quot;Stop Re-Explaining Yourself to AI&quot; by Keith Soyars.
+
+New here? Open 00-START-HERE.txt first.
+
+
+FILES
+-----
+00-START-HERE.txt     Where to start, and a 5-minute first win.
+
+templates/
+  01-about-me-for-ai.txt          Kit item 1.  Start here, Ch 2
+  02-memory-entry-card.txt        Kit item 2.  Ch 3
+  03-job-brief.txt                Kit item 3.  Ch 4
+  04-done-and-checked-report.txt  Kit item 4.  Ch 4, 11
+  05-job-picker.txt               Kit item 5.  Ch 5
+  06-approval-rules-sheet.txt     Kit item 6.  Ch 6
+  07-authority-map.txt            Kit item 7.  Ch 7
+  08-quiet-watcher-card.txt       Kit item 8.  Ch 8, 9
+  09-helper-job-card.txt          Kit item 9.  Ch 10
+  10-planted-flaw-check.txt       Kit item 10. Ch 11
+  11-three-bills-cost-sheet.txt   Kit item 11. Ch 12
+  12-fair-test-plan.txt           Kit item 12. Ch 13
+  13-weekly-review.txt            Kit item 13. Ch 14
+  14-two-files-worth-keeping.txt  Kit item 14. Ch 15
+  example-about-me-for-ai-filled-in.txt   Invented example
+  example-job-brief-filled-in.txt         Invented example
+
+02-CHECKLISTS.txt
+  1. Before you paste (context check)
+  2. Before you hand off a job
+  3. Before you say yes
+  4. 60-second memory check
+  5. When it says &quot;nothing new&quot;
+
+03-EDITING-TESTS.txt
+  1. Voice and bloat test
+  2. What&#x27;s missing test
+  3. Source and date test
+  4. Leading question test
+  5. Prompt failure diagnostic
+
+04-PROMPTS.txt
+   1. Ask it once, properly          Start here, Ch 1
+   2. Brief a job                    Ch 4
+   3. Could-not-check list           Ch 1, 4
+   4. Second pair of eyes            Ch 4, 10, 11
+   5. Planted-flaw trial             Ch 11
+   6. Draft my About me note         Start here, Ch 2
+   7. Memory review                  Ch 2, 3, 14
+   8. Prove the zero                 Ch 8, 11
+   9. Approval packet                Ch 6, 7
+  10. Open question, not a leading one  Ch 4
+  11. Weekly review help             Ch 12, 14
+  12. Fair test with a plain baseline   Ch 1, 13
+
+05-MAPS.txt
+  1. Your system on one page         System map; Ch 1, 2, 6, 8, 14
+  2. The gate: what runs, what waits Ch 1, 6, 7
+  3. Memory you own                  Ch 2, 3, 15
+  4. From brief to done              Ch 4, 10, 11, 14
+  5. A fair test of your own idea    Ch 1, 13
+
+06-FOR-EXPERIENCED-USERS.txt
+  Twelve short notes on the sharper edges of the book&#x27;s ideas.
+
+
+HOW THIS RELATES TO THE BOOK
+----------------------------
+The templates are the fourteen kit items from the Starter Kit at
+the back of the book, in plain text you can copy and paste instead
+of retyping from the page. The checklists, editing tests, prompts
+and maps are made for this companion: they turn the book&#x27;s habits
+into things you can run in a minute or two.
+
+Chapter numbers follow the Second Edition (16 chapters). The first
+edition, published as &quot;The Art of AI Orchestration,&quot; had 14
+chapters; the ideas are the same but the numbers differ.
+
+
+THE SMALLEST SYSTEM THAT WORKS
+------------------------------
+If fourteen templates feel like a lot, start with four:
+  01 About me, for AI
+  03 Job brief
+  06 Approval rules sheet
+  13 Weekly review
+That&#x27;s the book&#x27;s four-item starter path. Add the others one at a
+time, when you have a reason to.
+
+
+PLAIN TEXT ON PURPOSE
+---------------------
+Plain text opens on any phone or computer, pastes cleanly into any
+assistant, and will still open years from now, whatever products
+you use. That&#x27;s the point of Chapter 15.
+
+
+Keith Soyars
+keithsoyars.com
+</pre>
+          </div>
+        </details>
+      </section>
+
+      <section class="rc-section" id="checklists" aria-labelledby="checklists-title">
+        <h2 id="checklists-title">Checklists</h2>
+        <details class="rc-file" id="file-02-checklists-txt">
+          <summary><span class="rc-sum-text"><h3 class="rc-file-title">Checklists</h3><span class="rc-file-meta"><code>02-CHECKLISTS.txt</code> · 4.9 KB</span></span></summary>
+          <div class="rc-file-body">
+            <div class="rc-tools"><button class="rc-copy" type="button" data-copy="f03" aria-label="Copy Checklists">Copy</button><span class="rc-sub">Five short checklists.</span></div>
+            <pre class="rc-text" id="f03" tabindex="0" aria-label="Checklists, plain text">CHECKLISTS
+The Reader&#x27;s Companion
+
+Five short checklists. Each takes a minute or two. Use them at the
+moment named in the title, not all at once.
+
+  1. Before you paste (context check)
+  2. Before you hand off a job
+  3. Before you say yes
+  4. 60-second memory check
+  5. When it says &quot;nothing new&quot;
+
+
+1. BEFORE YOU PASTE (CONTEXT CHECK)
+----------------------------------
+Run this before you paste your About me note, a document, an
+email thread, or anything else into an assistant.
+
+( ) Does this job actually need it? If the answer doesn&#x27;t depend
+    on it, leave it out.
+( ) Is every line still true? Look for &quot;as of&quot; dates that have
+    passed.
+( ) Is there anything in it I wouldn&#x27;t want kept? Passwords,
+    account or ID numbers, detailed health, exact money figures,
+    other people&#x27;s private details. Take them out.
+( ) If it&#x27;s someone else&#x27;s material (a client&#x27;s, a coworker&#x27;s, a
+    customer&#x27;s), am I allowed to paste it? Follow your employer&#x27;s
+    rules.
+( ) Am I pasting the whole file when a few lines would do? Paste
+    the few lines.
+( ) Does any line push toward an old answer? A line like &quot;I prefer
+    X&quot; can hide a better option. If the question is about X, ask
+    once without the note too.
+
+If you ticked every box, paste.
+
+
+2. BEFORE YOU HAND OFF A JOB
+----------------------------
+Run this on a filled-in job brief (template 03) before you paste
+it into a fresh chat.
+
+( ) Could I say what I want in one or two plain sentences, with an
+    example?
+( ) Did I run it through the job picker (template 05)? If checking
+    it would take longer than doing it, or the heart of it is my
+    decision, do it myself.
+( ) Does &quot;what you should know&quot; hold only what changes the answer?
+( ) Do the limits say what not to touch, spend, send, sign up for
+    or decide?
+( ) Does &quot;done&quot; say what I&#x27;ll be able to do with the result?
+( ) Does it ask for sources with links and dates, a could-not-check
+    list, and what would change the answer?
+( ) Does it say what to hand back, and in what shape?
+( ) Is there a stop rule? (If the same step fails twice, stop and
+    report.)
+( ) If the result will matter, who checks it? It shouldn&#x27;t be the
+    same chat that did the work. A fresh chat counts.
+
+Any empty box: fix it before you paste. A vague brief comes back
+as a vague answer, and then you&#x27;re doing the work twice.
+
+
+3. BEFORE YOU SAY YES
+---------------------
+Run this any time an assistant asks you to approve something:
+sending, spending, posting, signing up, agreeing to terms,
+deleting, or anything you can&#x27;t take back.
+
+( ) Could I take this back tomorrow? If not, it waits for my yes.
+( ) Am I looking at the exact thing? The exact text, the exact
+    recipient, the exact item and all-in total, the exact change.
+( ) Do I know what it gets me, and what it costs or commits me to?
+( ) Do I know what it couldn&#x27;t check?
+( ) Is the question a clear yes-or-no about this exact version?
+( ) Am I about to tap yes out of habit? If I haven&#x27;t read it, I
+    haven&#x27;t approved it.
+( ) Did someone or something else say it was already approved? A
+    relayed &quot;it was approved&quot; is a reason to ask, not a yes.
+
+Remember:
+- Silence is not a yes.
+- A question from me (&quot;should I...?&quot;) is not an instruction.
+- If anything changes after my yes, it asks again.
+
+If any box is empty, don&#x27;t approve yet. Ask for what&#x27;s missing.
+
+
+4. 60-SECOND MEMORY CHECK
+-------------------------
+Once a week, or whenever answers start feeling oddly narrow.
+Open your About me note and read it top to bottom.
+
+( ) Does every line that can change have an &quot;as of&quot; date?
+( ) Is any line out of date? The world moved, and the note didn&#x27;t.
+( ) Is any line a summary that drifted? Something you said once
+    got written down stronger than you meant it.
+( ) Is any line a label that hardened? A passing remark that now
+    reads like a permanent fact about you.
+( ) Is any guess written as a fact? Guesses stay labeled G until
+    you rewrite them in your own words.
+( ) Is there a line that keeps steering answers? Run one real task
+    with the note and once without. If the note hides a good
+    option, reword or date that line.
+( ) Is anything in it that shouldn&#x27;t be there? (See the &quot;leave
+    out&quot; list in 00-START-HERE.txt.)
+( ) Did I correct by adding a dated line, and mark the old one
+    &quot;replaced&quot;?
+
+Fix one line at most per check. Small, dated corrections beat a
+rewrite.
+
+
+5. WHEN IT SAYS &quot;NOTHING NEW&quot;
+-----------------------------
+Run this on any routine, watcher, or check that reports nothing.
+
+( ) Does the report say what it checked?
+( ) Does it say what it compared against (last run&#x27;s copy, a list,
+    a rule)?
+( ) Does it say when it checked?
+( ) Does it say what it couldn&#x27;t check?
+( ) Did it actually run? A missed run and a quiet run should never
+    look the same.
+
+If any of the first four is missing, the result is unknown, not
+&quot;nothing new.&quot; Ask for the proof line:
+
+&quot;Checked [what] on [date] at [time]. Compared against [what].
+Nothing met [what counts]. Couldn&#x27;t check: [ ].&quot;
+</pre>
+          </div>
+        </details>
+      </section>
+
+      <section class="rc-section" id="editing-tests" aria-labelledby="editing-tests-title">
+        <h2 id="editing-tests-title">Editing tests</h2>
+        <details class="rc-file" id="file-03-editing-tests-txt">
+          <summary><span class="rc-sum-text"><h3 class="rc-file-title">Editing tests</h3><span class="rc-file-meta"><code>03-EDITING-TESTS.txt</code> · 5.7 KB</span></span></summary>
+          <div class="rc-file-body">
+            <div class="rc-tools"><button class="rc-copy" type="button" data-copy="f04" aria-label="Copy Editing tests">Copy</button><span class="rc-sub">Five tests to run on an answer or draft.</span></div>
+            <pre class="rc-text" id="f04" tabindex="0" aria-label="Editing tests, plain text">EDITING TESTS
+The Reader&#x27;s Companion
+
+Five tests you run on an answer, a draft, or a prompt. Each one
+gives you a pass or a fix. Where a test uses a prompt, paste it
+into a fresh chat along with the text being tested, so the chat
+that wrote it isn&#x27;t grading its own work.
+
+
+1. VOICE AND BLOAT TEST
+-----------------------
+Use when: an assistant drafted something you&#x27;ll send or publish,
+and you want it to sound like you, not like an assistant.
+
+Read the draft once, out loud if you can, and mark:
+( ) Any sentence that says nothing you couldn&#x27;t delete. Cut it.
+( ) Any opening that warms up before saying the thing (&quot;I hope
+    this finds you well&quot;, &quot;In today&#x27;s fast-paced world&quot;). Cut it.
+( ) Words you wouldn&#x27;t say: &quot;delve&quot;, &quot;leverage&quot;, &quot;robust&quot;,
+    &quot;seamless&quot;, &quot;game-changer&quot;, &quot;unlock&quot;, &quot;elevate&quot;, &quot;navigate&quot;
+    (when nothing is being navigated). Replace with your word.
+( ) Exclamation marks you wouldn&#x27;t use. Most go.
+( ) Lists where a sentence would do, or three adjectives where
+    one would do.
+( ) A closing that repeats the opening. Cut it.
+( ) Anything that claims more than you know. Soften it or source
+    it.
+
+Then ask a fresh chat:
+
+===== COPY FROM HERE =====
+Below is a draft and a short sample of my own writing. Don&#x27;t
+rewrite the draft. List every place where the draft doesn&#x27;t sound
+like my sample: word choice, sentence length, tone, openings and
+closings. Quote each place. Then list every sentence that could be
+cut without losing anything I need to say.
+[draft]
+[sample of my own writing, a paragraph or two]
+===== COPY TO HERE =====
+
+Pass: you can read it aloud and it sounds like you, and nothing
+in it is padding.
+Fix: make the changes yourself, so the voice stays yours.
+
+
+2. WHAT&#x27;S MISSING TEST
+----------------------
+Use when: a summary or answer will drive a decision. Every
+sentence can be true and the decisive fact can still be missing.
+
+===== COPY FROM HERE =====
+You did not write this. Below is a summary and the source it came
+from.
+First, check each claim in the summary against the source. Say
+supported, partly supported or unsupported, and quote the line you
+relied on.
+Then ignore the summary&#x27;s claims. Read the source and tell me what
+a reader would need to know to make this decision that the summary
+left out. Start from: what would change this answer, and is it in
+the summary?
+Do not suggest improvements. Report only.
+[summary]
+[source]
+===== COPY TO HERE =====
+
+Pass: nothing missing that would change the decision.
+Fix: add the missing fact, with its source, before you decide.
+
+
+3. SOURCE AND DATE TEST
+-----------------------
+Use when: an answer depends on something that changes: a rule, a
+price, a deadline, a schedule, a product version.
+
+For each fact that matters, check:
+( ) Is there a source, with a link?
+( ) Is there a date: when the source says it applies, and when it
+    was read?
+( ) If two sources disagree, does the answer say so, and say which
+    version each one is?
+( ) Are facts the assistant inferred kept separate from facts it
+    confirmed by opening the source?
+
+If a fact has no source or no date, ask:
+
+===== COPY FROM HERE =====
+For your answer, list: (a) what you confirmed by opening the
+source, with link and date or version, (b) what you inferred but
+did not confirm, (c) what you could not check and why, (d)
+anything where two sources disagree. Keep each list short. If a
+list is empty, say what you did to be sure.
+===== COPY TO HERE =====
+
+Pass: every fact that matters has a source and a date, or is
+listed as unconfirmed.
+Fix: open the source yourself for anything that would cost you
+money, a deadline or trust.
+
+
+4. LEADING QUESTION TEST
+------------------------
+Use when: you catch yourself asking &quot;isn&#x27;t it true that...&quot;,
+&quot;confirm that...&quot;, or &quot;I&#x27;m right that..., right?&quot;
+
+A leading question tells the assistant the answer you expect, and
+assistants tend to agree.
+
+Rewrite it as an open question before you ask:
+
+  Leading: &quot;Isn&#x27;t the deadline for this March 15?&quot;
+  Open:    &quot;What is the deadline for this, and where does it say
+            so? Give the source and date.&quot;
+
+  Leading: &quot;Confirm that this plan covers dental.&quot;
+  Open:    &quot;What does this plan cover for dental, and what does it
+            exclude? Quote the page.&quot;
+
+Then compare the answer with what you expected, after it answers.
+
+Pass: your question could be answered either way.
+Fix: rewrite it so it doesn&#x27;t carry your guess.
+
+
+5. PROMPT FAILURE DIAGNOSTIC
+----------------------------
+Use when: an answer came back wrong, vague, too long, or not what
+you meant, and you&#x27;re about to try again.
+
+Don&#x27;t rewrite the prompt yet. Find which part failed. Most bad
+answers come from one of six places:
+
+( ) WHAT I WANT was unclear. The assistant solved a different
+    problem than the one I had.
+    Fix: say the problem in my own words and add an example of a
+    useful answer.
+( ) WHAT IT SHOULD KNOW was missing or stale. It didn&#x27;t know
+    something about my situation, or used an old line.
+    Fix: paste my About me note, or the few lines that matter,
+    and check their dates.
+( ) LIMITS were missing. It did something I didn&#x27;t want, or went
+    further than I asked.
+    Fix: say what not to touch, spend, send or decide, and when to
+    stop and ask.
+( ) DONE was undefined. It finished, but not in a form I can use.
+    Fix: say what I&#x27;ll be able to do with the result, and what to
+    hand back.
+( ) IT COULDN&#x27;T CHECK, and didn&#x27;t say so. The answer sounded sure
+    about something it couldn&#x27;t confirm.
+    Fix: ask for sources, dates and a could-not-check list
+    (editing test 3).
+( ) THE QUESTION LED. I told it the answer I expected.
+    Fix: ask an open question (editing test 4).
+
+If none of these fits, the task may be one to do yourself. Run it
+through the job picker (template 05).
+
+Change one thing at a time, and keep the version that worked.
+</pre>
+          </div>
+        </details>
+      </section>
+
+      <section class="rc-section" id="prompts" aria-labelledby="prompts-title">
+        <h2 id="prompts-title">Prompts</h2>
+        <details class="rc-file" id="file-04-prompts-txt">
+          <summary><span class="rc-sum-text"><h3 class="rc-file-title">Prompts</h3><span class="rc-file-meta"><code>04-PROMPTS.txt</code> · 8.1 KB</span></span></summary>
+          <div class="rc-file-body">
+            <div class="rc-tools"><button class="rc-copy" type="button" data-copy="f05" aria-label="Copy Prompts">Copy</button><span class="rc-sub">Twelve prompts tied to real jobs in the book.</span></div>
+            <pre class="rc-text" id="f05" tabindex="0" aria-label="Prompts, plain text">PROMPTS
+The Reader&#x27;s Companion
+
+Twelve prompts for real jobs from the book. Replace anything in
+[square brackets]. Each one says when to use it and where it comes
+from in the book. None of them asks the assistant to &quot;act as an
+expert.&quot; They ask for work you can check.
+
+
+1. ASK IT ONCE, PROPERLY
+Use when: the 5-minute quick start, or any question where the
+answer depends on your situation.
+From: Start here, and Chapter 1.
+===== COPY FROM HERE =====
+This is some context about me. Use it where it matters, and tell
+me if anything in it seems out of date.
+
+Answer my question below. For anything that changes (rules,
+prices, deadlines), give the source and the date. End with a short
+list of what you couldn&#x27;t check, and what would change your
+answer.
+
+My question: [your question]
+===== COPY TO HERE =====
+
+
+2. BRIEF A JOB
+Use when: handing off a real job. The full form is template 03.
+From: Chapter 4 (&quot;The brief is the job&quot;).
+===== COPY FROM HERE =====
+What I want: [the problem, in my own words, with an example].
+What you should know: [my About me note, plus the few facts that
+change the answer; no more].
+Limits: Don&#x27;t spend money, send anything, contact anyone, or
+delete or change existing files. Anything like that comes back to
+me as a proposal.
+What done looks like: [what I&#x27;ll be able to do with the result].
+Give me a done-and-checked report: what you couldn&#x27;t check and
+how I could check it; the result; the sources you opened, with
+link and date; what would change the answer; anything that needs
+my yes.
+If the same step fails twice, stop and tell me what you have and
+what you don&#x27;t.
+Ask me an open question if something essential is missing;
+otherwise finish in one pass.
+===== COPY TO HERE =====
+
+
+3. COULD-NOT-CHECK LIST
+Use when: an answer depends on rules, prices, deadlines or
+anything that changes.
+From: Chapters 1 and 4.
+===== COPY FROM HERE =====
+For your answer, list: (a) what you confirmed by opening the
+source, with link and date or version, (b) what you inferred but
+did not confirm, (c) what you could not check and why, (d)
+anything where two sources disagree. Keep each list short. If a
+list is empty, say what you did to be sure.
+===== COPY TO HERE =====
+
+
+4. SECOND PAIR OF EYES (SEPARATE CHECK)
+Use when: a result will drive a decision. Open a fresh chat; a
+checking chat gets the result and its sources, not your brief or
+your About me note.
+From: Chapters 4, 10 and 11.
+===== COPY FROM HERE =====
+You did not write this. Below are claims, each with the source
+text for that claim only.
+Pass 1: for each claim, say supported, partly supported or
+unsupported, quoting the line you relied on.
+Pass 2: ignore the claims. Read the source and tell me what a
+reader would need to know to make this decision that the summary
+left out. Start from: what would change this answer, and is it
+here?
+Pass 3: name the one claim you are least sure about and why.
+Do not suggest improvements. Report only.
+[claims and source text]
+===== COPY TO HERE =====
+
+
+5. PLANTED-FLAW TRIAL FOR YOUR CHECKER
+Use when: before relying on a checker for the first time. Record
+it on template 10.
+From: Chapter 11.
+===== COPY FROM HERE =====
+[Take a result you know is correct. Change one fact in it, for
+example a date, a unit, a deadline or a number, and keep a private
+note of what you changed. Give the changed copy to the checker
+with prompt 4, using its usual instructions and no hints.]
+===== COPY TO HERE =====
+Then ask: did the checker find the planted flaw? Did it see the
+source the flaw contradicts? If not, tighten its job card
+(template 09) before trusting it.
+
+
+6. DRAFT MY ABOUT ME NOTE
+Use when: you&#x27;re starting your note and want help getting it
+short. You still decide every line.
+From: Start here, and Chapter 2.
+===== COPY FROM HERE =====
+Help me draft a short note about me, titled &quot;About me, for AI&quot;,
+that I can paste at the top of a real job. It must be readable in
+two minutes, and I must be able to correct any line in a minute.
+
+Ask me one question at a time about: where I live (region only),
+who&#x27;s in my household (roles only), my work or daily rhythm, how I
+like answers, what I&#x27;m working on this season, what always needs
+my yes, two or three things I&#x27;ve already decided, and anything to
+ask me about first.
+
+Then write the note as ten numbered lines, each labeled F (fact),
+P (preference) or G (guess). Add &quot;(as of [today&#x27;s date])&quot; to any
+line that can change. Don&#x27;t add any G line unless I said it.
+
+Do not include: passwords or account numbers, ID numbers, detailed
+health information, exact income or balances, or other people&#x27;s
+private information. If I tell you one of these, leave it out and
+say you did.
+===== COPY TO HERE =====
+
+
+7. MEMORY REVIEW
+Use when: every so often, or when answers feel oddly narrow.
+From: Chapters 2, 3 and 14.
+===== COPY FROM HERE =====
+Here is my About me note. For each line, tell me: is it still
+likely true, which kinds of answers it pushes toward, and one
+option it might be hiding from me. Don&#x27;t rewrite the note. Then
+answer [a real task] once with the note and once without it, and
+show me what changed.
+[your About me note]
+===== COPY TO HERE =====
+
+
+8. PROVE THE ZERO
+Use when: a routine, watcher or check reports &quot;nothing new.&quot;
+From: Chapters 8 and 11.
+===== COPY FROM HERE =====
+For this run, report: what you looked at (sources and scope), what
+you compared it against, when you looked, how you looked, what
+would have counted as a change, the result, and what you could not
+check. If you could not run, say that plainly. &quot;Nothing found&quot;
+must not look the same as &quot;didn&#x27;t run.&quot; If this evidence is
+missing, the result is unknown, not &quot;nothing new.&quot;
+===== COPY TO HERE =====
+
+
+9. APPROVAL PACKET
+Use when: before anything leaves, spends, commits or can&#x27;t be
+undone.
+From: Chapters 6 and 7.
+===== COPY FROM HERE =====
+Before you do anything that sends, spends, posts, signs up,
+deletes or commits me, give me a packet: the exact thing (full
+text or exact change), the source and date of what you found, what
+it gets me, what it could cost or commit me to, what you didn&#x27;t
+check, who takes the next step, and one question: &quot;Do you want me
+to do this?&quot; Do nothing until I answer yes to that exact version.
+If anything changes, ask again.
+===== COPY TO HERE =====
+
+
+10. OPEN QUESTION, NOT A LEADING ONE
+Use when: you catch yourself asking &quot;isn&#x27;t it true that...&quot; or
+&quot;confirm that...&quot;.
+From: Chapter 4.
+===== COPY FROM HERE =====
+What is [the fact I want to know], and where does it say so? Give
+the source and date. I will compare it with what I expected after
+you answer.
+===== COPY TO HERE =====
+
+
+11. WEEKLY REVIEW HELP
+Use when: once a week, with your filled-in or rough notes. The
+form is template 13.
+From: Chapters 12 and 14.
+===== COPY FROM HERE =====
+From my notes below, help me fill in my weekly review: what it
+caught that I would have missed, what it saved me (only counting
+what I would really have spent or done), where any saved time
+went, what it missed or got wrong, what ran but changed nothing,
+how many times I was asked for approval and how many I read
+closely, and one thing to retire. Separate activity from progress.
+Say what you couldn&#x27;t tell from my notes. Don&#x27;t fill in a number
+I didn&#x27;t give you.
+[my notes for the week]
+===== COPY TO HERE =====
+
+
+12. FAIR TEST WITH A PLAIN BASELINE
+Use when: you want to know whether a prompt, a note, a guide or a
+helper actually helps. Write lines 1 to 7 of template 12 first.
+Best judge: a person who doesn&#x27;t know which result is which, or
+you, a few days later. An assistant can help, but it may favor
+the kind of answer assistants write.
+From: Chapters 1 and 13.
+===== COPY FROM HERE =====
+Here are the success rules and scoring scale I wrote before
+running anything: [rules and scale].
+Below are results for the same tasks, run three ways, with the
+labels removed: no guide, a short neutral guide, and my guide.
+If you&#x27;re scoring them, score each result against the rules
+without trying to guess which is which, and report scores per
+task. If you&#x27;re helping me score them myself, make a scoring sheet
+with the rules and a blank score for each result, and don&#x27;t score
+them for me. I&#x27;ll say which was which afterward.
+[unlabeled results]
+===== COPY TO HERE =====
+Then reveal which was which. If your guide doesn&#x27;t beat no guide,
+say so plainly, and rework or drop it.
+</pre>
+          </div>
+        </details>
+      </section>
+
+      <section class="rc-section" id="maps" aria-labelledby="maps-title">
+        <h2 id="maps-title">Maps</h2>
+        <details class="rc-file" id="file-05-maps-txt">
+          <summary><span class="rc-sum-text"><h3 class="rc-file-title">Maps</h3><span class="rc-file-meta"><code>05-MAPS.txt</code> · 4.6 KB</span></span></summary>
+          <div class="rc-file-body">
+            <div class="rc-tools"><button class="rc-copy" type="button" data-copy="f06" aria-label="Copy Maps">Copy</button><span class="rc-sub">Five maps of the system, drawn in plain text.</span></div>
+            <pre class="rc-text" id="f06" tabindex="0" aria-label="Maps, plain text">MAPS
+The Reader&#x27;s Companion
+
+Five maps of the system, drawn in plain text. They open anywhere,
+including on a phone, with no special viewer. Read them in a
+fixed-width font if the lines look uneven; most notes apps and
+text editors use one.
+
+
+MAP 1. YOUR SYSTEM ON ONE PAGE
+From: the book&#x27;s system map; Chapters 1, 2, 6, 8 and 14.
+
+  PROFILE  -&gt;  JOBS  -&gt;  GATES  -&gt;  WATCHERS  -&gt;  WEEKLY REVIEW
+     ^                                                |
+     |                                                |
+     +------------------------------------------------+
+              the review corrects the profile
+
+  PROFILE        Your About me note, kept short and dated.
+                 Templates 01 and 02.
+  JOBS           One job, handed off completely, with a brief and
+                 a done-and-checked report. Templates 03, 04, 05.
+  GATES          What runs freely, and what waits for your yes.
+                 Templates 06 and 07.
+  WATCHERS       Routines that stay quiet unless something
+                 changes, and prove it when they do. Template 08.
+  WEEKLY REVIEW  A few minutes to ask whether your life is
+                 actually better. Template 13.
+
+  If you use more than one helper, one front door talks to you,
+  and the helpers report to it. You keep the last word.
+  Chapters 7 and 10.
+
+
+MAP 2. THE GATE: WHAT RUNS, WHAT WAITS
+From: Chapters 1, 6 and 7.
+
+  An assistant wants to do something.
+  Ask: could I take it back tomorrow?
+
+  YES, I could take it back
+    -&gt; RUNS FREELY: look, read, compare, calculate, draft,
+       save notes in my own files.
+
+  NO, or only with an awkward phone call
+    -&gt; WAITS FOR MY YES: send, spend, post, sign up, agree to
+       terms, delete, anything that can&#x27;t be undone.
+
+    Before it waits, it brings me a packet:
+      - the exact thing
+      - source and date
+      - what it gets me
+      - what it costs or commits me to
+      - what it couldn&#x27;t check
+      - who takes the next step
+      - one yes-or-no question
+
+    My answer, to that exact version:
+      A clear yes        -&gt; it goes ahead.
+      No                 -&gt; nothing happens.
+      Silence            -&gt; nothing happens, and I&#x27;m told so.
+      A question from me -&gt; not an instruction; it asks again.
+
+    If anything changes after my yes, it asks again.
+
+
+MAP 3. MEMORY YOU OWN
+From: Chapters 2, 3 and 15.
+
+  YOUR LATEST WORD  ------ beats ------&gt;  ABOUT ME NOTE
+       (and the note gets corrected)
+
+  ABOUT ME NOTE (read every time, two minutes)
+    F  facts: true until they change
+    P  preferences: true for now
+    G  guesses: only ones you&#x27;ve read and agreed with, labeled
+         |
+         |  a job asks for detail
+         v
+  JOB NOTES (opened only by the job that needs them)
+    e.g. model numbers for a recall check, project details
+
+  CORRECTIONS
+    add a dated line; mark the old one &quot;replaced&quot;
+    keep the old line, unless you ask for it to be forgotten
+
+  EACH ENTRY CAN CARRY
+    source, source date, date recorded, kind, status,
+    what it replaces
+
+  KEPT OUT OF THE NOTE
+    passwords and account numbers, ID numbers, detailed health,
+    exact income, balances and debts, other people&#x27;s private
+    details
+
+  KEPT WHERE YOU OWN IT
+    plain text, with a second copy (template 14)
+
+
+MAP 4. FROM BRIEF TO DONE
+From: Chapters 4, 10, 11 and 14.
+
+  JOB BRIEF
+  what I want, what you should know, limits,
+  what done looks like, what to hand back
+         |
+         v
+  THE WORK GETS DONE
+         |
+         v
+  DONE-AND-CHECKED REPORT
+  could-not-check list first, then the result,
+  sources with dates, what would change the answer
+         |
+         v
+  SEPARATE CHECK (a fresh chat counts)
+  1. is each claim supported? quote it.
+  2. what&#x27;s missing that would change the answer?
+         |
+     passes? -- no --&gt; fix list --&gt; back to the work
+         |
+        yes
+         |
+         v
+  NEEDS YOUR YES? -- yes --&gt; GATE (map 2)
+         |
+         no
+         |
+         v
+  KEEP THE RESULT
+         |
+         v
+  WEEKLY REVIEW --&gt; better briefs next time
+
+
+MAP 5. A FAIR TEST OF YOUR OWN BEST IDEA
+From: Chapters 1 and 13.
+
+  1. Write the success rules and scoring scale FIRST.
+  2. Pick the same real tasks for every version (at least three).
+  3. Run each task three ways:
+       - no guide
+       - a short neutral guide
+       - your guide
+  4. Remove the labels.
+  5. Score each result against the rules, without knowing
+     which is which.
+  6. Reveal which was which, and compare per task.
+  7. Did your guide beat no guide?
+       YES -&gt; keep it, and retest later.
+       NO  -&gt; accept it. Rework or drop it.
+
+  Before comparing, note how well the plain version with no guide
+  already does. If it&#x27;s already close to perfect, expect a small
+  difference at most.
+</pre>
+          </div>
+        </details>
+      </section>
+
+      <section class="rc-section" id="experienced" aria-labelledby="experienced-title">
+        <h2 id="experienced-title">For experienced users</h2>
+        <details class="rc-file" id="file-06-for-experienced-users-txt">
+          <summary><span class="rc-sum-text"><h3 class="rc-file-title">For experienced users</h3><span class="rc-file-meta"><code>06-FOR-EXPERIENCED-USERS.txt</code> · 4.7 KB</span></span></summary>
+          <div class="rc-file-body">
+            <div class="rc-tools"><button class="rc-copy" type="button" data-copy="f07" aria-label="Copy For experienced users">Copy</button><span class="rc-sub">Twelve short notes on the sharper edges.</span></div>
+            <pre class="rc-text" id="f07" tabindex="0" aria-label="For experienced users, plain text">FOR EXPERIENCED USERS
+The Reader&#x27;s Companion
+
+For people who already use AI every day and have seen plenty of
+prompt packs. These are the sharper edges of the book&#x27;s ideas:
+the parts that change how you build, not just what you type.
+Each note says what to do and which file to use.
+
+
+1. RECORD THE VERSION OF A SOURCE, NOT JUST THE SOURCE
+Two careful readers can both be right and still disagree, because
+they read different versions of the same page. Before you argue
+about the number, ask which version each side read.
+Do: on every memory entry card (template 02), fill in &quot;source
+date&quot;: when the source says it applies. When answers conflict,
+compare versions first.
+From: Chapters 1 and 3.
+
+
+2. CHECK WHAT WAS LEFT OUT, NOT ONLY WHAT WAS SAID
+A summary can be true sentence by sentence and still leave out the
+fact that decides the question. Claim-checking won&#x27;t find it,
+because nothing false was said.
+Do: make &quot;what&#x27;s missing&quot; its own pass, in a fresh chat
+(editing test 2, prompt 4). Ask: what would change this answer,
+and is it here?
+From: Chapters 4 and 11.
+
+
+3. TEST THE CHECKER BEFORE YOU TRUST IT
+A builder that writes its own checks tends to pass them. A
+checker you&#x27;ve never tested is a guess.
+Do: plant one realistic flaw in a copy of real work and hand it to
+the checker with its usual instructions (template 10). If it
+misses, find out whether it even saw the source the flaw
+contradicts. Plant again after any change to the checker, its
+instructions or its sources.
+From: Chapter 11.
+
+
+4. TESTS EXPIRE
+A check that passes today can fail next month because a date
+rolled over, a page moved or a rule changed. &quot;All checks pass&quot;
+means &quot;passed on the day they ran.&quot;
+Do: write checks relative to &quot;today,&quot; or re-run them after the
+date moves. Put a re-test date on the planted-flaw check.
+From: Chapter 4.
+
+
+5. A REQUEST IS NOT A LOCK
+Writing &quot;ask me first&quot; in a note is a request. A setting that
+actually stops the action is a lock. Know which one you have.
+Do: on the approval rules sheet (template 06), mark each row
+switch, sentence or can&#x27;t. Pick one sentence to turn into a
+switch each month. On move day to a new tool, check each one
+again (template 14).
+From: Chapters 1 and 6.
+
+
+6. APPROVALS ARE A BUDGET
+A gate you approve without reading is decoration. The more often
+you&#x27;re asked, the less you read.
+Do: count approvals asked and approvals read closely, monthly. If
+you tapped any without reading, move that gate back to the edge,
+just before anything leaves, spends or can&#x27;t be undone, or let
+that step run freely.
+From: Chapters 6 and 12.
+
+
+7. MAKE SILENCE PROVE ITSELF
+&quot;Nothing new&quot; and &quot;didn&#x27;t run&quot; look identical unless the report
+shows its work.
+Do: require the proof line on every quiet report (checklist 5,
+prompt 8). Count how many zeros proved themselves in the weekly
+review.
+From: Chapters 8 and 11.
+
+
+8. KEEP MEMORY FROM BECOMING A SECOND, STALE SOURCE OF TRUTH
+A profile has three costs: how long it takes to read, how much it
+exposes, and how fast it goes stale. A long profile raises all
+three.
+Do: keep one short note that everything reads, and put detail in
+job notes that only the job that needs them opens. Your latest
+word beats the file. Correct by adding dated lines.
+From: Chapters 2, 3 and 15.
+
+
+9. MEASURE WHETHER MEMORY STEERS TOO HARD
+A true preference can still narrow your answers and hide a better
+option.
+Do: run one real task with the note and once without (prompt 7).
+If the note hides something good, reword or date the line, and
+note it in the weekly review.
+From: Chapters 3 and 14.
+
+
+10. COUNT THE HUMAN BILLS, NOT ONLY THE USAGE BILL
+The cost that matters most is often yours: minutes spent
+reviewing, approving and fixing, and interruptions.
+Do: once a month, fill in a cost block for each thing that runs
+(template 11): allowance, attention, upkeep, and cost per useful
+message. Ask whether you&#x27;d notice within a month if it stopped.
+Keep a reserve for what matters most, and decide what pauses
+first.
+From: Chapter 12.
+
+
+11. TEST AGAINST NOTHING
+The honest comparison for any guide, note or helper is the plain
+version with no guide, at its honest best. Many additions don&#x27;t
+beat it.
+Do: write the rules and scoring first, run at least three real
+tasks each way, remove labels, and score blind (template 12,
+map 5). If your idea loses, accept it.
+From: Chapters 1 and 13.
+
+
+12. FEWER HELPERS, ON PURPOSE
+Each helper is one more voice that can reach you, and one more
+handoff where something can be lost.
+Do: add a helper only for a pile (many parts that don&#x27;t depend on
+each other) or to keep checking separate from doing. If the work
+is a chain, keep one owner and put a check at each join
+(template 05). Write down who decides what before two helpers
+disagree (template 07).
+From: Chapters 5, 7 and 10.
+</pre>
+          </div>
+        </details>
+      </section>
+
+      <section class="rc-section" id="templates" aria-labelledby="templates-title">
+        <h2 id="templates-title">Starter Kit templates</h2>
+        <p>The fourteen kit items from the Starter Kit at the back of the book, as plain text you can copy and paste.</p>
+        <details class="rc-file" id="file-templates-01-about-me-for-ai-txt">
+          <summary><span class="rc-sum-text"><h3 class="rc-file-title">01 · About me, for AI</h3><span class="rc-file-meta"><code>templates/01-about-me-for-ai.txt</code> · 2.3 KB</span></span></summary>
+          <div class="rc-file-body">
+            <div class="rc-tools"><button class="rc-copy" type="button" data-copy="f08" aria-label="Copy 01 · About me, for AI">Copy</button></div>
+            <pre class="rc-text" id="f08" tabindex="0" aria-label="01 · About me, for AI, plain text">TEMPLATE 01. ABOUT ME, FOR AI
+Kit item 1 in the book. Start here, and Chapter 2.
+Ten lines any assistant can read in two minutes. Paste it at the
+top of anything that matters.
+
+How to fill it in:
+- Labels: F = fact, P = preference, G = guess I&#x27;ve read and agreed
+  with. A line an assistant suggested stays G until I rewrite it
+  in my own words as a dated preference (Chapter 3). Change any
+  label that&#x27;s wrong for your line.
+- After the label of any line that can change (at least 5 and 6),
+  add &quot;(as of [date])&quot; and, if it didn&#x27;t come from you, its source.
+  Example: 5. (F) This season (as of Oct 19): ...
+- Skip a line if it doesn&#x27;t fit your life.
+
+===== COPY FROM HERE =====
+ABOUT ME, FOR AI
+Written: [date]    Last read through: [date]
+
+1. (F) Where I live (state or region only): [ ]
+2. (F) Household (roles only, no names or ages): [ ]
+3. (F) My work or daily rhythm, in one line: [ ]
+4. (P) How I like answers: [ ]
+   For anything that changes (rules, prices, deadlines), give the
+   source and the date, and list what you couldn&#x27;t check.
+5. (F) What I&#x27;m working on this season (as of [date]): [ ]
+6. (F) Something else I&#x27;m working on (as of [date]): [ ]
+7. (P) Always needs my yes: [anything that spends money, signs me
+   up for something, contacts another person, posts publicly, or
+   deletes or can&#x27;t be undone]
+8. (F) Already decided (please don&#x27;t suggest again): [ ]
+9. (F) Also already decided: [ ]
+10. (P) Ask me first about: [ ]
+
+How to use this file:
+- My latest word about myself beats this file. If I tell you
+  something that contradicts it, follow me and tell me which line
+  to correct.
+- Facts about the world are different: when it matters, the source
+  decides, not whichever claim is newer.
+- Writing a limit here doesn&#x27;t make it a lock. Ask anyway.
+- If a line looks out of date, say so. Don&#x27;t guess around it.
+
+Corrections (dated; old lines kept and marked &quot;replaced&quot;):
+[date]: [what changed]
+===== COPY TO HERE =====
+
+Leave out: passwords and anything that unlocks an account; account
+and ID numbers; detailed health information; exact income,
+balances and debts; other people&#x27;s private details. Details that
+only one kind of job needs (model numbers for a recall check, for
+example) go in a separate job note, pasted only for that job.
+
+More than one assistant? One note can serve all of them.
+</pre>
+          </div>
+        </details>
+        <details class="rc-file" id="file-templates-02-memory-entry-card-txt">
+          <summary><span class="rc-sum-text"><h3 class="rc-file-title">02 · Memory entry card</h3><span class="rc-file-meta"><code>templates/02-memory-entry-card.txt</code> · 1.0 KB</span></span></summary>
+          <div class="rc-file-body">
+            <div class="rc-tools"><button class="rc-copy" type="button" data-copy="f09" aria-label="Copy 02 · Memory entry card">Copy</button></div>
+            <pre class="rc-text" id="f09" tabindex="0" aria-label="02 · Memory entry card, plain text">TEMPLATE 02. MEMORY ENTRY CARD
+Kit item 2 in the book. Chapter 3.
+For any fact about you that will change. One card per fact.
+A correction is a new card.
+
+===== COPY FROM HERE =====
+MEMORY ENTRY CARD
+Statement (one plain sentence): [ ]
+Kind: fact / preference / guess
+Source (who said it, or the page and its link): [ ]
+Source date (when the source says it applies, e.g. &quot;for the 2027
+  plan year&quot;): [ ]
+Recorded (date I wrote this down): [ ]
+Status: current / replaced / unverified
+Replaces (earlier entry, if any): [ ]
+Replaced by (fill in later; keep this card): [ ]
+Last checked: [date]    How: [ ]
+Could not check: [ ]
+
+Rules:
+- Corrections add a new card; they don&#x27;t erase this one, unless I
+  ask for it to be forgotten.
+- Missing means unknown, not no.
+- A guess is never stored as a fact.
+===== COPY TO HERE =====
+
+If you ask for something to be forgotten: remove the content, and
+keep one dated line saying an entry was removed, when, and that
+you asked. Keep a short list of closed topics so they aren&#x27;t
+brought back up.
+</pre>
+          </div>
+        </details>
+        <details class="rc-file" id="file-templates-03-job-brief-txt">
+          <summary><span class="rc-sum-text"><h3 class="rc-file-title">03 · Job brief</h3><span class="rc-file-meta"><code>templates/03-job-brief.txt</code> · 1.3 KB</span></span></summary>
+          <div class="rc-file-body">
+            <div class="rc-tools"><button class="rc-copy" type="button" data-copy="f10" aria-label="Copy 03 · Job brief">Copy</button></div>
+            <pre class="rc-text" id="f10" tabindex="0" aria-label="03 · Job brief, plain text">TEMPLATE 03. JOB BRIEF
+Kit item 3 in the book. Chapter 4.
+One job, handed off completely. Five parts.
+
+===== COPY FROM HERE =====
+JOB BRIEF
+Date: [date]
+
+1. What I want (the problem, in my words, with an example):
+   [ ]
+
+2. What you should know (paste my profile; add a job note if this
+   job needs one: a few lines of detail only this job uses, such
+   as model numbers for a recall check):
+   [ ]
+
+3. Limits (don&#x27;t touch, spend, send, sign up or decide):
+   - Don&#x27;t: [ ]
+   - Don&#x27;t: [ ]
+   - Stop and ask me if: [ ]
+
+4. What done looks like (what must be true of the result):
+   - Finished means (what I can do with it): [ ]
+   - Use official sources first, with links and dates.
+   - Do any math with a calculator or code, not by estimate.
+   - Include what you couldn&#x27;t check, and how I could.
+   - Tell me what would change the answer, and where to look.
+
+5. What to hand back (the shape and length):
+   [Usually: a done-and-checked report, template 04.]
+
+Stop rule: if the same step fails twice, stop and tell me what you
+have and what you don&#x27;t.
+
+Ask me an open question if something essential is missing;
+otherwise finish in one pass.
+===== COPY TO HERE =====
+
+Part 4 is what must be true of the result; part 5 is only its
+shape. Paste the filled-in brief into a fresh chat. When the
+report comes back, read the &quot;could not check&quot; part first.
+</pre>
+          </div>
+        </details>
+        <details class="rc-file" id="file-templates-04-done-and-checked-report-txt">
+          <summary><span class="rc-sum-text"><h3 class="rc-file-title">04 · Done-and-checked report</h3><span class="rc-file-meta"><code>templates/04-done-and-checked-report.txt</code> · 1.1 KB</span></span></summary>
+          <div class="rc-file-body">
+            <div class="rc-tools"><button class="rc-copy" type="button" data-copy="f11" aria-label="Copy 04 · Done-and-checked report">Copy</button></div>
+            <pre class="rc-text" id="f11" tabindex="0" aria-label="04 · Done-and-checked report, plain text">TEMPLATE 04. DONE-AND-CHECKED REPORT
+Kit item 4 in the book. Chapters 4 and 11.
+Ask for every finished job in this shape. Read the top section
+first.
+
+Short way to ask for it, if you don&#x27;t want to paste the form:
+&quot;Give me a done-and-checked report. Start with what you couldn&#x27;t
+check and how I could check it; then the result; then the sources,
+with dates; then what would change the answer; then anything that
+needs my yes. If nothing was found, say what was checked.&quot;
+
+===== COPY FROM HERE =====
+DONE-AND-CHECKED REPORT
+Job: [ ]    Date finished: [date]
+
+READ FIRST
+Could not check (and how I could check it myself):
+- [ ]
+- [ ]
+What would change this answer, and where to look:
+- [ ]
+
+The result:
+[ ]
+
+How it was checked:
+- Sources opened (link, date it applies to, date read): [ ]
+- Math done by calculator or code? yes / no / no math
+- Checked by someone other than the builder? yes / no
+
+The honest read (what this is worth, in one or two lines):
+[ ]
+
+Needs my yes before anything happens: [ ]
+
+If nothing was found: what was checked, against what, when, and
+what couldn&#x27;t be checked: [ ]
+===== COPY TO HERE =====
+</pre>
+          </div>
+        </details>
+        <details class="rc-file" id="file-templates-05-job-picker-txt">
+          <summary><span class="rc-sum-text"><h3 class="rc-file-title">05 · Job picker</h3><span class="rc-file-meta"><code>templates/05-job-picker.txt</code> · 1.4 KB</span></span></summary>
+          <div class="rc-file-body">
+            <div class="rc-tools"><button class="rc-copy" type="button" data-copy="f12" aria-label="Copy 05 · Job picker">Copy</button></div>
+            <pre class="rc-text" id="f12" tabindex="0" aria-label="05 · Job picker, plain text">TEMPLATE 05. JOB PICKER: CHAT, ONE JOB, OR SEVERAL HELPERS
+Kit item 5 in the book. Chapter 5.
+Run any task through it in about a minute. Check D, the stop
+signs, first; then C, then B, then A.
+
+===== COPY FROM HERE =====
+JOB PICKER
+Task: [ ]
+
+D. STOP SIGNS
+( ) Checking would take longer than doing it -&gt; DO IT MYSELF
+( ) The heart of it is my decision -&gt; DO IT MYSELF, with help
+( ) What I want is to hear when something changes -&gt; WATCHER
+    (Chapter 8)
+
+C. DOES IT NEED SEVERAL HELPERS? (any one yes)
+( ) It&#x27;s a pile: parts don&#x27;t depend on each other, and there are
+    many of them
+( ) Checking should be separate from the doing
+Any yes -&gt; SEVERAL HELPERS (Chapter 10). If it&#x27;s a chain, keep one
+owner and put a check at each join.
+
+B. SHOULD IT BE ONE JOB? (any one yes)
+( ) Several steps I&#x27;d otherwise stitch together
+( ) A finished thing at the end
+( ) Being wrong costs money, a deadline or trust
+( ) It comes around again, or I&#x27;ll come back to it
+( ) I&#x27;ve asked about it in pieces more than twice
+Any yes -&gt; ONE JOB. Write a job brief (template 03).
+
+A. COULD IT BE A CHAT? (all four must be yes)
+( ) One sitting
+( ) I can judge the answer myself in about a minute
+( ) Nothing leaves (no send, pay, sign-up, deletion)
+( ) I won&#x27;t need to come back to it
+All yes -&gt; CHAT. Paste my profile. Ask for source and date if
+anything changes.
+
+My call: chat / one job / several helpers / myself / watcher
+===== COPY TO HERE =====
+</pre>
+          </div>
+        </details>
+        <details class="rc-file" id="file-templates-06-approval-rules-sheet-txt">
+          <summary><span class="rc-sum-text"><h3 class="rc-file-title">06 · Approval rules sheet</h3><span class="rc-file-meta"><code>templates/06-approval-rules-sheet.txt</code> · 2.9 KB</span></span></summary>
+          <div class="rc-file-body">
+            <div class="rc-tools"><button class="rc-copy" type="button" data-copy="f13" aria-label="Copy 06 · Approval rules sheet">Copy</button></div>
+            <pre class="rc-text" id="f13" tabindex="0" aria-label="06 · Approval rules sheet, plain text">TEMPLATE 06. APPROVAL RULES SHEET
+Kit item 6 in the book. Chapter 6.
+What runs freely and what always waits for your yes.
+
+Mark each row one of three ways:
+  Switch:   a setting stops it.
+  Sentence: only words ask it to wait.
+  Can&#x27;t:    your assistant has no way to do it at all, the way a
+            plain chat can&#x27;t pay or send for you.
+Look at the &quot;can&#x27;t&quot; rows again whenever you connect a new tool.
+If a step is possible and no setting stops it, mark it &quot;sentence&quot;
+and write down the habit you&#x27;ll use instead, such as &quot;it drafts,
+I send.&quot; Using more than one assistant? Give each one its own
+sheet.
+
+===== COPY FROM HERE =====
+APPROVAL RULES SHEET
+Written: [date]    Assistant this sheet is for: [ ]
+
+THE TEST
+Could I take this back tomorrow? If the answer is no, or &quot;only
+with an awkward phone call,&quot; it waits for my yes.
+
+RUNS FREELY (no yes needed)
+Looking, reading, searching, comparing, calculating, drafting,
+saving notes in my own files.
+Also free for me: [ ]
+
+WAITS FOR MY YES, EVERY TIME
+Paying or buying
+  What stops it: switch / sentence / can&#x27;t
+  I need to see: the item, the all-in total, how it&#x27;s paid, and
+  what it commits me to
+Sending a message to someone
+  What stops it: switch / sentence / can&#x27;t
+  I need to see: the exact text and the recipient (a draft I send
+  myself runs freely)
+Posting anything, anywhere
+  What stops it: switch / sentence / can&#x27;t
+  I need to see: the exact text and where it goes
+Signing up or canceling
+  What stops it: switch / sentence / can&#x27;t
+  I need to see: what, the terms, and how long
+Agreeing to terms or contract
+  What stops it: switch / sentence / can&#x27;t
+  I need to see: the part that binds me, and for how long
+Deleting or moving files
+  What stops it: switch / sentence / can&#x27;t
+  I need to see: exactly what, and how to undo it
+A physical step I can&#x27;t undo
+  Always me.
+  I need to see: the official instruction, and the check that it
+  really applies to me
+Also: [ ]
+  What stops it: switch / sentence / can&#x27;t
+  I need to see: [ ]
+
+WHAT EVERY STOP BRINGS ME
+- What it found, with the source and the date
+- The numbers, worked out in code, not by feel
+- What this step gets me
+- What this step costs me or commits me to
+- What it couldn&#x27;t check
+- Who takes the next step
+- One clear question I can answer yes or no
+
+ALWAYS
+- My yes covers the exact thing I saw. If it changes, ask again.
+- A question from me (&quot;should I...?&quot;) is not an instruction.
+- Silence is not a yes. No answer means nothing happens, and I&#x27;m
+  told so.
+- Another helper&#x27;s approval is not mine. Review is not permission.
+
+MONTHLY GATE CHECK (five minutes; leave it blank until you&#x27;ve
+used this sheet for a month)
+Approvals asked this month: [ ]    Read closely: [ ]
+Any I tapped without reading? yes / no
+  If yes: move that gate back to the edge (just before anything
+  leaves, spends or can&#x27;t be undone), or let that step run freely.
+Anything that should have waited and didn&#x27;t? [ ]
+One sentence I&#x27;ll turn into a switch this month: [ ]
+===== COPY TO HERE =====
+</pre>
+          </div>
+        </details>
+        <details class="rc-file" id="file-templates-07-authority-map-txt">
+          <summary><span class="rc-sum-text"><h3 class="rc-file-title">07 · Authority map</h3><span class="rc-file-meta"><code>templates/07-authority-map.txt</code> · 1.7 KB</span></span></summary>
+          <div class="rc-file-body">
+            <div class="rc-tools"><button class="rc-copy" type="button" data-copy="f14" aria-label="Copy 07 · Authority map">Copy</button></div>
+            <pre class="rc-text" id="f14" tabindex="0" aria-label="07 · Authority map, plain text">TEMPLATE 07. AUTHORITY MAP: WHO DECIDES WHAT
+Kit item 7 in the book. Chapter 7.
+Written before two helpers disagree. Only you change it.
+
+===== COPY FROM HERE =====
+AUTHORITY MAP: WHO DECIDES WHAT
+Written: [date]    Last changed: [date]
+
+MY HELPERS (every chat, assistant or routine that works for me;
+leave unused lines blank)
+1. [ ]    2. [ ]    3. [ ]
+4. [ ]    5. [ ]    6. [ ]
+
+WHO DECIDES WHAT
+Looking (read, search, compare): any helper, within what I&#x27;ve
+  given it access to
+Drafting (stays in my folder until I use it): any helper
+Undoable changes (sort, file, update a working document):
+  only [ ], and it notes what it did
+Anything that leaves or can&#x27;t be undone: me, every time, for the
+  exact item I saw
+Needs both of us (if you share decisions with a partner, or a
+  boss): [ ]
+Either of us is enough: [ ]
+
+WHEN HELPERS DISAGREE
+About a fact: nobody wins by rank. Open the source.
+My usual sources of truth:
+- for [kind of question]: [source]
+- for [kind of question]: [source]
+- for [kind of question]: [source]
+(Add a line for each kind of question where answers can conflict:
+a rule, a schedule, a price.)
+If the source is unclear: bring me both readings and the passage.
+A helper whose doubts never point at anything specific: noted,
+doesn&#x27;t stop the work.
+
+WHO CAN STOP WHAT
+- Any helper can stop an action it thinks is unsafe. The stop
+  holds until I decide.
+- A refusal is never routed around to another helper (or another
+  chat).
+- A checker&#x27;s &quot;accurate&quot; is information, not permission.
+- A relayed &quot;it was approved&quot; is a reason to ask me.
+
+WHEN THE MAP RUNS OUT
+Nothing happens, and I&#x27;m asked.
+Same question twice -&gt; add a dated line here.
+Only I change this map.
+
+CHANGES (dated; old lines kept, marked &quot;replaced&quot;)
+[date]: [ ]
+===== COPY TO HERE =====
+</pre>
+          </div>
+        </details>
+        <details class="rc-file" id="file-templates-08-quiet-watcher-card-txt">
+          <summary><span class="rc-sum-text"><h3 class="rc-file-title">08 · Quiet watcher card</h3><span class="rc-file-meta"><code>templates/08-quiet-watcher-card.txt</code> · 2.6 KB</span></span></summary>
+          <div class="rc-file-body">
+            <div class="rc-tools"><button class="rc-copy" type="button" data-copy="f15" aria-label="Copy 08 · Quiet watcher card">Copy</button></div>
+            <pre class="rc-text" id="f15" tabindex="0" aria-label="08 · Quiet watcher card, plain text">TEMPLATE 08. QUIET WATCHER CARD (AND ITS NOTICING VERSION)
+Kit item 8 in the book. Chapters 8 and 9.
+One question, a few exact places, and a rule for what counts.
+Every quiet report proves its zero.
+
+&quot;Approved&quot; is the date you agreed to this card.
+
+===== COPY FROM HERE =====
+QUIET WATCHER CARD
+Approved: [date]
+
+1. THE QUESTION
+What am I waiting to find out?
+[ ]
+
+2. WHERE TO LOOK
+The exact pages or feeds, as few as possible, and the exact
+sentence on each that matters.
+Page: [ ]    Sentence: &quot;[ ]&quot;
+Page: [ ]    Sentence: &quot;[ ]&quot;
+Last run&#x27;s copy kept in: [ ]
+
+3. WHAT COUNTS
+Interrupt me for: [ ]
+Never interrupt me for: a page&#x27;s &quot;last updated&quot; date, typos,
+wording, layout, [ ]
+
+4. HOW OFTEN
+[ ] (usually less often than you think; a page that changes
+monthly doesn&#x27;t need checking hourly)
+
+5. WHAT IT MAY DO
+Tell me. Nothing else.
+Where it tells me: [ ]
+
+6. WHEN IT ENDS
+On this date: [ ]    or when: [ ]
+
+PROOF OF A QUIET WEEK (every &quot;nothing&quot; report carries it)
+&quot;Checked [what] on [date] at [time]. The watched sentences read
+the same as on [date]. Nothing met &#x27;what counts.&#x27;
+Couldn&#x27;t check: [ ].&quot;
+No proof line = unknown, not nothing.
+===== COPY TO HERE =====
+
+
+The noticing version (Chapter 9), for a monthly routine with a
+wider question:
+
+===== COPY FROM HERE =====
+QUIET WATCHER CARD: NOTICING VERSION
+Approved: [date]
+
+1. THE QUESTION
+Is there anything new that matters to what I own, do or plan?
+
+ANCHORED TO (from my About me note; no private details)
+Own: [ ]
+Doing: [ ]
+Planning: [ ]
+Models to compare against: my gear note, kept in [ ]
+(pasted in with the card, not written into it)
+
+2. WHERE TO LOOK
+Official sources only, named: [ ]
+(recall lists, the program&#x27;s own pages, official calendars), not
+news articles or sellers&#x27; pages
+
+3. WHAT COUNTS
+Interrupt me only for something that fits an anchor above, comes
+from an official source, and is either a safety or recall notice
+or has a date I&#x27;d otherwise miss.
+Nothing is the expected answer most months. I&#x27;d rather hear
+nothing than a stretch.
+
+4. HOW OFTEN
+[ ] (monthly is usually plenty)
+
+5. WHAT IT MAY DO
+Tell me: what it is, the source and date, why it fits me, and
+when it stops mattering. Nothing else.
+
+6. WHEN IT ENDS
+Review on: [date] (keep, change or retire)
+
+SAID NO (don&#x27;t bring these back)
+What: [ ]    Decided: [date]    Reopen if: [ ]
+What: [ ]    Decided: [date]    Reopen if: [ ]
+
+PROOF OF A QUIET MONTH
+&quot;Checked [what] against [what] on [date]. Nothing fit an anchor.
+Couldn&#x27;t check: [ ].&quot;
+===== COPY TO HERE =====
+
+No scheduler? A watcher can be you, once a week, with a reminder
+on your calendar and this card open. The card still tells you
+exactly what to check and what counts.
+</pre>
+          </div>
+        </details>
+        <details class="rc-file" id="file-templates-09-helper-job-card-txt">
+          <summary><span class="rc-sum-text"><h3 class="rc-file-title">09 · Helper job card</h3><span class="rc-file-meta"><code>templates/09-helper-job-card.txt</code> · 1.6 KB</span></span></summary>
+          <div class="rc-file-body">
+            <div class="rc-tools"><button class="rc-copy" type="button" data-copy="f16" aria-label="Copy 09 · Helper job card">Copy</button></div>
+            <pre class="rc-text" id="f16" tabindex="0" aria-label="09 · Helper job card, plain text">TEMPLATE 09. HELPER JOB CARD
+Kit item 9 in the book. Chapter 10.
+One card for every helper you keep, including a checking chat you
+open fresh each time. Paste it in as that helper&#x27;s instructions.
+
+===== COPY FROM HERE =====
+HELPER JOB CARD
+Written: [date]    Review on: [date]
+
+ROLE: [ ]
+OWNS (one area, one sentence): [ ]
+DOES NOT DO (hands back or never touches): [ ]
+READS: my About me note, plus only: [ ]
+  (A checking chat gets no About me note: only the result and its
+  sources. Chapter 10.)
+WRITES TO: [ ]
+CAN DO FREELY: look, read, compare, calculate, draft.
+NEEDS MY YES BEFORE: sending, spending, posting, deleting, any
+  permanent change (see template 06).
+BRIEF IT EXPECTS: what I want, what to know, limits, what done
+  looks like (template 03). A checking chat gets only the result,
+  its sources and the two check questions below: no brief, no
+  About me note.
+DONE MEANS: the result + sources with link and date +
+  could-not-check list + what would change the answer.
+CHECKED BY: [ ] (never the helper that did the work; a fresh chat
+  counts)
+CHECK QUESTIONS:
+  1. Is each claim supported by its source? Quote it.
+  2. What&#x27;s missing that would change the answer?
+WHEN IT FINDS SOMETHING: tells me, nothing else.
+REPORTS: only when something changes or needs a decision (a
+  checking chat reports its findings every time). A &quot;nothing&quot;
+  report says what was checked, when, and what couldn&#x27;t be
+  checked.
+STOPS WHEN: [ ] (e.g. same error twice, a source it needs is
+  missing)
+REVIEW: on the date above, keep, change or retire. Not useful in
+  a month? Ask whether to let it go.
+===== COPY TO HERE =====
+</pre>
+          </div>
+        </details>
+        <details class="rc-file" id="file-templates-10-planted-flaw-check-txt">
+          <summary><span class="rc-sum-text"><h3 class="rc-file-title">10 · Planted-flaw check</h3><span class="rc-file-meta"><code>templates/10-planted-flaw-check.txt</code> · 1.1 KB</span></span></summary>
+          <div class="rc-file-body">
+            <div class="rc-tools"><button class="rc-copy" type="button" data-copy="f17" aria-label="Copy 10 · Planted-flaw check">Copy</button></div>
+            <pre class="rc-text" id="f17" tabindex="0" aria-label="10 · Planted-flaw check, plain text">TEMPLATE 10. PLANTED-FLAW CHECK
+Kit item 10 in the book. Chapter 11.
+Before you rely on a checker, hand it one realistic flaw.
+
+===== COPY FROM HERE =====
+PLANTED-FLAW CHECK
+Date: [date]
+
+1. What I&#x27;m about to trust (a fresh-chat check, a routine, an
+   app&#x27;s &quot;done&quot;): [ ]
+2. A copy of real work to test it on: [ ]
+3. The one flaw I planted (realistic, the kind the builder could
+   make): [ ]
+   Ideas: a date that rolls over wrong; wrong units; a dropped
+   condition; a deadline moved by a week; a claim the source
+   doesn&#x27;t support
+4. Who planted it (not the builder): [ ]
+5. Instructions given to the checker (the usual ones, no hints):
+   [ ]
+6. Did it catch the flaw? yes / partly / no
+7. Did it flag anything else? Real problem or false alarm? [ ]
+8. Did it see the source the flaw contradicts? If not, it
+   couldn&#x27;t have caught it: [ ]
+9. Decision: rely on it / rely on it with spot checks / don&#x27;t
+   rely on it yet
+10. Plant again on: [date] (or after any change to the checker,
+    its instructions or its sources)
+===== COPY TO HERE =====
+
+Keep the planted copy separate from your real work, and delete it
+when you&#x27;re done, so the flaw never gets used by mistake.
+</pre>
+          </div>
+        </details>
+        <details class="rc-file" id="file-templates-11-three-bills-cost-sheet-txt">
+          <summary><span class="rc-sum-text"><h3 class="rc-file-title">11 · Three-bills cost sheet</h3><span class="rc-file-meta"><code>templates/11-three-bills-cost-sheet.txt</code> · 1.2 KB</span></span></summary>
+          <div class="rc-file-body">
+            <div class="rc-tools"><button class="rc-copy" type="button" data-copy="f18" aria-label="Copy 11 · Three-bills cost sheet">Copy</button></div>
+            <pre class="rc-text" id="f18" tabindex="0" aria-label="11 · Three-bills cost sheet, plain text">TEMPLATE 11. THREE-BILLS COST SHEET
+Kit item 11 in the book. Chapter 12.
+Once a month. One block for each helper, job or routine that runs
+more than once.
+
+The three bills: allowance (what it uses of your plan), attention
+(your minutes reading, approving and checking), and upkeep (fixes
+and re-briefs).
+
+===== COPY FROM HERE =====
+THREE-BILLS COST SHEET
+Month of: [ ]
+
+NAME: [ ]
+Allowance: light / medium / heavy (or your plan&#x27;s figure)
+  (light: runs weekly or less, short; medium: in between, such as
+  one long run a month; heavy: daily, or long jobs that run often;
+  count it against the assistant it runs on)
+Attention: [ ] minutes a week reading, approving, checking
+Upkeep: [ ] fixes or re-briefs this month
+Messages or reports sent this month: [ ]
+Ones I used (acted on, or changed a decision): [ ]
+Cost per useful message (sent divided by used): [ ]
+If it stopped tomorrow, would I notice within a month? yes / no
+Decision: keep / change (how: [ ]) / retire
+
+(Repeat the block for each one.)
+
+RESERVE
+Kept back for what matters most: [ ]
+Pauses first when it gets tight: 1. [ ]  2. [ ]
+Never pauses: [ ]
+
+APPROVALS (from the monthly gate check, template 06)
+Asked this month: [ ]    Read closely: [ ]
+Any tapped by habit? [ ]
+===== COPY TO HERE =====
+</pre>
+          </div>
+        </details>
+        <details class="rc-file" id="file-templates-12-fair-test-plan-txt">
+          <summary><span class="rc-sum-text"><h3 class="rc-file-title">12 · Fair-test plan</h3><span class="rc-file-meta"><code>templates/12-fair-test-plan.txt</code> · 0.9 KB</span></span></summary>
+          <div class="rc-file-body">
+            <div class="rc-tools"><button class="rc-copy" type="button" data-copy="f19" aria-label="Copy 12 · Fair-test plan">Copy</button></div>
+            <pre class="rc-text" id="f19" tabindex="0" aria-label="12 · Fair-test plan, plain text">TEMPLATE 12. FAIR-TEST PLAN
+Kit item 12 in the book. Chapter 13.
+Lines 1 to 7 before you run anything; lines 8 to 10 after.
+
+===== COPY FROM HERE =====
+FAIR-TEST PLAN
+Written on: [date] (before any results)
+
+1. The change I&#x27;m testing: [ ]
+2. What I&#x27;m comparing it with (the plain version, or what I do
+   now, at its honest best): [ ]
+3. The tasks or questions (real ones, at least three): [ ]
+4. Better means (one or two things I can judge): [ ]
+5. It wins if: [ ]    It loses if: [ ]
+6. Who judges, and how they won&#x27;t know which is which: [ ]
+7. Is the plain version already close to perfect? yes / no
+   (if yes, expect a small difference at most)
+
+--------------------------------------------------------------
+8. Result, by the rule in line 5: [ ]
+9. Anything surprising: [ ]
+10. Decision: keep / drop / not yet (test again on: [date])
+Written down on: [date]
+===== COPY TO HERE =====
+</pre>
+          </div>
+        </details>
+        <details class="rc-file" id="file-templates-13-weekly-review-txt">
+          <summary><span class="rc-sum-text"><h3 class="rc-file-title">13 · Weekly review</h3><span class="rc-file-meta"><code>templates/13-weekly-review.txt</code> · 2.1 KB</span></span></summary>
+          <div class="rc-file-body">
+            <div class="rc-tools"><button class="rc-copy" type="button" data-copy="f20" aria-label="Copy 13 · Weekly review">Copy</button></div>
+            <pre class="rc-text" id="f20" tabindex="0" aria-label="13 · Weekly review, plain text">TEMPLATE 13. WEEKLY REVIEW
+Kit item 13 in the book. Chapter 14.
+About fifteen minutes, once a week.
+
+===== COPY FROM HERE =====
+WEEKLY REVIEW
+Week of: [ ]    Minutes this took: [ ]
+
+MY YARDSTICK (write once, copy each week): [ ]
+  (One or two lines on where I&#x27;d like more of my attention to go:
+  family, work, health, what I&#x27;m curious about. I judge the
+  system by this, not by how busy it was.)
+
+MY BASELINE (write once, from my week-0 note; copy each week):
+Times I re-explained myself to an assistant: [ ]
+Minutes checking, fixing or redoing AI output: [ ]
+
+THIS WEEK, the same two numbers: [ ] / [ ]
+  (first review: the same as the baseline)
+
+Write n/a on any line about a piece I haven&#x27;t built yet (a
+watcher, a checker). If nothing asked for my yes this week, write
+0 for approvals.
+
+THE FOUR QUESTIONS
+1. What did it catch that I&#x27;d have missed? [ ]
+2. What did it save me, really? (only what I&#x27;d truly have spent
+   or done; how I know. In my first week, with nothing to compare
+   yet, write &quot;baseline week&quot; here and on the next line unless I
+   can say exactly how I know.) [ ]
+   Where did the saved time go? [ ]
+3. What did it miss or get wrong? (start with the could-not-check
+   lists) [ ]
+4. What should I retire? (would I notice within a month?) [ ]
+
+QUICK TALLY
+Fixed by hand: [ ] (things it got wrong or left out that I fixed
+  myself)
+Ran but changed nothing: [ ]
+Quiet reports that proved their zero: [ ] of [ ]
+Approvals asked: [ ]  Read closely: [ ]  Tapped by habit: [ ]
+My minutes on the system this week (reviewing, approving,
+  correcting, fixing; all of it, so a different number from the
+  baseline&#x27;s minutes fixing AI output): [ ]
+
+CORRECT THE KIT
+One profile line that&#x27;s out of date or steering too hard: [ ]
+One brief, gate or watcher to change: [ ]
+Done (dated line added)? yes / no
+
+IS MY LIFE ACTUALLY BETTER?
+One honest sentence: [ ]
+===== COPY TO HERE =====
+
+Your week-0 note: each evening for seven days before (or starting
+with) your first review, jot two numbers: times you re-explained
+yourself to an assistant (pasting your note doesn&#x27;t count), and
+minutes spent checking, fixing or redoing AI output.
+</pre>
+          </div>
+        </details>
+        <details class="rc-file" id="file-templates-14-two-files-worth-keeping-txt">
+          <summary><span class="rc-sum-text"><h3 class="rc-file-title">14 · Two files worth keeping</h3><span class="rc-file-meta"><code>templates/14-two-files-worth-keeping.txt</code> · 1.4 KB</span></span></summary>
+          <div class="rc-file-body">
+            <div class="rc-tools"><button class="rc-copy" type="button" data-copy="f21" aria-label="Copy 14 · Two files worth keeping">Copy</button></div>
+            <pre class="rc-text" id="f21" tabindex="0" aria-label="14 · Two files worth keeping, plain text">TEMPLATE 14. TWO FILES WORTH KEEPING
+Kit item 14 in the book. Chapter 15.
+Your kit file and your shared dates file, kept where you own
+them, with a second copy.
+
+===== COPY FROM HERE =====
+TWO FILES WORTH KEEPING
+Checked on: [date]
+
+FILE 1: MY KIT FILE
+( ) Kept in plain text, somewhere I own: [ ]
+( ) Holds: profile, approval rules, authority map, job briefs,
+    helper cards, watcher cards, yardstick
+( ) Every fact line has a source and a date
+( ) Nothing in it I&#x27;d mind seeing in any product (no passwords,
+    account or ID numbers, detailed health, exact money figures,
+    other people&#x27;s private details)
+( ) Second copy kept at: [ ]
+
+FILE 2: OUR SHARED DATES FILE
+( ) One document everyone who shares it can open: [ ]
+( ) Holds: recurring dates, deadlines, renewals, appointments,
+    standing arrangements, shared contacts
+( ) Each date has where it came from and when it was last checked
+( ) Second copy kept at: [ ]
+
+TWICE A YEAR
+( ) Opened the second copies; they&#x27;re there and current
+( ) Retired lines that are no longer true
+
+MOVE DAY (first week on any new assistant or tool)
+( ) Gave it File 1 and File 2; nothing else carried over
+( ) For each &quot;always waits for my yes&quot;: what actually stops it
+    here? lock / request only: [ ]
+( ) Ran a task I already know the answer to
+( ) Ran a planted-flaw check (template 10)
+( ) Rebuilt only the watchers that passed their last cost-sheet
+    review (template 11)
+===== COPY TO HERE =====
+</pre>
+          </div>
+        </details>
+      </section>
+
+      <section class="rc-section" id="examples" aria-labelledby="examples-title">
+        <h2 id="examples-title">Filled examples</h2>
+        <details class="rc-file" id="file-templates-example-about-me-for-ai-filled-in-txt">
+          <summary><span class="rc-sum-text"><h3 class="rc-file-title">Example: About me, for AI, filled in</h3><span class="rc-file-meta"><code>templates/example-about-me-for-ai-filled-in.txt</code> · 2.2 KB</span></span></summary>
+          <div class="rc-file-body">
+            <div class="rc-tools"><button class="rc-copy" type="button" data-copy="f22" aria-label="Copy Example: About me, for AI, filled in">Copy</button><span class="rc-sub">Invented example. Goes with template 01.</span></div>
+            <pre class="rc-text" id="f22" tabindex="0" aria-label="Example: About me, for AI, filled in, plain text">EXAMPLE. ABOUT ME, FOR AI, FILLED IN (invented)
+Goes with template 01.
+
+This example is made up to show how a filled-in note looks. It is
+not a real person, and its dates are only there to show the format.
+The book&#x27;s own worked example, the invented Rivera household, is
+in the Starter Kit at the back.
+
+=====
+ABOUT ME, FOR AI
+Written: Mar 2    Last read through: Mar 30
+
+1. (F) Where I live (state or region only): Ohio.
+2. (F) Household (roles only, no names or ages): I live alone.
+3. (F) My work or daily rhythm, in one line: I work shifts at a
+   clinic; my days off change week to week.
+4. (P) How I like answers: short, plain language, the
+   recommendation first. For anything that changes (rules, prices,
+   deadlines), give the source and the date, and list what you
+   couldn&#x27;t check.
+5. (F) What I&#x27;m working on this season (as of Mar 2): studying
+   for a certification exam in June.
+6. (F) Something else I&#x27;m working on (as of Mar 2): replacing my
+   ten-year-old car sometime this year.
+7. (P) Always needs my yes: anything that spends money, signs me
+   up for something, contacts another person, or can&#x27;t be undone.
+8. (F) Already decided (please don&#x27;t suggest again): I&#x27;m not
+   moving this year.
+9. (F) Also already decided: no new subscriptions.
+10. (P) Ask me first about: anything that touches my work
+    schedule.
+
+How to use this file:
+- My latest word about myself beats this file. If I tell you
+  something that contradicts it, follow me and tell me which line
+  to correct.
+- Facts about the world are different: when it matters, the source
+  decides, not whichever claim is newer.
+- Writing a limit here doesn&#x27;t make it a lock. Ask anyway.
+- If a line looks out of date, say so. Don&#x27;t guess around it.
+
+Corrections (dated; old lines kept and marked &quot;replaced&quot;):
+Mar 30: line 5 now says &quot;studying for a certification exam in
+  July&quot; (as of Mar 30). Old line 5 replaced.
+=====
+
+What to notice:
+- No name, no employer, no income, no account details.
+- Line 10 names a subject without handing over the details.
+- Lines 5 and 6 carry &quot;as of&quot; dates because they will change.
+- The correction at the bottom is added, not typed over the old
+  line, so you can see what changed and when.
+</pre>
+          </div>
+        </details>
+        <details class="rc-file" id="file-templates-example-job-brief-filled-in-txt">
+          <summary><span class="rc-sum-text"><h3 class="rc-file-title">Example: Job brief, filled in</h3><span class="rc-file-meta"><code>templates/example-job-brief-filled-in.txt</code> · 2.0 KB</span></span></summary>
+          <div class="rc-file-body">
+            <div class="rc-tools"><button class="rc-copy" type="button" data-copy="f23" aria-label="Copy Example: Job brief, filled in">Copy</button><span class="rc-sub">Invented example. Goes with template 03.</span></div>
+            <pre class="rc-text" id="f23" tabindex="0" aria-label="Example: Job brief, filled in, plain text">EXAMPLE. JOB BRIEF, FILLED IN (invented)
+Goes with template 03.
+
+Made up, using the invented person from
+example-about-me-for-ai-filled-in.txt. It shows the level of
+detail that makes a brief work. It is not a result.
+
+=====
+JOB BRIEF
+Date: Mar 3
+
+1. What I want (the problem, in my words, with an example):
+   Help me decide whether to buy a used car this spring or wait
+   until fall. For example, I want to know what changes between
+   the two, like prices, selection, and how long my current car
+   is likely to keep running without a big repair.
+
+2. What you should know:
+   [About me, for AI note pasted here]
+   Job note: my current car is a 2016 compact sedan with about
+   140,000 miles. Last service: brakes and tires replaced last
+   year. No major repairs so far.
+
+3. Limits (don&#x27;t touch, spend, send, sign up or decide):
+   - Don&#x27;t contact any dealer or seller.
+   - Don&#x27;t fill in any forms or ask for financing quotes.
+   - Stop and ask me if the answer depends on my budget or
+     income. Use a range instead.
+
+4. What done looks like (what must be true of the result):
+   - Finished means: I can decide this weekend whether to shop
+     now or wait.
+   - Use official sources first, with links and dates.
+   - Do any math with a calculator or code, not by estimate.
+   - Include what you couldn&#x27;t check, and how I could.
+   - Tell me what would change the answer, and where to look.
+
+5. What to hand back (the shape and length):
+   A done-and-checked report, one page, bullets.
+
+Stop rule: if the same step fails twice, stop and tell me what you
+have and what you don&#x27;t.
+
+Ask me an open question if something essential is missing;
+otherwise finish in one pass.
+=====
+
+What to notice:
+- Part 1 says the problem in plain words and gives an example of
+  what a useful answer covers.
+- The job note has only what this job needs.
+- The limits stop the assistant from contacting anyone, and send
+  money questions back as a range.
+- Part 4 says what &quot;finished&quot; lets the person do, not just what
+  the answer should contain.
+</pre>
+          </div>
+        </details>
+      </section>
+    </div>
+  </main>
+  <div class="rc-status" role="status" aria-live="polite" data-rc-status></div>
+  <script>
+  (function () {
+    "use strict";
+    var status = document.querySelector("[data-rc-status]");
+    var timer;
+    function say(msg) { if (!status) return; status.textContent = msg; clearTimeout(timer); timer = setTimeout(function () { status.textContent = ""; }, 3500); }
+    function fallback(text) {
+      var ta = document.createElement("textarea");
+      ta.value = text; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.top = "-1000px"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      var ok = false; try { ok = document.execCommand("copy"); } catch (e) {}
+      document.body.removeChild(ta); return ok;
+    }
+    function selectPre(pre) {
+      try { var r = document.createRange(); r.selectNodeContents(pre); var s = window.getSelection(); s.removeAllRanges(); s.addRange(r); } catch (e) {}
+    }
+    document.querySelectorAll("button[data-copy]").forEach(function (btn) {
+      var label = btn.textContent;
+      btn.addEventListener("click", function () {
+        var pre = document.getElementById(btn.getAttribute("data-copy"));
+        if (!pre) return;
+        var text = pre.textContent;
+        var done = function () { btn.textContent = "Copied"; say("Copied to your clipboard."); setTimeout(function () { btn.textContent = label; }, 2000); };
+        var fail = function () {
+          if (fallback(text)) { done(); } else { selectPre(pre); say("Couldn't copy automatically. The text is selected; copy it with your device's copy command."); }
+        };
+        if (navigator.clipboard && window.isSecureContext) { navigator.clipboard.writeText(text).then(done, fail); } else { fail(); }
+      });
+    });
+    /* Open the matching file when a link points at it, and open it before printing. */
+    function openTarget() { var id = location.hash.slice(1); if (!id) return; var el = document.getElementById(id); if (el && el.tagName === "DETAILS") el.open = true; }
+    openTarget(); window.addEventListener("hashchange", openTarget);
+    var wasOpen = [];
+    window.addEventListener("beforeprint", function () { wasOpen = []; document.querySelectorAll("details.rc-file").forEach(function (d) { wasOpen.push(d.open); d.open = true; }); });
+    window.addEventListener("afterprint", function () { document.querySelectorAll("details.rc-file").forEach(function (d, i) { d.open = wasOpen[i]; }); });
+  })();
+  </script>
+<footer class="site-footer">
+    <nav aria-label="Footer">
+      <a href="/essays/">Essays</a><span class="sep" aria-hidden="true">·</span>
+      <a href="/books/">Books</a><span class="sep" aria-hidden="true">·</span>
+      <a href="/books/#readers-companion">The Reader's Companion</a><span class="sep" aria-hidden="true">·</span>
+      <a href="/about/">About</a><span class="sep" aria-hidden="true">·</span>
+      <a href="/rss.xml">Full-text RSS</a><span class="sep" aria-hidden="true">·</span>
+      <a href="https://www.amazon.com/stores/author/B0HW2MSX62" rel="me">Amazon Author page</a><span class="sep" aria-hidden="true">·</span>
+      <a href="https://x.com/Keithmmb" rel="me">@Keithmmb on X</a>
+    </nav>
+    <p class="copy">© 2026 Keith Soyars</p>
+  </footer>
+</body>
+</html>
