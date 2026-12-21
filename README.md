@@ -18,7 +18,8 @@ keithsoyars-site/
 ├── sitemap.xml                     Sitemap (canonical URLs)
 ├── robots.txt                      Points to the sitemap
 ├── llms.txt                        Plain summary for AI readers
-├── favicon.svg                     KS monogram
+├── favicon.ico                     K monogram (16/32/48/64)
+├── favicon.svg                     K monogram
 ├── README.md
 └── assets/
     ├── css/styles.css              All styling, including the Paper / Day / Night themes
