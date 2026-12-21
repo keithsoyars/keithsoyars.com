@@ -1,0 +1,4 @@
+# Serve The Third Round routes with HTTP 200 whether or not the URL has a trailing slash.
+/third-round /third-round/ 200
+/third-round/case-file /third-round/case-file/ 200
+/third-round/privacy-policy /third-round/privacy-policy/ 200

@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Third Round — 3-Round Nonfiction Essay &amp; Chapter Teardown with Voice-Fidelity Audit | Keith Soyars</title>
+  <meta name="description" content="Stop paying yes-man AI to flatter your draft. 3-round adversarial teardowns of nonfiction essays, articles, and chapters with a Voice-Fidelity Audit. One-time fee, no subscription.">
+  <meta name="theme-color" content="#FBF7EF">
+  <style>
+    :root {
+      --bg: #FBF7EF;
+      --surface: #F4EFE4;
+      --ink: #1F1D1A;
+      --ink-2: #575148;
+      --ink-3: #6F6A5C;
+      --border: #E2DACB;
+      --accent: #8B3A2B;
+      --accent-hover: #702D20;
+      --ok: #2E5E4E;
+      --serif: "Source Serif 4", "Fraunces", Georgia, "Times New Roman", serif;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --max: 720px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #161513;
+        --surface: #201E1B;
+        --ink: #EFEAE0;
+        --ink-2: #B8B0A4;
+        --ink-3: #8D867B;
+        --border: #322E29;
+        --accent: #D47A67;
+        --accent-hover: #E09180;
+        --ok: #6FB39C;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { font-size: 17px; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--serif);
+      line-height: 1.65;
+      padding: 0 1.25rem 4rem;
+    }
+    header, main, footer {
+      max-width: var(--max);
+      margin: 0 auto;
+    }
+    header {
+      padding: 1.5rem 0 1rem;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      font-family: var(--sans);
+      font-size: 0.88rem;
+    }
+    header a { color: var(--ink-2); text-decoration: none; }
+    header a:hover { color: var(--ink); text-decoration: underline; }
+    .site-mark { font-weight: 600; color: var(--ink); letter-spacing: 0.01em; }
+    .eyebrow {
+      font-family: var(--sans);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 2.5rem 0 0.75rem;
+    }
+    h1 {
+      font-size: clamp(1.85rem, 5vw, 2.55rem);
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      margin: 0 0 1rem;
+      font-weight: 600;
+    }
+    h2 {
+      font-size: 1.45rem;
+      line-height: 1.25;
+      margin: 3rem 0 0.85rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border);
+      font-weight: 600;
+    }
+    h3 {
+      font-size: 1.12rem;
+      line-height: 1.3;
+      margin: 0 0 0.4rem;
+      font-weight: 600;
+    }
+    p { margin: 0 0 1.1rem; color: var(--ink); }
+    .lead {
+      font-size: 1.1rem;
+      color: var(--ink-2);
+      margin-bottom: 1.6rem;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin: 1.5rem 0 0.5rem;
+    }
+    .btn {
+      display: inline-block;
+      font-family: var(--sans);
+      font-size: 0.92rem;
+      font-weight: 600;
+      padding: 0.75rem 1.2rem;
+      border-radius: 6px;
+      text-decoration: none;
+      border: 1px solid transparent;
+      cursor: pointer;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #FFFDF9;
+    }
+    .btn-primary:hover { background: var(--accent-hover); }
+    @media (prefers-color-scheme: dark) {
+      .btn-primary, .btn-primary:hover { color: #161513; }
+    }
+    .btn-secondary {
+      background: transparent;
+      color: var(--ink);
+      border-color: var(--border);
+    }
+    .btn-secondary:hover { border-color: var(--ink-2); }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.35rem 1.4rem;
+      margin: 1.5rem 0;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+      margin: 1.25rem 0;
+    }
+    @media (min-width: 620px) {
+      .grid-2 { grid-template-columns: 1fr 1fr; }
+    }
+    .card {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.3rem 1.35rem;
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .price {
+      font-family: var(--sans);
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin: 0.25rem 0 0.5rem;
+    }
+    .price span {
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--ink-3);
+    }
+    ul, ol {
+      margin: 0.5rem 0 1.1rem;
+      padding-left: 1.25rem;
+      color: var(--ink-2);
+    }
+    li { margin-bottom: 0.45rem; }
+    li strong { color: var(--ink); }
+    .meta {
+      font-family: var(--sans);
+      font-size: 0.82rem;
+      color: var(--ink-3);
+    }
+    .guarantee {
+      border-left: 3px solid var(--ok);
+      padding: 0.25rem 0 0.25rem 1.15rem;
+      margin: 1.25rem 0;
+    }
+    .pill {
+      display: inline-block;
+      font-family: var(--sans);
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-2);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.15rem 0.55rem;
+      margin-bottom: 0.5rem;
+    }
+    .ba-label {
+      font-family: var(--sans);
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin: 0 0 0.5rem;
+      color: var(--ink-3);
+    }
+    .ba-before { border-top: 3px solid var(--accent); }
+    .ba-after { border-top: 3px solid var(--ok); }
+    .ba-card p:last-child { margin-bottom: 0; }
+    .confid {
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--ok);
+      border-radius: 8px;
+      background: var(--bg);
+      padding: 0.9rem 1.1rem;
+      margin: 1.1rem 0 0.25rem;
+    }
+    .confid .confid-h {
+      font-family: var(--sans);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink-2);
+      margin: 0 0 0.4rem;
+    }
+    .confid ul { margin: 0; }
+    .confid li { margin-bottom: 0.3rem; }
+    footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      font-family: var(--sans);
+      font-size: 0.8rem;
+      color: var(--ink-3);
+      line-height: 1.55;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="site-mark" href="/">Keith Soyars</a>
+    <nav aria-label="Section links">
+      <a href="/third-round/#preview">Free Preview</a> &middot;
+      <a href="/third-round/#pricing">Pricing</a> &middot;
+      <a href="/third-round/#case-files">Case File</a> &middot;
+      <a href="/third-round/#privacy">Privacy</a>
+    </nav>
+  </header>
+
+  <main>
+    <p class="eyebrow">The Third Round &mdash; Adversarial Nonfiction Teardown</p>
+    <h1>Find the blind spots in your nonfiction before your readers do.</h1>
+    <p class="lead">
+      Standard AI smooths your writing into generic prose and politely agrees with weak drafts.
+      <strong>The Third Round</strong> runs three isolated adversarial passes—a structural critique, a skeptical fresh-reader panel, and a <strong>Voice-Fidelity Audit</strong>—so your nonfiction essay, article, or chapter gets sharper before you publish, without losing your voice.
+    </p>
+    <div class="actions">
+      <a class="btn btn-primary" href="/third-round/#preview">Try Free Round 1 Preview</a>
+      <a class="btn btn-secondary" href="/third-round/#case-files">Read the Public Case File</a>
+    </div>
+    <p class="meta">One-time payment &middot; No subscription &middot; No account required &middot; AI-assisted, reviewed by Keith Soyars</p>
+
+    <section id="preview" class="panel" aria-labelledby="preview-h">
+      <span class="pill">Zero-Friction Sample</span>
+      <h3 id="preview-h">Free Round 1 Preview — Test It Before Spending $1</h3>
+      <p>
+        Send <strong>1&ndash;2 pages of your nonfiction essay, article, or chapter</strong> (up to 1,500 words).
+        You receive an unvarnished Round 1 Structural &amp; Intellectual Critique showing the sharpest logic holes, hidden assumptions, or dead weight—with no account and no credit card.
+      </p>
+      <div class="confid" aria-labelledby="confid-h">
+        <p class="confid-h" id="confid-h">Your draft stays yours</p>
+        <ul>
+          <li><strong>You keep 100% ownership and rights</strong> to your work.</li>
+          <li><strong>We never share, quote, or reuse</strong> a word of your draft or ideas with anyone else. Your draft is used only to prepare your critique.</li>
+          <li><strong>Draft deleted within 24 hours of delivery</strong> (logged, including Tally and email Trash); delivered report deleted on Day 8.</li>
+        </ul>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://tally.so/r/zEeXBE?tier=preview">Send pages for a free Round 1 preview</a>
+      </div>
+      <p class="meta">Your free Round 1 preview is emailed to you within 24 hours of submission. AI-assisted, reviewed by Keith Soyars before delivery. To keep the 24-hour promise, we accept up to 5 free previews per day during this test.</p>
+      <p class="meta"><strong>Not accepted:</strong> fiction, or submissions that ask for legal or medical advice.</p>
+      <p class="meta">AI-assisted 3-round critique, reviewed by Keith Soyars before delivery. Your pages are deleted within 24 hours of delivery, and each deletion is recorded in a deletion log.</p>
+    </section>
+
+    <section aria-labelledby="how-h">
+      <h2 id="how-h">How the Three Rounds Work</h2>
+      <ol>
+        <li><strong>Round 1 — Structural &amp; Intellectual Critique:</strong> Attacks weak premises, buried theses, missing evidence, and hidden math or logic holes.</li>
+        <li><strong>Round 2 — Skeptical Fresh-Reader Panel &amp; Dead-Weight Cut:</strong> Runs your work past three distinct skeptical lenses (never cheerleaders) to expose exact drop-off points, unpriced risks, and redundant sections to cut.</li>
+        <li><strong>Round 3 — Voice-Fidelity Audit:</strong> Audits every cut against your untouched original so your cadence stays intact with zero AI clichés.</li>
+      </ol>
+    </section>
+
+    <section id="before-after" aria-labelledby="ba-h">
+      <h2 id="ba-h">See One Cut Up Close</h2>
+      <p class="meta"><span class="pill">Illustrative Public Case File</span><br>An illustrative excerpt from the Public Case File, <em>Why Nobody Finishes Hard Books Anymore</em>: the opening paragraph of the untouched draft, and the paragraph the tightened version opens with instead. Not a customer draft or a testimonial.</p>
+      <div class="grid grid-2">
+        <article class="card ba-card ba-before">
+          <div>
+            <p class="ba-label">Before &middot; Original opening [P1] &middot; 72 words</p>
+            <p>In today&rsquo;s fast-paced digital world, it seems to me that people are reading far less than they used to, and even when they do pick up a book, they rarely finish anything truly difficult. Smartphones, social media feeds, and endless streaming options compete for every spare minute of our day. Almost everyone I know has a nightstand stacked with half-read books they bought with good intentions and abandoned somewhere around chapter two.</p>
+          </div>
+        </article>
+        <article class="card ba-card ba-after">
+          <div>
+            <p class="ba-label">After &middot; New opening (moved up from [P3]) &middot; 44 words</p>
+            <p>Watch the same person who &ldquo;can&rsquo;t finish&rdquo; a difficult book spend four straight hours researching a used truck, arguing in a niche forum, or studying a complex video-game build. Their attention isn&rsquo;t broken. They can concentrate for hours the moment the payoff is visible.</p>
+          </div>
+        </article>
+      </div>
+      <p><strong>What the rounds caught:</strong> Round 1 flagged [P1] as throat-clearing clich&eacute; hiding a thesis buried in paragraph 4, and Round 2&rsquo;s skeptical reader called the first line an &ldquo;immediate drop-off risk,&rdquo; so the clich&eacute;d opening was cut (72 words &rarr; 44; the full essay went from 642 to 418 words), while Round 3 kept the author&rsquo;s own concrete observation in the author&rsquo;s voice instead of a generic rewrite.</p>
+      <p><a href="/third-round/case-file/">Read the full Public Case File, all three rounds and the Voice-Fidelity Audit &rarr;</a></p>
+    </section>
+
+    <section id="pricing" aria-labelledby="pricing-h">
+      <h2 id="pricing-h">One Writing Track, Two Sizes (One-Time, No Subscriptions)</h2>
+      <div class="grid grid-2">
+        <article class="card">
+          <div>
+            <span class="pill">Writing &middot; Voice-Fidelity Audit</span>
+            <h3>Essay / Article Teardown</h3>
+            <p class="price">$29 <span>one-time, up to 5,000 words</span></p>
+            <p class="meta"><strong>Nonfiction only:</strong> essays, Substack/newsletter drafts, and articles.</p>
+            <ul>
+              <li>Round 1 thesis, evidence &amp; structural teardown</li>
+              <li>Round 2 skeptical fresh-reader drop-off &amp; dead-weight cut list</li>
+              <li>Round 3 <strong>Voice-Fidelity Audit</strong> against your untouched original</li>
+              <li>Before-vs-after diff with AI-isms flagged &amp; reverted</li>
+            </ul>
+          </div>
+          <a class="btn btn-primary" href="https://buy.stripe.com/dRm7sL7pX9vg0hs2WxeZ200">Buy the $29 Essay / Article Teardown</a>
+        </article>
+
+        <article class="card">
+          <div>
+            <span class="pill">Writing &middot; Voice-Fidelity Audit</span>
+            <h3>Long-Form / Multi-Chapter Nonfiction Teardown</h3>
+            <p class="price">$79 <span>one-time, up to 20,000 words</span></p>
+            <p class="meta"><strong>Nonfiction only:</strong> long nonfiction pieces, guides, and several nonfiction book chapters.</p>
+            <ul>
+              <li>Full-arc structural audit across the whole piece</li>
+              <li>Chapter-by-chapter redundancy &amp; drop-off map</li>
+              <li>Skeptical fresh-reader panel &amp; dead-weight cut list</li>
+              <li>Whole-piece <strong>Voice-Fidelity Audit</strong> and before-vs-after diff</li>
+            </ul>
+          </div>
+          <a class="btn btn-primary" href="https://buy.stripe.com/fZu6oHeSp4aW6FQ9kVeZ201">Buy the $79 Long-Form Teardown</a>
+        </article>
+      </div>
+
+      <div class="panel">
+        <h3>After You Pay</h3>
+        <p>After checkout, Stripe takes you straight to a short intake form where you upload or paste your draft. If the form doesn&rsquo;t open, use the intake link in your Stripe receipt email, or email us at <code>thirdround@keithsoyars.com</code>. The 24-hour turnaround starts when we receive your draft.</p>
+      </div>
+
+      <div class="panel">
+        <h3>Optional Add-Ons (One-Time)</h3>
+        <ul>
+          <li><strong>+$19 Voice &amp; Context <code>.md</code> File:</strong> A portable Markdown guide extracted from your own text—capturing your cadence, rhetorical habits, and taboo AI clichés so any AI stops flattering you. Add it at checkout: it appears as an optional add-on on both the $29 and $79 checkout pages.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="reviewer" aria-labelledby="reviewer-h">
+      <h2 id="reviewer-h">Who Reviews Your Draft</h2>
+      <p>Every report is reviewed before delivery by Keith Soyars, who writes essays on reading, human nature, and the ideas that shape how we see, and is the author of <em>Stop Re-Explaining Yourself to AI</em> and <em>A Shadow Beside You</em>. <a href="https://keithsoyars.com/">Read Keith&rsquo;s essays</a>.</p>
+    </section>
+
+    <section id="delivery" aria-labelledby="delivery-h">
+      <h2 id="delivery-h">Delivery Terms</h2>
+      <ul>
+        <li><strong>Turnaround:</strong> Delivered by email within <strong>24 hours</strong> of submission. Paid reports are due within 24 hours of receiving your draft through the intake form.</li>
+        <li><strong>How it is made:</strong> AI-assisted 3-round critique, reviewed by Keith Soyars before delivery.</li>
+        <li><strong>Accepted formats:</strong> <code>.docx</code>, <code>.txt</code>, <code>.md</code>, text-selectable <code>.pdf</code>, or pasted plain text.</li>
+        <li><strong>Word limits:</strong> Free preview up to 1,500 words; $29 up to 5,000 words; $79 up to 20,000 words. If a submission is over its tier cap, work is paused before it starts: you can trim or split it to the cap, pay the difference to the next tier, or get a 100% refund within 24 hours.</li>
+        <li><strong>Scope:</strong> Nonfiction essays, Substack/newsletter drafts, articles, and nonfiction book chapters only. Fiction (novels, short stories) is not accepted in Phase 1. Legal or medical submissions are not accepted.</li>
+        <li><strong>Seller:</strong> The Third Round is operated by Keith Soyars (keithsoyars.com). Contact: <code>thirdround@keithsoyars.com</code>.</li>
+      </ul>
+    </section>
+
+    <section id="case-files" aria-labelledby="cases-h">
+      <h2 id="cases-h">Read the Public Case File First</h2>
+      <p>No cherry-picked testimonials. Read one complete, start-to-finish illustrative Case File and judge the rigor yourself:</p>
+      <div class="grid grid-2">
+        <article class="card">
+          <div>
+            <span class="pill">Illustrative Public Case File</span>
+            <h3>Essay Teardown + Voice Audit</h3>
+            <p><em>Why Nobody Finishes Hard Books Anymore</em></p>
+            <p class="meta">642 words tightened to 418 words (-35% dead weight) while preserving 100% of original metaphors (9.4/10 Voice-Fidelity Score — Illustrative (self-assessed against our 5-point Voice-Fidelity Rubric)).</p>
+          </div>
+          <a class="btn btn-secondary" href="/third-round/case-file/">Read the Case File</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="privacy" aria-labelledby="privacy-h">
+      <h2 id="privacy-h">Phase 1 Privacy Pledge</h2>
+      <ul>
+        <li><strong>How it is made:</strong> AI-assisted 3-round critique, reviewed by Keith Soyars before delivery.</li>
+        <li><strong>Your draft:</strong> Deleted from every place it is stored within <strong>24 hours of delivery</strong>, and each deletion is recorded in a deletion log.</li>
+        <li><strong>Your report:</strong> We keep only the delivered report and a minimal order record until <strong>Day 8</strong>. The delivery day counts as Day 0, and refund requests are accepted through Day 7. The report is deleted 8 calendar days after delivery (Day 8) and that deletion is logged.</li>
+        <li><strong>Full details:</strong> See our <a href="/third-round/privacy-policy/">Privacy Policy &amp; Terms</a>.</li>
+        <li><strong>No Accounts, No Subscriptions:</strong> Pay once for the audit you need—no recurring billing trap.</li>
+      </ul>
+
+      <h2 id="guarantee">The Blind-Spot Money-Back Guarantee</h2>
+      <div class="guarantee">
+        <p>
+          <strong>If Round 1 and Round 2 don&rsquo;t catch at least one concrete blind spot, logic hole, or dead-weight cut you missed, reply within 7 days for a 100% refund—no forms, no debate.</strong>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      <strong>Informational Disclaimer:</strong> The Third Round provides structured editorial critique of writing for informational purposes only. It is not legal, financial, tax, medical, or investment advice. We do not accept submissions that ask for legal or medical advice.
+    </p>
+    <p><a href="/third-round/privacy-policy/">Privacy Policy &amp; Terms</a> &middot; Operated by Keith Soyars &middot; Contact: thirdround@keithsoyars.com</p>
+    <p>&copy; 2026 Keith Soyars</p>
+  </footer>
+</body>
+</html>
