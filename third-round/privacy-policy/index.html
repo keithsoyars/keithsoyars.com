@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy &amp; Terms — The Third Round | Keith Soyars</title>
+  <meta name="description" content="Privacy Policy and Terms of Service for The Third Round, operated by Keith Soyars.">
+  <meta name="theme-color" content="#FBF7EF">
+  <style>
+    :root {
+      --bg: #FBF7EF;
+      --surface: #F4EFE4;
+      --ink: #1F1D1A;
+      --ink-2: #575148;
+      --ink-3: #6F6A5C;
+      --border: #E2DACB;
+      --accent: #8B3A2B;
+      --accent-hover: #702D20;
+      --ok: #2E5E4E;
+      --serif: "Source Serif 4", "Fraunces", Georgia, "Times New Roman", serif;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --max: 720px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #161513;
+        --surface: #201E1B;
+        --ink: #EFEAE0;
+        --ink-2: #B8B0A4;
+        --ink-3: #8D867B;
+        --border: #322E29;
+        --accent: #D47A67;
+        --accent-hover: #E09180;
+        --ok: #6FB39C;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { font-size: 17px; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--serif);
+      line-height: 1.65;
+      padding: 0 1.25rem 4rem;
+    }
+    header, main, footer {
+      max-width: var(--max);
+      margin: 0 auto;
+    }
+    header {
+      padding: 1.5rem 0 1rem;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      font-family: var(--sans);
+      font-size: 0.88rem;
+    }
+    header a { color: var(--ink-2); text-decoration: none; }
+    header a:hover { color: var(--ink); text-decoration: underline; }
+    .site-mark { font-weight: 600; color: var(--ink); letter-spacing: 0.01em; }
+    .eyebrow {
+      font-family: var(--sans);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 2.5rem 0 0.75rem;
+    }
+    h1 {
+      font-size: clamp(1.85rem, 5vw, 2.55rem);
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      margin: 0 0 1rem;
+      font-weight: 600;
+    }
+    h2 {
+      font-size: 1.45rem;
+      line-height: 1.25;
+      margin: 3rem 0 0.85rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border);
+      font-weight: 600;
+    }
+    h3 {
+      font-size: 1.12rem;
+      line-height: 1.3;
+      margin: 0 0 0.4rem;
+      font-weight: 600;
+    }
+    p { margin: 0 0 1.1rem; color: var(--ink); }
+    .lead {
+      font-size: 1.1rem;
+      color: var(--ink-2);
+      margin-bottom: 1.6rem;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin: 1.5rem 0 0.5rem;
+    }
+    .btn {
+      display: inline-block;
+      font-family: var(--sans);
+      font-size: 0.92rem;
+      font-weight: 600;
+      padding: 0.75rem 1.2rem;
+      border-radius: 6px;
+      text-decoration: none;
+      border: 1px solid transparent;
+      cursor: pointer;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #FFFDF9;
+    }
+    .btn-primary:hover { background: var(--accent-hover); }
+    @media (prefers-color-scheme: dark) {
+      .btn-primary, .btn-primary:hover { color: #161513; }
+    }
+    .btn-secondary {
+      background: transparent;
+      color: var(--ink);
+      border-color: var(--border);
+    }
+    .btn-secondary:hover { border-color: var(--ink-2); }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.35rem 1.4rem;
+      margin: 1.5rem 0;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+      margin: 1.25rem 0;
+    }
+    @media (min-width: 620px) {
+      .grid-2 { grid-template-columns: 1fr 1fr; }
+    }
+    .card {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.3rem 1.35rem;
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .price {
+      font-family: var(--sans);
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin: 0.25rem 0 0.5rem;
+    }
+    .price span {
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--ink-3);
+    }
+    ul, ol {
+      margin: 0.5rem 0 1.1rem;
+      padding-left: 1.25rem;
+      color: var(--ink-2);
+    }
+    li { margin-bottom: 0.45rem; }
+    li strong { color: var(--ink); }
+    .meta {
+      font-family: var(--sans);
+      font-size: 0.82rem;
+      color: var(--ink-3);
+    }
+    .guarantee {
+      border-left: 3px solid var(--ok);
+      padding: 0.25rem 0 0.25rem 1.15rem;
+      margin: 1.25rem 0;
+    }
+    .pill {
+      display: inline-block;
+      font-family: var(--sans);
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-2);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.15rem 0.55rem;
+      margin-bottom: 0.5rem;
+    }
+    footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      font-family: var(--sans);
+      font-size: 0.8rem;
+      color: var(--ink-3);
+      line-height: 1.55;
+    }
+  </style>
+  <style>hr { border: 0; border-top: 1px solid var(--border); margin: 1.5rem 0; } main a, footer a { color: var(--accent); }</style>
+</head>
+<body>
+  <header>
+    <a class="site-mark" href="/">Keith Soyars</a>
+    <nav aria-label="Section links"><a href="/third-round/">The Third Round</a> &middot; <a href="/third-round/privacy-policy/">Privacy &amp; Terms</a></nav>
+  </header>
+  <main>
+<h1>The Third Round — Privacy Policy &amp; Terms of Service (Phase 1)</h1>
+<p class="meta"><strong>Operated by:</strong> Keith Soyars (<code>keithsoyars.com</code>). Contact: <code>thirdround@keithsoyars.com</code>.<br>
+<strong>Last updated:</strong> December 21, 2026.</p>
+<hr>
+<h2>Part 1 — Privacy Policy (plain English)</h2>
+<h3>What we collect</h3>
+<ul>
+<li><strong>Your email address</strong>, so we can deliver your preview or report and answer questions.</li>
+<li><strong>The draft you send</strong> (pasted text or an uploaded file).</li>
+<li><strong>Order details</strong> for paid orders: which tier you bought, the amount, and the date. Payments are processed by <strong>Stripe</strong>. We never see or store your full card number; Stripe handles card details under its own privacy policy.</li>
+</ul>
+<h3>How your draft is used</h3>
+<ul>
+<li>Your draft is used only to prepare your critique. <strong>AI-assisted 3-round critique, reviewed by Keith Soyars before delivery.</strong></li>
+<li><strong>AI tools:</strong> AI tools help prepare your critique, and Keith Soyars reviews it before delivery.</li>
+<li>We do not sell your draft, report, or email address, and we do not use them for marketing lists.</li>
+</ul>
+<h3>How long we keep things</h3>
+<div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%;font-size:0.92rem">
+<tr><th style="border:1px solid var(--border);padding:0.4rem 0.5rem;text-align:left;vertical-align:top">Item</th><th style="border:1px solid var(--border);padding:0.4rem 0.5rem;text-align:left;vertical-align:top">Kept until</th><th style="border:1px solid var(--border);padding:0.4rem 0.5rem;text-align:left;vertical-align:top">Then</th></tr>
+<tr><td style="border:1px solid var(--border);padding:0.4rem 0.5rem;text-align:left;vertical-align:top"><strong>Your submitted draft</strong> (and working copies)</td><td style="border:1px solid var(--border);padding:0.4rem 0.5rem;text-align:left;vertical-align:top"><strong>24 hours after your report or preview is delivered</strong></td><td style="border:1px solid var(--border);padding:0.4rem 0.5rem;text-align:left;vertical-align:top">Deleted from every place it is stored: the intake form host (including its Trash, which is emptied by hand), our email inbox and sent folder, AI sessions/workspaces, local working folders, trash bins, and backups where possible (otherwise when backups expire). Each deletion is recorded in a deletion log.</td></tr>
+<tr><td style="border:1px solid var(--border);padding:0.4rem 0.5rem;text-align:left;vertical-align:top"><strong>Your delivered report</strong></td><td style="border:1px solid var(--border);padding:0.4rem 0.5rem;text-align:left;vertical-align:top"><strong>8 calendar days after delivery</strong> (delivery day = Day 0)</td><td style="border:1px solid var(--border);padding:0.4rem 0.5rem;text-align:left;vertical-align:top">Kept, with a minimal order record, only so we can check any refund request made through Day 7. Deleted on Day 8, and the deletion is logged.</td></tr>
+<tr><td style="border:1px solid var(--border);padding:0.4rem 0.5rem;text-align:left;vertical-align:top"><strong>Minimal order record</strong> (order ID, email, tier, amount, delivery date)</td><td style="border:1px solid var(--border);padding:0.4rem 0.5rem;text-align:left;vertical-align:top">As long as needed for payment, refund, and tax records</td><td style="border:1px solid var(--border);padding:0.4rem 0.5rem;text-align:left;vertical-align:top">Contains no draft or report text.</td></tr>
+<tr><td style="border:1px solid var(--border);padding:0.4rem 0.5rem;text-align:left;vertical-align:top"><strong>Deletion log</strong></td><td style="border:1px solid var(--border);padding:0.4rem 0.5rem;text-align:left;vertical-align:top">Ongoing</td><td style="border:1px solid var(--border);padding:0.4rem 0.5rem;text-align:left;vertical-align:top">Contains only IDs, dates, and yes/no deletion flags. No customer text.</td></tr>
+</table></div>
+<h3>Your choices</h3>
+<ul>
+<li>You can ask us to delete your draft or report sooner by emailing <code>thirdround@keithsoyars.com</code>.</li>
+<li>You can ask what minimal order information we hold about you.</li>
+</ul>
+<hr>
+<h2>Part 2 — Terms of Service (basic)</h2>
+<h3>1. Who we are</h3>
+<p>The Third Round is operated by <strong>Keith Soyars</strong> (<code>keithsoyars.com</code>). Contact: <code>thirdround@keithsoyars.com</code>.</p>
+<h3>2. What we offer (Phase 1)</h3>
+<ul>
+<li><strong>Free Round 1 Preview:</strong> Round 1 Structural &amp; Intellectual Critique of up to 1,500 words, emailed within 24 hours of submission. AI-assisted, reviewed by Keith Soyars before delivery. Limited to 5 free previews per day during the launch test.</li>
+<li><strong>$29 Essay / Article Teardown:</strong> up to 5,000 words.</li>
+<li><strong>$79 Long-Form / Multi-Chapter Nonfiction Teardown:</strong> up to 20,000 words.</li>
+<li><strong>+$19 Voice &amp; Context <code>.md</code> File:</strong> optional add-on.</li>
+<li>All paid tiers are one-time payments. There is no subscription.</li>
+</ul>
+<h3>3. How the critique is made</h3>
+<p><strong>AI-assisted 3-round critique, reviewed by Keith Soyars before delivery.</strong></p>
+<h3>4. Scope</h3>
+<ul>
+<li><strong>Nonfiction only</strong> in Phase 1: nonfiction essays, Substack/newsletter drafts, articles, and nonfiction book chapters. Fiction is not accepted; if fiction is submitted, we delete it and refund any payment in full.</li>
+<li><strong>Not accepted:</strong> submissions that ask for legal or medical advice or decisions. If one is submitted, we delete it and refund any payment in full.</li>
+</ul>
+<h3>5. File formats</h3>
+<p>We accept <code>.docx</code>, <code>.txt</code>, <code>.md</code>, text-selectable <code>.pdf</code>, or pasted plain text. If a file can't be read, we'll ask for a supported format; the turnaround starts when a usable file arrives.</p>
+<h3>6. Word limits</h3>
+<p>If a submission is over its tier's word limit, we pause before starting work. You can (a) trim or split it to the limit, (b) pay the difference to the next tier, or (c) get a 100% refund within 24 hours.</p>
+<h3>7. Delivery</h3>
+<p>Reports are delivered by email within <strong>24 hours</strong> of submission (or of receiving a usable file).</p>
+<h3>8. Payments and sending your draft</h3>
+<p>Payments are processed by <strong>Stripe</strong>. Prices are in US dollars. After payment, Stripe takes you to the intake form where you upload or paste your draft; the same link is in your Stripe receipt email. The 24-hour turnaround starts when we receive your draft.</p>
+<h3>9. Refunds</h3>
+<ul>
+<li><strong>Blind-Spot Money-Back Guarantee:</strong> If Round 1 and Round 2 don't catch at least one concrete blind spot, logic hole, or dead-weight cut you missed, reply to your delivery email within <strong>7 days</strong> of delivery (through Day 7, counting the delivery day as Day 0) for a 100% refund—no forms, no debate.</li>
+<li>We keep only the delivered report and a minimal order record until Day 8 (8 calendar days after delivery) so a refund request can be checked; the report is then deleted.</li>
+<li>Approved refunds are issued within 3 business days.</li>
+<li>Refunds for declined submissions (fiction, legal/medical) and over-limit refunds are issued as described above.</li>
+</ul>
+<h3>10. Deletion</h3>
+<p>Your submitted draft is deleted within 24 hours of delivery. Your delivered report is deleted on Day 8 (8 calendar days after delivery). See the Privacy Policy above.</p>
+<h3>11. Late delivery</h3>
+<p>If we miss the 24-hour turnaround, you may ask for a full refund.</p>
+<h3>12. Your Voice &amp; Context .md File</h3>
+<p>The +$19 .md file is yours to keep. Our copy follows the same Day 8 deletion as your report.</p>
+<h3>13. Informational disclaimer</h3>
+<p>The Third Round provides structured editorial critique of writing for informational purposes only. It is not legal, financial, tax, medical, or investment advice.</p>
+<h3>14. Your content</h3>
+<p>You keep all rights to your writing. We claim no ownership of your draft or of the report we deliver to you.</p>
+  </main>
+  <footer>
+    <p><a href="/third-round/">Back to The Third Round</a> &middot; <a href="/third-round/privacy-policy/">Privacy Policy &amp; Terms</a> &middot; Operated by Keith Soyars &middot; Contact: thirdround@keithsoyars.com</p>
+    <p>&copy; 2026 Keith Soyars</p>
+  </footer>
+</body>
+</html>
