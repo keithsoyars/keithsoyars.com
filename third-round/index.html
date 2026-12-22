@@ -16,8 +16,11 @@
   <meta name="theme-color" content="#FBF7EF">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script>(function(){var d=document.documentElement;try{var t=localStorage.getItem('ks-theme');if(t!=='paper'&&t!=='day'&&t!=='night'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'night':'paper';}d.setAttribute('data-theme',t);}catch(e){d.setAttribute('data-theme','paper');}})();</script>
+  <script src="/assets/js/site.js" defer></script>
   <style>
-    :root {
+    :root,
+    :root[data-theme="paper"] {
       --bg: #FBF7EF;
       --surface: #F4EFE4;
       --ink: #1F1D1A;
@@ -31,9 +34,34 @@
       --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
       --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
       --max: 720px;
+      color-scheme: light;
+    }
+    :root[data-theme="day"] {
+      --bg: #FFFFFF;
+      --surface: #F6F6F6;
+      --ink: #1A1A1A;
+      --ink-2: #4F4F4F;
+      --ink-3: #5F5F5F;
+      --border: #E6E6E6;
+      --accent: #8B3A2B;
+      --accent-hover: #702D20;
+      --ok: #2E5E4E;
+      color-scheme: light;
+    }
+    :root[data-theme="night"] {
+      --bg: #161513;
+      --surface: #201E1B;
+      --ink: #EFEAE0;
+      --ink-2: #B8B0A4;
+      --ink-3: #8D867B;
+      --border: #322E29;
+      --accent: #D47A67;
+      --accent-hover: #E09180;
+      --ok: #6FB39C;
+      color-scheme: dark;
     }
     @media (prefers-color-scheme: dark) {
-      :root {
+      :root:not([data-theme]) {
         --bg: #161513;
         --surface: #201E1B;
         --ink: #EFEAE0;
@@ -43,6 +71,7 @@
         --accent: #D47A67;
         --accent-hover: #E09180;
         --ok: #6FB39C;
+        color-scheme: dark;
       }
     }
     * { box-sizing: border-box; }
@@ -66,13 +95,50 @@
       border-bottom: 1px solid var(--border);
       display: flex;
       justify-content: space-between;
-      align-items: baseline;
+      align-items: center;
       gap: 1rem;
       font-family: var(--sans);
       font-size: 0.88rem;
     }
     header a { color: var(--ink-2); text-decoration: none; }
     header a:hover { color: var(--ink); text-decoration: underline; }
+    .header-tools {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      flex-wrap: wrap;
+      gap: 0.55rem 0.85rem;
+    }
+    .theme-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      min-height: 44px;
+      min-width: 44px;
+      padding: 0 0.7rem;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: transparent;
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+    .theme-toggle:hover { border-color: var(--ink-2); }
+    .theme-toggle .theme-dot {
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+      border: 1.5px solid currentColor;
+      background: transparent;
+    }
+    :root[data-theme="day"] .theme-toggle .theme-dot { background: currentColor; }
+    :root[data-theme="night"] .theme-toggle .theme-dot { background: linear-gradient(90deg, currentColor 50%, transparent 50%); }
+    .theme-toggle[hidden] { display: none; }
+    @media (max-width: 619px) {
+      header { flex-wrap: wrap; align-items: flex-start; }
+      .header-tools { width: 100%; justify-content: space-between; }
+    }
     .site-mark { font-weight: 600; color: var(--ink); letter-spacing: 0.01em; }
     .eyebrow {
       font-family: var(--sans);
@@ -132,8 +198,11 @@
       color: #FFFDF9;
     }
     .btn-primary:hover { background: var(--accent-hover); color: #FFFDF9; }
+    :root[data-theme="night"] .btn-primary,
+    :root[data-theme="night"] .btn-primary:hover { color: #161513; }
     @media (prefers-color-scheme: dark) {
-      .btn-primary, .btn-primary:hover { color: #161513; }
+      :root:not([data-theme]) .btn-primary,
+      :root:not([data-theme]) .btn-primary:hover { color: #161513; }
     }
     .btn-secondary {
       background: transparent;
@@ -240,6 +309,46 @@
     }
     .confid ul { margin: 0; }
     .confid li { margin-bottom: 0.3rem; }
+    .sample-kicker { margin: 0 0 0.65rem; }
+    .sample-essay { margin: 0 0 0.45rem; }
+    .sample-honesty {
+      font-family: var(--sans);
+      font-size: 0.88rem;
+      line-height: 1.5;
+      color: var(--ink-2);
+      margin: 0 0 1.35rem;
+    }
+    .finding {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.3rem 1.35rem;
+      background: var(--surface);
+      margin: 1rem 0 1.15rem;
+    }
+    .finding h3 { margin: 0 0 0.9rem; }
+    .finding p:last-child { margin-bottom: 0; }
+    .excerpt {
+      margin: 0 0 1rem;
+      padding: 0.2rem 0 0.2rem 1.05rem;
+      border-left: 3px solid var(--accent);
+    }
+    .excerpt p { margin: 0 0 0.7rem; }
+    .excerpt p:last-child { margin-bottom: 0; }
+    .voice-pair { margin: 0 0 1rem; }
+    .ba-edit { border-top: 3px solid var(--accent); }
+    .bottom-line {
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--ok);
+      border-radius: 8px;
+      background: var(--bg);
+      padding: 1.15rem 1.25rem;
+      margin: 1.25rem 0 0;
+    }
+    .bottom-line h3 { margin-bottom: 0.55rem; }
+    .bottom-line p { margin-bottom: 0; }
+    @media (max-width: 619px) {
+      .finding { padding: 1.1rem 1.05rem; }
+    }
     footer {
       margin-top: 3.5rem;
       padding-top: 1.5rem;
@@ -254,12 +363,15 @@
 <body>
   <header>
     <a class="site-mark" href="/">Keith Soyars</a>
-    <nav aria-label="Section links">
-      <a href="/third-round/#preview">Free Preview</a> &middot;
-      <a href="/third-round/#pricing">Pricing</a> &middot;
-      <a href="/third-round/#case-files">Case File</a> &middot;
-      <a href="/third-round/#privacy">Privacy</a>
-    </nav>
+    <div class="header-tools">
+      <nav aria-label="Section links">
+        <a href="/third-round/#preview">Free Preview</a> &middot;
+        <a href="/third-round/#pricing">Pricing</a> &middot;
+        <a href="/third-round/#case-files">Case File</a> &middot;
+        <a href="/third-round/#privacy">Privacy</a>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Color theme: Paper. Switch to Day." title="Color theme: Paper" hidden><span class="theme-dot" aria-hidden="true"></span><span data-theme-name>Paper</span></button>
+    </div>
   </header>
 
   <main>
@@ -326,6 +438,70 @@
       </div>
       <p><strong>What the rounds caught:</strong> Round 1 flagged [P1] as throat-clearing clich&eacute; hiding a thesis buried in paragraph 4, and Round 2&rsquo;s skeptical reader called the first line an &ldquo;immediate drop-off risk,&rdquo; so the clich&eacute;d opening was cut (72 words &rarr; 44; the full essay went from 473 to 289 words), while Round 3 kept the author&rsquo;s own concrete observation in the author&rsquo;s voice instead of a generic rewrite.</p>
       <p><a href="/third-round/case-file/">Read the full Public Case File, all three rounds and the Voice-Fidelity Audit &rarr;</a></p>
+    </section>
+
+    <section id="sample-teardown" aria-labelledby="sample-h">
+      <h2 id="sample-h">Sample Preview Critique (1-Page Excerpt)</h2>
+      <p class="sample-kicker"><span class="pill">Real excerpt from Keith Soyars&rsquo;s own earlier draft</span></p>
+      <p class="sample-essay"><strong>Essay:</strong> <em>When Discipline Turns Into a Cage</em></p>
+      <p class="sample-honesty">A real excerpt from the 3-Round Adversarial Teardown of one of Keith Soyars&rsquo;s own earlier drafts. The free preview covers Round 1; full paid teardowns include all three rounds.</p>
+
+      <article class="finding" aria-labelledby="finding-1-h">
+        <h3 id="finding-1-h">1. Hidden Blind Spot &mdash; Where a skeptical reader stops believing you</h3>
+        <blockquote class="excerpt">
+          <p>Colin Wilson once wrote, <em>&ldquo;To be free without knowing it is not to be free.&rdquo;</em> You could say the reverse about discipline: to be disciplined without noticing when the routine has become your warden is just another way of living on autopilot.</p>
+        </blockquote>
+        <p><strong>Why a skeptic pushes back:</strong> A careful reader who knows Wilson will try to place that quotation, and the teardown couldn&rsquo;t confirm the exact wording in public sources. It looks like a remembered paraphrase. One quotation that can&rsquo;t be traced, sitting right before your closing lines, gives a skeptic a reason to doubt the rest of the essay&rsquo;s care.</p>
+        <p><strong>The structural fix (your prose stays):</strong> Either confirm the exact wording and source, or drop the quotation marks and attribution and keep your own reversal about discipline, which carries the point on its own.</p>
+      </article>
+
+      <article class="finding" aria-labelledby="finding-2-h">
+        <h3 id="finding-2-h">2. Structural Drift &mdash; Where the opening promise breaks</h3>
+        <blockquote class="excerpt">
+          <p><strong>Opening promise:</strong> &ldquo;The part people talk about less is what happens after the habits actually work.&rdquo;</p>
+          <p><strong>Later drift:</strong> &ldquo;There&rsquo;s one more quiet check on the myth of total control.&rdquo;</p>
+        </blockquote>
+        <p><strong>What breaks:</strong> The last section brings in luck and fortune, but it opens by announcing &ldquo;one more&rdquo; point, like a second essay stapled on. The draft never says <em>why</em> luck belongs here.</p>
+        <p><strong>The structural cut/bridge:</strong> Cut the glue sentence and bridge with the missing link: once habits work, part of you believes everything good exists <em>because</em> you kept the machine running. Admitting how much came from fortune is what loosens that grip.</p>
+      </article>
+
+      <article class="finding" aria-labelledby="finding-3-h">
+        <h3 id="finding-3-h">3. Voice Audit &mdash; Where polish flattened the real voice</h3>
+        <div class="grid grid-2 voice-pair">
+          <article class="card ba-card ba-before">
+            <div>
+              <p class="ba-label">Your original</p>
+              <p>&ldquo;I&rsquo;m still trying to figure out how to keep the discipline that got me here without letting it dictate how I feel about every single day.&rdquo;</p>
+            </div>
+          </article>
+          <article class="card ba-card ba-edit">
+            <div>
+              <p class="ba-label">After an editing pass</p>
+              <p>&ldquo;I&rsquo;m still trying to keep the discipline that got me here without letting it grade every hour I&rsquo;m alive.&rdquo;</p>
+            </div>
+          </article>
+        </div>
+        <div class="grid grid-2 voice-pair">
+          <article class="card ba-card ba-before">
+            <div>
+              <p class="ba-label">Your original</p>
+              <p>&ldquo;My life right now feels more like a garden&mdash;something I spent a vast amount of time, energy, and resources cultivating.&rdquo;</p>
+            </div>
+          </article>
+          <article class="card ba-card ba-edit">
+            <div>
+              <p class="ba-label">After an editing pass</p>
+              <p>&ldquo;My life right now feels like a garden I spent years cultivating.&rdquo;</p>
+            </div>
+          </article>
+        </div>
+        <p><strong>Why the rougher lines hit harder:</strong> The edits look punchier or tighter, but they aren&rsquo;t how you talk. &ldquo;Grade every hour&rdquo; is a writer&rsquo;s flourish, and the compressed garden line loses the slow, unhurried rhythm that makes the image yours. Round 3 caught both and restored your wording.</p>
+      </article>
+
+      <div class="bottom-line">
+        <h3>Bottom Line</h3>
+        <p>Revise in this order: <strong>(1)</strong> verify or drop the unverified Colin Wilson quotation, so a skeptic can&rsquo;t doubt your care; <strong>(2)</strong> replace the &ldquo;one more quiet check&rdquo; glue with the causal-illusion bridge; <strong>(3)</strong> restore your original phrasing wherever an edit smoothed it.</p>
+      </div>
     </section>
 
     <section id="pricing" aria-labelledby="pricing-h">
