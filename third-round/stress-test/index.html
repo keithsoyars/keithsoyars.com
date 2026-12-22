@@ -184,6 +184,7 @@
       gap: 0.75rem;
       margin: 1.5rem 0 0.5rem;
     }
+    .sample-actions { margin-top: 0.75rem; }
     .btn {
       display: inline-block;
       font-family: var(--sans);
@@ -381,7 +382,10 @@
       <div class="actions">
         <button class="btn btn-primary" type="button" id="run-btn">Run 60-Second Stress Test</button>
         <button class="btn btn-secondary" type="button" id="clear-btn">Clear</button>
+      </div>
+      <div class="actions sample-actions">
         <button class="btn btn-secondary" type="button" id="sample-btn">Load sample opening</button>
+        <button class="btn btn-secondary" type="button" id="clean-sample-btn">Load clean sample</button>
       </div>
     </section>
 
@@ -424,6 +428,7 @@
       var runBtn = document.getElementById("run-btn");
       var clearBtn = document.getElementById("clear-btn");
       var sampleBtn = document.getElementById("sample-btn");
+      var cleanSampleBtn = document.getElementById("clean-sample-btn");
       var results = document.getElementById("results");
       var resultsMeta = document.getElementById("results-meta");
       var findingsEl = document.getElementById("findings");
@@ -520,7 +525,7 @@
         if (!report.findings.length) {
           var clean = document.createElement("p");
           clean.className = "clean-line";
-          clean.textContent = "No sharp surface flags on this pass. That is a clean readout, not a verdict on the argument.";
+          clean.textContent = report.cleanPassVerdict || api.CLEAN_PASS_VERDICT;
           findingsEl.appendChild(clean);
         }
         report.findings.forEach(function (f, i) {
@@ -542,6 +547,7 @@
         });
         cleanEl.innerHTML = "";
         report.cleanNotes.forEach(function (note) {
+          if (!report.findings.length && note === report.cleanPassVerdict) return;
           var p = document.createElement("p");
           p.className = "clean-line";
           p.textContent = note;
@@ -573,6 +579,12 @@
       sampleBtn.addEventListener("click", function () {
         if (!engine()) return;
         draft.value = engine().SAMPLE_OPENING;
+        updateCount();
+        draft.focus();
+      });
+      cleanSampleBtn.addEventListener("click", function () {
+        if (!engine()) return;
+        draft.value = engine().CLEAN_SAMPLE_OPENING;
         updateCount();
         draft.focus();
       });

@@ -13,6 +13,13 @@
     "It's worth noting that a kitchen table is not a desk. Having said that, a lot of people kind of assume they will focus once the house is quiet. There is probably some truth to that, in many ways, because a closed door does help. The implementation of a morning routine, the optimization of a calendar, and the utilization of a task framework still leave the actual work sitting in a pile of messages.\n\n" +
     "The first hour of the workday often disappears into email, a meeting, and another meeting before the real task has even been named. By noon the useful work has still not started, and the afternoon becomes a long attempt to catch a thread that was never picked up. The same pattern repeats the next day with the same good intentions and the same thin results until the week is gone. People then blame the job, the tools, or the missing commute, when the missing piece is a protected stretch of time with one task in it.";
 
+  var CLEAN_SAMPLE_OPENING =
+    "The night clerk at the county library still stamps due dates by hand. On Tuesdays she keeps a stack of returned hardcovers on the left side of the desk and a legal pad on the right, where she writes the titles people asked for and never found. Last March a man came in looking for a 1978 repair manual for a tractor he had bought at auction. She did not have the manual. She did have the phone number of a retired mechanic in the next town, and she wrote it on the back of a receipt.\n\n" +
+    "That is a small thing. It is also the whole job. A library is not a warehouse of information. It is a room where someone still bothers to connect a question to a person who might actually know the answer. The generation that grew up with a search box often forgets that the useful part was never the shelf. It was the clerk who knew which shelf, and who would just walk you there.";
+
+  var CLEAN_PASS_VERDICT =
+    "No surface tells found. That doesn't mean the opening works — it means the problems, if any, are the kind only a reader can see.";
+
   var THROAT_PHRASES = [
     "in today's world",
     "in today's fast-paced",
@@ -94,26 +101,6 @@
     "it seems",
     "could be",
     "may be"
-  ];
-
-  var ABSTRACT_BUZZ = [
-    "implementation",
-    "optimization",
-    "utilisation",
-    "utilization",
-    "framework",
-    "paradigm",
-    "landscape",
-    "ecosystem",
-    "methodology",
-    "stakeholder",
-    "synergy",
-    "holistic",
-    "scalability",
-    "functionality",
-    "transformation",
-    "leverage",
-    "robustness"
   ];
 
   var GENERIC_OPENERS = /\b(people|society|world|everyone|humanity|culture|technology|today)\b/i;
@@ -336,7 +323,7 @@
     return findings;
   }
 
-  function checkRhythm(text, sentences, paragraphs) {
+  function checkRhythm(sentences) {
     var lengths = sentences.map(sentenceWordCount);
     var runStart = -1;
     var runLen = 0;
@@ -380,15 +367,7 @@
       }
     }
 
-    var longPara = null;
-    for (i = 0; i < paragraphs.length; i++) {
-      if (wordCount(paragraphs[i]) > 130) {
-        longPara = paragraphs[i];
-        break;
-      }
-    }
-
-    if (!flat && !longPara) {
+    if (!flat) {
       return {
         flagged: false,
         note: "Rhythm holds — no long flat stretch without a short turn.",
@@ -396,64 +375,13 @@
       };
     }
 
-    var excerpt;
-    var explanation;
-    if (flat) {
-      excerpt = sentences.slice(flat.start, flat.end + 1).join(" ");
-      explanation = "A run of long sentences continues with no short turn, so the opening cadence goes flat.";
-    } else {
-      excerpt = firstWords(longPara, 40) + (wordCount(longPara) > 40 ? "…" : "");
-      explanation = "This paragraph runs past about 130 words with no break, which denies the reader a place to breathe.";
-    }
-
     return {
       flagged: true,
       title: "Flat rhythm",
-      excerpt: excerpt,
-      highlight: excerpt,
-      explanation: explanation,
+      excerpt: sentences.slice(flat.start, flat.end + 1).join(" "),
+      highlight: sentences.slice(flat.start, flat.end + 1).join(" "),
+      explanation: "A run of long sentences continues with no short turn, so the opening cadence goes flat.",
       lengths: lengths
-    };
-  }
-
-  function abstractHits(paragraph) {
-    var hits = [];
-    var i;
-    for (i = 0; i < ABSTRACT_BUZZ.length; i++) {
-      findAllPhrases(paragraph, ABSTRACT_BUZZ[i]).forEach(function (h) { hits.push(h); });
-    }
-    var nom = paragraph.match(/\b[A-Za-z]{6,}(?:tion|sion|ment|ity)\b/g) || [];
-    nom.forEach(function (word) {
-      var lower = word.toLowerCase();
-      if (["something", "anything", "everything", "nothing"].indexOf(lower) !== -1) return;
-      var idx = paragraph.toLowerCase().indexOf(lower);
-      if (idx !== -1) hits.push({ start: idx, end: idx + word.length, excerpt: word });
-    });
-    return hits;
-  }
-
-  function checkAbstract(paragraphs) {
-    var i;
-    for (i = 0; i < paragraphs.length; i++) {
-      var p = paragraphs[i];
-      var hits = abstractHits(p);
-      var unique = {};
-      hits.forEach(function (h) { unique[h.excerpt.toLowerCase()] = true; });
-      var uniqueCount = Object.keys(unique).length;
-      if (uniqueCount >= 4 && !hasConcreteAnchor(p)) {
-        return {
-          flagged: true,
-          title: "Abstract pile-up",
-          excerpt: p,
-          highlight: p,
-          highlights: Object.keys(unique).slice(0, 6),
-          explanation: "This paragraph stacks nominalizations and buzzword abstractions with almost no concrete anchor, so the idea stays foggy."
-        };
-      }
-    }
-    return {
-      flagged: false,
-      note: "Concrete enough — no abstract pile-up detected."
     };
   }
 
@@ -468,43 +396,43 @@
     var throat = checkThroatClearing(text, sentences);
     var glue = checkGlue(text);
     var hedges = checkHedges(text, sentences);
-    var rhythm = checkRhythm(text, sentences, paragraphs);
-    var abstract = checkAbstract(paragraphs);
+    var rhythm = checkRhythm(sentences);
 
     var findings = [];
     if (throat.flagged) findings.push(throat);
     hedges.forEach(function (f) { findings.push(f); });
     if (rhythm.flagged) findings.push(rhythm);
     glue.forEach(function (f) { findings.push(f); });
-    if (abstract.flagged) findings.push(abstract);
     findings = findings.slice(0, 5);
 
     var cleanNotes = [];
+    if (!findings.length) cleanNotes.push(CLEAN_PASS_VERDICT);
     if (!throat.flagged) cleanNotes.push(throat.note);
     if (!glue.length) cleanNotes.push("No glue transitions flagged.");
     if (!hedges.length) cleanNotes.push("No hedge clusters flagged.");
     if (!rhythm.flagged) cleanNotes.push(rhythm.note);
-    if (!abstract.flagged) cleanNotes.push(abstract.note);
 
     return {
       wordCount: wordCount(text),
       sentenceCount: sentences.length,
       findings: findings,
       cleanNotes: cleanNotes,
+      cleanPassVerdict: findings.length ? "" : CLEAN_PASS_VERDICT,
       rhythmLengths: rhythm.lengths || sentences.map(sentenceWordCount),
       showRhythmBar: !!rhythm.flagged,
       dimensions: {
         throat: throat,
         glue: glue,
         hedges: hedges,
-        rhythm: rhythm,
-        abstract: abstract
+        rhythm: rhythm
       }
     };
   }
 
   return {
     SAMPLE_OPENING: SAMPLE_OPENING,
+    CLEAN_SAMPLE_OPENING: CLEAN_SAMPLE_OPENING,
+    CLEAN_PASS_VERDICT: CLEAN_PASS_VERDICT,
     wordCount: wordCount,
     analyze: analyze
   };
