@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Round 0 — Opening-Page Surface Check | The Third Round | Keith Soyars</title>
+  <meta name="description" content="A 60-second, browser-only surface check for a nonfiction opening. Your draft never leaves your computer.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://keithsoyars.com/third-round/stress-test/">
+  <meta property="og:title" content="Round 0 — Opening-Page Surface Check | The Third Round | Keith Soyars">
+  <meta property="og:description" content="A 60-second, browser-only surface check for a nonfiction opening. Your draft never leaves your computer.">
+  <meta property="og:url" content="https://keithsoyars.com/third-round/stress-test/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Round 0 — Opening-Page Surface Check | The Third Round | Keith Soyars">
+  <meta name="twitter:description" content="A 60-second, browser-only surface check for a nonfiction opening. Your draft never leaves your computer.">
+  <meta name="theme-color" content="#FBF7EF">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script>(function(){var d=document.documentElement;try{var t=localStorage.getItem('ks-theme');if(t!=='paper'&&t!=='day'&&t!=='night'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'night':'paper';}d.setAttribute('data-theme',t);}catch(e){d.setAttribute('data-theme','paper');}})();</script>
+  <script src="/assets/js/site.js" defer></script>
+  <script src="/third-round/stress-test/stress-test.js" defer></script>
+  <style>
+    :root,
+    :root[data-theme="paper"] {
+      --bg: #FBF7EF;
+      --surface: #F4EFE4;
+      --ink: #1F1D1A;
+      --ink-2: #575148;
+      --ink-3: #6F6A5C;
+      --border: #E2DACB;
+      --accent: #8B3A2B;
+      --accent-hover: #702D20;
+      --ok: #2E5E4E;
+      --serif: "Source Serif 4", "Fraunces", Georgia, "Times New Roman", serif;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --max: 720px;
+      color-scheme: light;
+    }
+    :root[data-theme="day"] {
+      --bg: #FFFFFF;
+      --surface: #F6F6F6;
+      --ink: #1A1A1A;
+      --ink-2: #4F4F4F;
+      --ink-3: #5F5F5F;
+      --border: #E6E6E6;
+      --accent: #8B3A2B;
+      --accent-hover: #702D20;
+      --ok: #2E5E4E;
+      color-scheme: light;
+    }
+    :root[data-theme="night"] {
+      --bg: #161513;
+      --surface: #201E1B;
+      --ink: #EFEAE0;
+      --ink-2: #B8B0A4;
+      --ink-3: #8D867B;
+      --border: #322E29;
+      --accent: #D47A67;
+      --accent-hover: #E09180;
+      --ok: #6FB39C;
+      color-scheme: dark;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme]) {
+        --bg: #161513;
+        --surface: #201E1B;
+        --ink: #EFEAE0;
+        --ink-2: #B8B0A4;
+        --ink-3: #8D867B;
+        --border: #322E29;
+        --accent: #D47A67;
+        --accent-hover: #E09180;
+        --ok: #6FB39C;
+        color-scheme: dark;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { font-size: 17px; -webkit-text-size-adjust: 100%; }
+    a { color: var(--accent); }
+    a:hover { color: var(--accent-hover); }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--serif);
+      line-height: 1.65;
+      padding: 0 1.25rem 4rem;
+    }
+    header, main, footer {
+      max-width: var(--max);
+      margin: 0 auto;
+    }
+    header {
+      padding: 1.5rem 0 1rem;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      font-family: var(--sans);
+      font-size: 0.88rem;
+    }
+    header a { color: var(--ink-2); text-decoration: none; }
+    header a:hover { color: var(--ink); text-decoration: underline; }
+    .header-tools {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      flex-wrap: wrap;
+      gap: 0.55rem 0.85rem;
+    }
+    .theme-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      min-height: 44px;
+      min-width: 44px;
+      padding: 0 0.7rem;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: transparent;
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+    .theme-toggle:hover { border-color: var(--ink-2); }
+    .theme-toggle .theme-dot {
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+      border: 1.5px solid currentColor;
+      background: transparent;
+    }
+    :root[data-theme="day"] .theme-toggle .theme-dot { background: currentColor; }
+    :root[data-theme="night"] .theme-toggle .theme-dot { background: linear-gradient(90deg, currentColor 50%, transparent 50%); }
+    .theme-toggle[hidden] { display: none; }
+    @media (max-width: 619px) {
+      header { flex-wrap: wrap; align-items: flex-start; }
+      .header-tools { width: 100%; justify-content: space-between; }
+    }
+    .site-mark { font-weight: 600; color: var(--ink); letter-spacing: 0.01em; }
+    .eyebrow {
+      font-family: var(--sans);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 2.5rem 0 0.75rem;
+    }
+    h1 {
+      font-size: clamp(1.85rem, 5vw, 2.55rem);
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      margin: 0 0 1rem;
+      font-weight: 600;
+    }
+    h2 {
+      font-size: 1.45rem;
+      line-height: 1.25;
+      margin: 3rem 0 0.85rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border);
+      font-weight: 600;
+    }
+    h3 {
+      font-size: 1.12rem;
+      line-height: 1.3;
+      margin: 0 0 0.4rem;
+      font-weight: 600;
+    }
+    p { margin: 0 0 1.1rem; color: var(--ink); }
+    .lead {
+      font-size: 1.1rem;
+      color: var(--ink-2);
+      margin-bottom: 1.6rem;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin: 1.5rem 0 0.5rem;
+    }
+    .btn {
+      display: inline-block;
+      font-family: var(--sans);
+      font-size: 0.92rem;
+      font-weight: 600;
+      padding: 0.75rem 1.2rem;
+      border-radius: 6px;
+      text-decoration: none;
+      border: 1px solid transparent;
+      cursor: pointer;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #FFFDF9;
+    }
+    .btn-primary:hover { background: var(--accent-hover); color: #FFFDF9; }
+    :root[data-theme="night"] .btn-primary,
+    :root[data-theme="night"] .btn-primary:hover { color: #161513; }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme]) .btn-primary,
+      :root:not([data-theme]) .btn-primary:hover { color: #161513; }
+    }
+    .btn-secondary {
+      background: transparent;
+      color: var(--ink);
+      border-color: var(--border);
+    }
+    .btn-secondary:hover { border-color: var(--ink-2); color: var(--ink); }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.35rem 1.4rem;
+      margin: 1.5rem 0;
+    }
+    .meta {
+      font-family: var(--sans);
+      font-size: 0.82rem;
+      color: var(--ink-3);
+    }
+    .pill {
+      display: inline-block;
+      font-family: var(--sans);
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-2);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.15rem 0.55rem;
+      margin-bottom: 0.5rem;
+    }
+    .compose-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.75rem 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 0.55rem;
+    }
+    .compose-head label {
+      font-weight: 600;
+    }
+    .privacy-line {
+      font-family: var(--sans);
+      font-size: 0.82rem;
+      color: var(--ok);
+      margin: 0;
+    }
+    textarea#draft {
+      display: block;
+      width: 100%;
+      min-height: 16rem;
+      padding: 0.9rem 1rem;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--serif);
+      font-size: 1.02rem;
+      line-height: 1.6;
+      resize: vertical;
+    }
+    textarea#draft:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+    .word-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      margin: 0.55rem 0 0;
+    }
+    .finding {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.3rem 1.35rem;
+      background: var(--surface);
+      margin: 1rem 0 1.15rem;
+    }
+    .finding h3 { margin: 0 0 0.9rem; }
+    .finding p:last-child { margin-bottom: 0; }
+    .excerpt {
+      margin: 0 0 1rem;
+      padding: 0.2rem 0 0.2rem 1.05rem;
+      border-left: 3px solid var(--accent);
+    }
+    .excerpt p { margin: 0; }
+    .clean-line {
+      color: var(--ink-2);
+      margin: 0 0 0.45rem;
+    }
+    .annotated {
+      white-space: pre-wrap;
+      font-size: 1.02rem;
+      line-height: 1.65;
+    }
+    mark {
+      background: color-mix(in srgb, var(--accent) 22%, transparent);
+      color: inherit;
+      padding: 0 0.08em;
+    }
+    .rhythm {
+      display: flex;
+      align-items: flex-end;
+      gap: 3px;
+      min-height: 48px;
+      margin: 0.4rem 0 0.8rem;
+    }
+    .rhythm span {
+      display: block;
+      width: 8px;
+      background: var(--ink-3);
+      border-radius: 1px 1px 0 0;
+    }
+    .rhythm span.is-flat { background: var(--accent); }
+    .limit-box {
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--ok);
+      border-radius: 8px;
+      background: var(--bg);
+      padding: 1.15rem 1.25rem;
+      margin: 1.25rem 0 0;
+    }
+    .limit-box h2 {
+      margin: 0 0 0.7rem;
+      padding: 0;
+      border: 0;
+      font-size: 1.2rem;
+    }
+    .limit-box p:last-of-type { margin-bottom: 0.85rem; }
+    footer {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      font-family: var(--sans);
+      font-size: 0.8rem;
+      color: var(--ink-3);
+      line-height: 1.55;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="site-mark" href="/">Keith Soyars</a>
+    <div class="header-tools">
+      <nav aria-label="Section links">
+        <a href="/third-round/">The Third Round</a>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Color theme: Paper. Switch to Day." title="Color theme: Paper" hidden><span class="theme-dot" aria-hidden="true"></span><span data-theme-name>Paper</span></button>
+    </div>
+  </header>
+
+  <main>
+    <p class="eyebrow">The Third Round &mdash; Round 0</p>
+    <h1>Opening-page surface check.</h1>
+    <p class="lead">
+      Paste a nonfiction opening. In about a minute, this page flags surface friction a reader feels immediately: throat-clearing, glue transitions, hedge clusters, and flat rhythm.
+      It is a first look, not a teardown.
+    </p>
+
+    <section class="panel" aria-labelledby="draft-h">
+      <div class="compose-head">
+        <label id="draft-h" for="draft">Your opening</label>
+        <p class="privacy-line">Runs 100% in your browser. Your draft never leaves your computer.</p>
+      </div>
+      <textarea id="draft" name="draft" spellcheck="true" placeholder="Paste 200–700 words of a nonfiction opening. The check still works from about 100 to 1,500 words."></textarea>
+      <div class="word-row">
+        <p class="meta" id="word-count">0 words · recommended 200–700</p>
+        <p class="meta">Nonfiction only. Nothing is uploaded.</p>
+      </div>
+      <div class="actions">
+        <button class="btn btn-primary" type="button" id="run-btn">Run 60-Second Stress Test</button>
+        <button class="btn btn-secondary" type="button" id="clear-btn">Clear</button>
+        <button class="btn btn-secondary" type="button" id="sample-btn">Load sample opening</button>
+      </div>
+    </section>
+
+    <section id="results" hidden aria-live="polite" aria-labelledby="results-h">
+      <h2 id="results-h">Surface readout</h2>
+      <p class="meta" id="results-meta"></p>
+      <div id="findings"></div>
+      <div id="clean-notes"></div>
+      <div id="rhythm-wrap" hidden>
+        <p class="meta">Sentence-length rhythm</p>
+        <div class="rhythm" id="rhythm-bar" aria-hidden="true"></div>
+      </div>
+      <h3>Your opening, with the flagged lines marked</h3>
+      <div class="panel annotated" id="annotated"></div>
+
+      <div class="limit-box">
+        <h2>What This Automated Check Can't See</h2>
+        <p>This browser script only catches surface friction — throat-clearing, glue transitions, hedge clusters, and flat rhythm. It cannot catch an unverified quote, spot where paragraph 4 quietly breaks your opening promise, tell you where a skeptical reader stops believing you, or catch where a polished edit accidentally kills your real voice.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/third-round/">Get a Free 1–2 Page Round 1 Teardown of Your Draft →</a>
+        </div>
+        <p class="meta">The free preview covers Round 1; full paid teardowns include all three rounds.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      <strong>Informational Disclaimer:</strong> The Third Round provides structured editorial critique of writing for informational purposes only. It is not legal, financial, tax, medical, or investment advice.
+    </p>
+    <p><a href="/third-round/">Back to The Third Round</a> · <a href="/third-round/privacy-policy/">Privacy Policy &amp; Terms</a> · Operated by Keith Soyars · Contact: thirdround@keithsoyars.com</p>
+    <p>&copy; 2026 Keith Soyars</p>
+  </footer>
+
+  <script>
+    (function () {
+      "use strict";
+      var draft = document.getElementById("draft");
+      var wordCountEl = document.getElementById("word-count");
+      var runBtn = document.getElementById("run-btn");
+      var clearBtn = document.getElementById("clear-btn");
+      var sampleBtn = document.getElementById("sample-btn");
+      var results = document.getElementById("results");
+      var resultsMeta = document.getElementById("results-meta");
+      var findingsEl = document.getElementById("findings");
+      var cleanEl = document.getElementById("clean-notes");
+      var annotated = document.getElementById("annotated");
+      var rhythmWrap = document.getElementById("rhythm-wrap");
+      var rhythmBar = document.getElementById("rhythm-bar");
+
+      function engine() {
+        return window.ThirdRoundStressTest;
+      }
+
+      function updateCount() {
+        var n = engine() ? engine().wordCount(draft.value) : 0;
+        var note = "recommended 200–700";
+        if (n > 0 && n < 100) note = "short for this check; 100–1,500 still works";
+        if (n > 1500) note = "longer than the free-preview cap; the check still runs";
+        wordCountEl.textContent = n + (n === 1 ? " word" : " words") + " · " + note;
+      }
+
+      function escapeHtml(s) {
+        return String(s)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function highlightText(text, findings) {
+        var ranges = [];
+        findings.forEach(function (f) {
+          var needles = [];
+          if (f.highlights && f.highlights.length) needles = f.highlights;
+          else if (f.highlight) needles = [f.highlight];
+          needles.forEach(function (needle) {
+            if (!needle) return;
+            var hay = text.toLowerCase();
+            var n = String(needle).toLowerCase();
+            var from = 0;
+            var idx;
+            while ((idx = hay.indexOf(n, from)) !== -1) {
+              ranges.push({ start: idx, end: idx + n.length });
+              from = idx + n.length;
+              if (n.length > 40) break;
+            }
+          });
+        });
+        ranges.sort(function (a, b) { return a.start - b.start || b.end - a.end; });
+        var merged = [];
+        ranges.forEach(function (r) {
+          var last = merged[merged.length - 1];
+          if (last && r.start <= last.end) last.end = Math.max(last.end, r.end);
+          else merged.push({ start: r.start, end: r.end });
+        });
+        var html = "";
+        var cursor = 0;
+        merged.forEach(function (r) {
+          html += escapeHtml(text.slice(cursor, r.start));
+          html += "<mark>" + escapeHtml(text.slice(r.start, r.end)) + "</mark>";
+          cursor = r.end;
+        });
+        html += escapeHtml(text.slice(cursor));
+        return html;
+      }
+
+      function renderRhythm(lengths) {
+        rhythmBar.innerHTML = "";
+        var max = Math.max.apply(null, lengths.concat([1]));
+        lengths.forEach(function (len) {
+          var bar = document.createElement("span");
+          bar.style.height = Math.max(6, Math.round((len / max) * 48)) + "px";
+          if (len >= 18) bar.className = "is-flat";
+          rhythmBar.appendChild(bar);
+        });
+      }
+
+      function run() {
+        var api = engine();
+        if (!api) return;
+        var text = draft.value.trim();
+        if (!text) {
+          results.hidden = false;
+          resultsMeta.textContent = "Paste an opening first.";
+          findingsEl.innerHTML = "";
+          cleanEl.innerHTML = "";
+          annotated.textContent = "";
+          rhythmWrap.hidden = true;
+          return;
+        }
+        var report = api.analyze(text);
+        results.hidden = false;
+        resultsMeta.textContent = report.wordCount + " words · " + report.sentenceCount + " sentences · top surface findings only";
+        findingsEl.innerHTML = "";
+        if (!report.findings.length) {
+          var clean = document.createElement("p");
+          clean.className = "clean-line";
+          clean.textContent = "No sharp surface flags on this pass. That is a clean readout, not a verdict on the argument.";
+          findingsEl.appendChild(clean);
+        }
+        report.findings.forEach(function (f, i) {
+          var card = document.createElement("article");
+          card.className = "finding";
+          var title = document.createElement("h3");
+          title.textContent = (i + 1) + ". " + f.title;
+          var quote = document.createElement("blockquote");
+          quote.className = "excerpt";
+          var qp = document.createElement("p");
+          qp.textContent = "“" + f.excerpt + "”";
+          quote.appendChild(qp);
+          var why = document.createElement("p");
+          why.textContent = f.explanation;
+          card.appendChild(title);
+          card.appendChild(quote);
+          card.appendChild(why);
+          findingsEl.appendChild(card);
+        });
+        cleanEl.innerHTML = "";
+        report.cleanNotes.forEach(function (note) {
+          var p = document.createElement("p");
+          p.className = "clean-line";
+          p.textContent = note;
+          cleanEl.appendChild(p);
+        });
+        if (report.showRhythmBar) {
+          rhythmWrap.hidden = false;
+          renderRhythm(report.rhythmLengths);
+        } else {
+          rhythmWrap.hidden = true;
+        }
+        annotated.innerHTML = highlightText(draft.value, report.findings);
+        results.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+
+      function clearAll() {
+        draft.value = "";
+        updateCount();
+        results.hidden = true;
+        findingsEl.innerHTML = "";
+        cleanEl.innerHTML = "";
+        annotated.innerHTML = "";
+        draft.focus();
+      }
+
+      draft.addEventListener("input", updateCount);
+      runBtn.addEventListener("click", run);
+      clearBtn.addEventListener("click", clearAll);
+      sampleBtn.addEventListener("click", function () {
+        if (!engine()) return;
+        draft.value = engine().SAMPLE_OPENING;
+        updateCount();
+        draft.focus();
+      });
+      updateCount();
+    })();
+  </script>
+</body>
+</html>
