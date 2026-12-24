@@ -173,6 +173,17 @@ p { margin: 0 0 1.05rem; color: var(--ink); }
   margin-bottom: 1.05rem;
 }
 .hero-find { font-size: 1.12rem; color: var(--ink); }
+.hero-deliverable {
+  font-size: 1.02rem;
+  color: var(--ink);
+  margin: 0 0 0.45rem;
+}
+.hero-chatgpt {
+  font-size: 1.02rem;
+  color: var(--ink);
+  margin: 0 0 0.45rem;
+}
+.hero-fit { margin: 0 0 1.05rem; }
 .actions {
   display: flex;
   flex-wrap: wrap;
@@ -450,6 +461,9 @@ footer {
   .eyebrow { margin-top: 0.95rem; }
   .lead { margin-bottom: 0.75rem; }
   .hero-find { font-size: 1.02rem; }
+  .hero-deliverable { font-size: 0.98rem; }
+  .hero-chatgpt { font-size: 0.98rem; }
+  .hero-fit { margin-bottom: 0.8rem; }
   .offer { padding: 0.85rem 0.85rem 0.9rem; margin-bottom: 1rem; }
   .offer p { margin-bottom: 0.5rem; }
   .price-chip { padding: 0.55rem 0.75rem; }
