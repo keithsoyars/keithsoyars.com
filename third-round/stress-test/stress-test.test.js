@@ -83,6 +83,74 @@ assert(
 );
 assertClean("long single-block paste of clean prose", longBlock);
 
+var nowadays = api.analyze("Nowadays, people finish fewer hard books than they used to. The nightstand stacked with half-read books is the evidence.");
+assert(
+  nowadays.findings.some(function (f) { return /throat-clearing/i.test(f.title); }),
+  "Nowadays, people… must fire throat-clearing"
+);
+
+var quotedStraight = api.splitSentences('He told the clerk, "The manual is gone." Then he asked for the mechanic in the next town.');
+assert(
+  quotedStraight.length === 2,
+  "straight closing quote must not merge sentences, got " + quotedStraight.length + " [" + quotedStraight.join(" | ") + "]"
+);
+
+var quotedCurly = api.splitSentences("He told the clerk, “The manual is gone.” Then he asked for the mechanic in the next town.");
+assert(
+  quotedCurly.length === 2,
+  "curly closing quote must not merge sentences, got " + quotedCurly.length + " [" + quotedCurly.join(" | ") + "]"
+);
+
+var abbrev = api.splitSentences("Dr. Hale opened the U.S. file. Mr. Chen waited by the desk. Mrs. Ortiz checked the St. ledger, e.g. the March receipts, i.e. the unpaid ones, etc.");
+assert(
+  abbrev.length === 3,
+  "Dr./Mr./Mrs./Ms./St./U.S./e.g./i.e./etc. must not split sentences, got " + abbrev.length + " [" + abbrev.join(" | ") + "]"
+);
+var etcEnd = api.splitSentences("She packed the forms, the receipts, etc. Then the room went quiet.");
+assert(
+  etcEnd.length === 2,
+  "etc. at a real sentence end must still split, got " + etcEnd.length + " [" + etcEnd.join(" | ") + "]"
+);
+assert(
+  abbrev[0].indexOf("Dr.") === 0 && abbrev[0].indexOf("U.S.") !== -1,
+  "abbreviation periods must be restored in the first sentence"
+);
+
+var curlyGlue = "It\u2019s worth noting that a kitchen table is not a desk. The rest of the morning went to email.";
+var curlyReport = api.analyze(curlyGlue);
+assert(
+  curlyReport.findings.some(function (f) { return /glue/i.test(f.title); }),
+  "curly-apostrophe glue phrase must still be detected"
+);
+assert(
+  api.locateNeedle(curlyGlue, "It's worth noting") === 0,
+  "highlight matching must find It\u2019s worth noting when the needle uses a straight apostrophe"
+);
+assert(
+  api.locateNeedle("It\u2019s worth noting that a kitchen table is not a desk.", "It\u2019s worth noting") === 0,
+  "highlight matching must find a curly apostrophe when the needle also uses a curly apostrophe"
+);
+
+var html = require("fs").readFileSync(require("path").join(__dirname, "index.html"), "utf8");
+assert(
+  html.indexOf('href="/third-round/#preview"') !== -1,
+  "free-offer CTA must point at /third-round/#preview"
+);
+assert(
+  html.indexOf("Get a Free Round 1 Preview (up to 1,500 words)") !== -1,
+  "free-offer CTA label must say Preview, not Teardown"
+);
+assert(
+  html.indexOf("Round 1 Teardown of Your Draft") === -1,
+  "free-offer CTA must not call the free offer a Teardown"
+);
+assert(
+  !/\bfetch\s*\(|XMLHttpRequest|sendBeacon|localStorage|sessionStorage/.test(
+    require("fs").readFileSync(require("path").join(__dirname, "stress-test.js"), "utf8")
+  ),
+  "checker engine must make no network calls and store nothing"
+);
+
 if (failed) {
   console.error("\n" + failed + " assertion(s) failed");
   process.exit(1);

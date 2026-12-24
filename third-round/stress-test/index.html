@@ -405,7 +405,7 @@
         <h2>What This Automated Check Can't See</h2>
         <p>This browser script only catches surface friction — throat-clearing, glue transitions, hedge clusters, and flat rhythm. It cannot catch an unverified quote, spot where paragraph 4 quietly breaks your opening promise, tell you where a skeptical reader stops believing you, or catch where a polished edit accidentally kills your real voice.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="/third-round/">Get a Free 1–2 Page Round 1 Teardown of Your Draft →</a>
+          <a class="btn btn-primary" href="/third-round/#preview">Get a Free Round 1 Preview (up to 1,500 words) →</a>
         </div>
         <p class="meta">The free preview covers Round 1; full paid teardowns include all three rounds.</p>
       </div>
@@ -457,6 +457,13 @@
           .replace(/"/g, "&quot;");
       }
 
+      function normalizeForMatch(s) {
+        return String(s || "")
+          .replace(/[\u2018\u2019]/g, "'")
+          .replace(/[\u201C\u201D]/g, '"')
+          .toLowerCase();
+      }
+
       function highlightText(text, findings) {
         var ranges = [];
         findings.forEach(function (f) {
@@ -465,8 +472,8 @@
           else if (f.highlight) needles = [f.highlight];
           needles.forEach(function (needle) {
             if (!needle) return;
-            var hay = text.toLowerCase();
-            var n = String(needle).toLowerCase();
+            var hay = normalizeForMatch(text);
+            var n = normalizeForMatch(needle);
             var from = 0;
             var idx;
             while ((idx = hay.indexOf(n, from)) !== -1) {

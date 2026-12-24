@@ -51,8 +51,11 @@
     "let me start by",
     "i would like to begin",
     "first and foremost",
-    "nowadays,"
+    "nowadays"
   ];
+
+  var ABBREV_RE = /\b(?:Dr|Mr|Mrs|Ms|St|U\.S|e\.g|i\.e|etc)\./gi;
+  var ABBREV_DOT = "\u0000";
 
   var GLUE_PHRASES = [
     "it's worth noting",
@@ -125,30 +128,57 @@
       .filter(Boolean);
   }
 
+  function protectAbbreviations(text) {
+    return String(text || "").replace(ABBREV_RE, function (match, offset, src) {
+      var after = src.slice(offset + match.length);
+      var endsSentence = /^(?:\s+["'\u201C\u2018]?[A-Z]|\s*$)/.test(after);
+      var alwaysProtect = /^(?:Dr|Mr|Mrs|Ms|St|U\.S)\./i.test(match);
+      if (endsSentence && !alwaysProtect) return match;
+      return match.replace(/\./g, ABBREV_DOT);
+    });
+  }
+
+  function restoreAbbreviations(text) {
+    return String(text || "").split(ABBREV_DOT).join(".");
+  }
+
   function splitSentences(text) {
-    var src = String(text || "").replace(/\s+/g, " ").trim();
+    var src = protectAbbreviations(String(text || "").replace(/\s+/g, " ").trim());
     if (!src) return [];
-    var parts = src.match(/[^.!?]+(?:[.!?]+(?=\s|$)|$)/g) || [src];
-    return parts.map(function (s) { return s.trim(); }).filter(Boolean);
+    var parts = src.match(/[^.!?]+(?:[.!?]+["'\u201D\u2019)\]]*(?=\s|$)|$)/g) || [src];
+    return parts.map(function (s) { return restoreAbbreviations(s.trim()); }).filter(Boolean);
   }
 
   function escapeRegExp(s) {
     return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   }
 
+  function phrasePattern(phrase) {
+    var core = String(phrase || "")
+      .replace(/^[^A-Za-z0-9]+|[^A-Za-z0-9']+$/g, "")
+      .replace(/[\u2018\u2019]/g, "'");
+    var body = escapeRegExp(core)
+      .replace(/\\ /g, "[\\s]+")
+      .replace(/'/g, "['\\u2019]");
+    return "(^|[^A-Za-z0-9])(" + body + ")(?=$|[^A-Za-z0-9])";
+  }
+
   function findPhrase(haystack, phrase) {
-    var re = new RegExp("\\b" + escapeRegExp(phrase).replace(/\\ /g, "\\s+") + "\\b", "i");
+    var re = new RegExp(phrasePattern(phrase), "i");
     var m = re.exec(haystack);
     if (!m) return null;
-    return { start: m.index, end: m.index + m[0].length, excerpt: m[0] };
+    var start = m.index + m[1].length;
+    return { start: start, end: start + m[2].length, excerpt: m[2] };
   }
 
   function findAllPhrases(haystack, phrase) {
-    var re = new RegExp("\\b" + escapeRegExp(phrase).replace(/\\ /g, "\\s+") + "\\b", "gi");
+    var re = new RegExp(phrasePattern(phrase), "gi");
     var hits = [];
     var m;
     while ((m = re.exec(haystack))) {
-      hits.push({ start: m.index, end: m.index + m[0].length, excerpt: m[0] });
+      var start = m.index + m[1].length;
+      hits.push({ start: start, end: start + m[2].length, excerpt: m[2] });
+      if (m[0].length === 0) re.lastIndex += 1;
     }
     return hits;
   }
@@ -177,6 +207,13 @@
 
   function firstWords(text, n) {
     return String(text || "").trim().split(/\s+/).slice(0, n).join(" ");
+  }
+
+  function locateNeedle(text, needle) {
+    var hay = normalizeQuotes(text).toLowerCase();
+    var n = normalizeQuotes(needle).toLowerCase();
+    if (!n) return -1;
+    return hay.indexOf(n);
   }
 
   function excerptAround(text, start, end) {
@@ -434,6 +471,8 @@
     CLEAN_SAMPLE_OPENING: CLEAN_SAMPLE_OPENING,
     CLEAN_PASS_VERDICT: CLEAN_PASS_VERDICT,
     wordCount: wordCount,
+    splitSentences: splitSentences,
+    locateNeedle: locateNeedle,
     analyze: analyze
   };
 });
