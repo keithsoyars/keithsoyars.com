@@ -6,3 +6,11 @@
 # Redirect the unhyphenated Third Round alias to the canonical landing URL.
 /thirdround /third-round/ 301
 /thirdround/ /third-round/ 301
+
+# Canonical trailing slashes for the Outlived hub and episode pages.
+/outlived /outlived/ 301
+/outlived/nikolai-vavilov /outlived/nikolai-vavilov/ 301
+/outlived/jean-francois-champollion /outlived/jean-francois-champollion/ 301
+/outlived/socrates /outlived/socrates/ 301
+/outlived/christopher-mccandless /outlived/christopher-mccandless/ 301
+/outlived/helen-keller /outlived/helen-keller/ 301

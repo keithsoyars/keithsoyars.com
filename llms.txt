@@ -1,12 +1,21 @@
 # Keith Soyars
 
-> Essays on reading, human nature, and the ideas that shape how we see. Keith Soyars is the author of "Stop Re-Explaining Yourself to AI" and "A Shadow Beside You" (poetry), and lives and works in rural Virginia. This site is where his essays live off X, in one quiet place.
+> Essays on reading, human nature, and ideas that endure. Keith Soyars is the author of "Stop Re-Explaining Yourself to AI" and "A Shadow Beside You" (poetry), and lives and works in rural Virginia. This site is where his essays, the Outlived documentaries, and his books live in one quiet place.
 
 ## Essays
 
 - [Building the Strength to Read the Book](https://keithsoyars.com/essays/building-the-strength-to-read-the-book/): Essay, published December 19, 2026 (about 8 minutes to read). Opens: "I once finished a year having read 100 books. My first thought wasn't how much I'd learned. It was that I could have read 150." Sections: Building the Strength First; What You Bring to the Page; Why One Question Is Enough; What Stays After You Forget; The Company You Keep.
 - [All essays](https://keithsoyars.com/essays/): Archive of essays.
 - [Full-text RSS feed](https://keithsoyars.com/rss.xml): Full text of each essay.
+
+## Outlived
+
+- [Outlived](https://keithsoyars.com/outlived/): Documentary series about people whose work continued after them.
+- [Episode 1: Nikolai Vavilov](https://keithsoyars.com/outlived/nikolai-vavilov/): The botanist who gathered the world's seeds. YouTube: https://youtu.be/iQrACX9tnDw
+- [Episode 2: Jean-François Champollion](https://keithsoyars.com/outlived/jean-francois-champollion/): Coming Soon.
+- [Episode 3: Socrates](https://keithsoyars.com/outlived/socrates/): Coming Soon.
+- [Episode 4: Christopher McCandless](https://keithsoyars.com/outlived/christopher-mccandless/): Coming Soon.
+- [Episode 5: Helen Keller](https://keithsoyars.com/outlived/helen-keller/): Coming Soon.
 
 ## Books
 
@@ -19,6 +28,7 @@
 - [About Keith Soyars](https://keithsoyars.com/about/)
 - [Amazon Author page](https://www.amazon.com/stores/author/B0HW2MSX62)
 - [Keith Soyars on X (@Keithmmb)](https://x.com/Keithmmb)
+- [Newsletter](https://buttondown.com/keithsoyars)
 
 ## Site
 
