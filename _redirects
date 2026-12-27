@@ -6,3 +6,7 @@
 # Redirect the unhyphenated Third Round alias to the canonical landing URL.
 /thirdround /third-round/ 301
 /thirdround/ /third-round/ 301
+
+# Serve Outlived routes with HTTP 200 whether or not the URL has a trailing slash.
+/outlived /outlived/ 200
+/outlived/vavilov /outlived/vavilov/ 200

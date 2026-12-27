@@ -14,6 +14,11 @@ keithsoyars-site/
 │       └── index.html              Essay #1
 ├── books/index.html                Books & The Reader's Companion
 ├── about/index.html                About
+├── outlived/
+│   ├── index.html                  Outlived documentary series
+│   ├── episodes.json               Structured episode data
+│   ├── _episode-template.html      Copy this to add a new episode
+│   └── vavilov/index.html          Episode 1: Nikolai Vavilov
 ├── rss.xml                         Full-text RSS 2.0 feed
 ├── sitemap.xml                     Sitemap (canonical URLs)
 ├── robots.txt                      Points to the sitemap
@@ -23,6 +28,7 @@ keithsoyars-site/
 ├── README.md
 └── assets/
     ├── css/styles.css              All styling, including the Paper / Day / Night themes
+    ├── css/outlived.css            Outlived documentary pages only
     ├── js/site.js                  Theme toggle and essay text-size controls
     ├── fonts/                      Self-hosted Fraunces and Source Serif 4 (woff2)
     └── images/                     Book covers (JPEG + WebP, 280/560 px) and og-default.jpg
@@ -51,8 +57,10 @@ Every signup form posts to Buttondown:
 - `essays/building-the-strength-to-read-the-book/index.html`
 - `books/index.html`
 - `about/index.html`
+- `outlived/index.html`
+- `outlived/vavilov/index.html`
 
-If the Buttondown account ends up with a different username, replace `embed-subscribe/keithsoyars` with `embed-subscribe/YOUR-USERNAME` in those five files (one find-and-replace across the repo). The Buttondown account has not been created yet, so the form will not accept signups until it exists and the username matches.
+If the Buttondown account ends up with a different username, replace `embed-subscribe/keithsoyars` with `embed-subscribe/YOUR-USERNAME` in those seven files (one find-and-replace across the repo). The Buttondown account has not been created yet, so the form will not accept signups until it exists and the username matches.
 
 ## Reading settings
 
@@ -83,6 +91,19 @@ Essays have **no** audio player unless a real recording exists. To add one later
 ```
 
 Leave the block out entirely when there is no recording. Never show a player without audio behind it.
+
+## Adding a new Outlived episode
+
+`/outlived/` hosts long-form Sunday documentaries only. Episode data lives in `outlived/episodes.json`.
+
+1. Add the new episode object to `outlived/episodes.json` (slug, title, YouTube id, chapters, canonical URL).
+2. Copy `outlived/_episode-template.html` to `outlived/new-slug/index.html`.
+3. Fill in the title, dates, embed, chapters, sources, and historical notes. Keep the canonical URL as `https://keithsoyars.com/outlived/new-slug`.
+4. Add the episode to `outlived/index.html` (newest first).
+5. Add `/outlived/new-slug /outlived/new-slug/ 200` to `_redirects`.
+6. Add the URL to `sitemap.xml` and `llms.txt`.
+
+Do not add Shorts or Reels pages under `/outlived/`.
 
 ## Copy and links
 
