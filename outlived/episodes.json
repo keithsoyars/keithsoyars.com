@@ -1,0 +1,34 @@
+{
+  "series": "Outlived",
+  "indexPath": "/outlived/",
+  "canonicalBase": "https://keithsoyars.com/outlived",
+  "youtubeChannel": "https://www.youtube.com/@OutlivedIdeas",
+  "notes": "Long-form Sunday documentaries only. Add a new episode by copying _episode-template.html into outlived/{slug}/index.html, filling the fields from this file, listing the episode on outlived/index.html, and adding the URL to sitemap.xml, llms.txt, and _redirects.",
+  "episodes": [
+    {
+      "number": 1,
+      "slug": "vavilov",
+      "status": "published",
+      "seriesLabel": "OUTLIVED · EPISODE 1",
+      "title": "The Botanists Who Starved Surrounded by Food",
+      "subtitle": "Nikolai Vavilov and the Siege of Leningrad",
+      "published": "2026-12-27",
+      "publishedDisplay": "December 27, 2026",
+      "path": "/outlived/vavilov",
+      "canonical": "https://keithsoyars.com/outlived/vavilov",
+      "youtubeId": "iQrACX9tnDw",
+      "youtubeEmbed": "https://www.youtube.com/embed/iQrACX9tnDw",
+      "youtubeWatch": "https://youtu.be/iQrACX9tnDw",
+      "xVideo": "https://x.com/Keithmmb/status/2137232046359544041",
+      "duration": "9:48",
+      "chapters": [
+        { "time": "00:00", "seconds": 0, "title": "The Living Library" },
+        { "time": "01:22", "seconds": 82, "title": "Five Continents" },
+        { "time": "02:54", "seconds": 174, "title": "The Pyre" },
+        { "time": "04:19", "seconds": 259, "title": "Saratov" },
+        { "time": "05:42", "seconds": 342, "title": "The Quiet Guard" },
+        { "time": "08:03", "seconds": 483, "title": "What Outlived Them" }
+      ]
+    }
+  ]
+}
