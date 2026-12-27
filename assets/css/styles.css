@@ -202,7 +202,8 @@ h1, h2, h3 { font-family: "Fraunces", "Iowan Old Style", Palatino, Georgia, seri
 /* Optional audio: rendered only when an essay supplies a real recording */
 .essay-audio { margin: 0 0 26px; padding: 12px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
 .essay-audio .label { display: block; margin-bottom: 8px; }
-.essay-audio audio { width: 100%; min-height: 44px; }
+.essay-audio audio { width: 100%; max-width: 100%; min-height: 44px; }
+.essay-audio-meta { margin: 8px 0 0; color: var(--muted); font-style: italic; font-size: 15px; }
 
 .essay-books { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--rule); }
 .essay-books > .label { margin-bottom: 14px; }
@@ -275,6 +276,8 @@ h1, h2, h3 { font-family: "Fraunces", "Iowan Old Style", Palatino, Georgia, seri
   .essay-head { margin-top: 0; }
   .essay-meta .byline { margin-bottom: 14px; }
   .essay-meta .byline { font-size: 15px; }
+  .essay-audio { margin-bottom: 22px; }
+  .essay-audio-meta { font-size: 14.5px; }
   :root { --essay-size: 18.5px; }
   :root[data-size="0"] { --essay-size: 16px; }
   :root[data-size="1"] { --essay-size: 17.25px; }
@@ -297,6 +300,6 @@ h1, h2, h3 { font-family: "Fraunces", "Iowan Old Style", Palatino, Georgia, seri
   body { transition: none; }
 }
 @media print {
-  .site-header .header-tools, .size-controls, .signup, .skip-link { display: none !important; }
+  .site-header .header-tools, .size-controls, .signup, .skip-link, .essay-audio { display: none !important; }
   body { background: #fff; color: #000; }
 }
