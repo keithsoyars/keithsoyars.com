@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>(function(){var d=document.documentElement;try{var t=localStorage.getItem('ks-theme');if(t!=='paper'&&t!=='day'&&t!=='night'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'night':'paper';}d.setAttribute('data-theme',t);}catch(e){d.setAttribute('data-theme','paper');}})();</script>
+  <title>Idea Map — Outlived · Keith Soyars</title>
+  <meta name="description" content="Preview of the Outlived Idea Map: Season 1, Season 2, and Outlived: Still Living, with influence threads, filters, and further reading.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://keithsoyars.com/outlived/map/">
+  <meta name="author" content="Keith Soyars">
+  <meta name="theme-color" content="#FBF7EF">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/source-serif-4-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/fraunces-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/outlived.css">
+  <link rel="stylesheet" href="/assets/css/outlived-map.css">
+  <meta property="og:site_name" content="Keith Soyars">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Idea Map — Outlived · Keith Soyars">
+  <meta property="og:description" content="Preview of the Outlived Idea Map: Season 1, Season 2, and Outlived: Still Living.">
+  <meta property="og:url" content="https://keithsoyars.com/outlived/map/">
+  <meta property="og:image" content="https://keithsoyars.com/assets/images/og-default.jpg">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Idea Map — Outlived · Keith Soyars">
+  <meta name="twitter:description" content="Preview of the Outlived Idea Map: Season 1, Season 2, and Outlived: Still Living.">
+  <meta name="twitter:image" content="https://keithsoyars.com/assets/images/og-default.jpg">
+  <script src="/assets/js/site.js" defer></script>
+  <script src="/assets/js/outlived-map.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/">Keith Soyars</a>
+      <div class="header-tools">
+        <nav class="site-nav" aria-label="Main">
+          <a href="/essays/">Essays</a>
+          <a href="/books/">Books</a>
+          <a href="/about/">About</a>
+          <a href="/outlived/" aria-current="page">Outlived</a>
+          <a href="/third-round/">The Third Round</a>
+        </nav>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Color theme: Paper. Switch to Day." title="Color theme: Paper" hidden><span class="theme-dot" aria-hidden="true"></span><span data-theme-name>Paper</span></button>
+      </div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="map-wrap">
+      <p class="outlived-kicker">Outlived · Preview</p>
+      <h1 class="map-title">Idea Map</h1>
+      <p class="map-dek">A chronological map of the people whose work survived them — Season 1, Season 2, and Outlived: Still Living — with the influence threads that actually connect them.</p>
+      <p class="map-preview-note">This page is a preview for review. Unpublished episodes keep their receipts closed until launch, and no YouTube links are shown until an episode is live.</p>
+
+      <div class="map-toolbar">
+        <div class="map-search">
+          <label class="label" for="map-search-input">Search</label>
+          <input type="search" id="map-search-input" placeholder="Search a name, episode, or idea" autocomplete="off">
+        </div>
+        <div class="map-filter-group">
+          <p class="label" id="era-filters-label">Era</p>
+          <div class="map-filter-row" id="era-filters" role="group" aria-labelledby="era-filters-label"></div>
+        </div>
+        <div class="map-filter-group">
+          <p class="label" id="theme-filters-label">Theme</p>
+          <div class="map-filter-row" id="theme-filters" role="group" aria-labelledby="theme-filters-label"></div>
+        </div>
+      </div>
+
+      <p class="map-status" id="map-status" aria-live="polite">Loading the map…</p>
+
+      <div class="map-stage" id="map-stage">
+        <svg class="map-threads" id="map-threads" aria-hidden="true"></svg>
+      </div>
+      <p class="map-empty" id="map-empty" hidden>No figures match that search and those filters.</p>
+
+      <section class="outlived-section" aria-labelledby="threads-title">
+        <h2 id="threads-title">Influence threads</h2>
+        <p>These lines follow documented intellectual or historical connections. Choose a figure on the map to highlight that person’s threads.</p>
+        <ul class="map-thread-list" id="thread-list"></ul>
+        <p class="map-empty" id="thread-empty" hidden>No threads are visible for the current filters.</p>
+      </section>
+
+      <section class="map-reading-hook" aria-labelledby="reading-hook-title">
+        <h2 id="reading-hook-title">Books That Shaped Me</h2>
+        <p>Further reading on this map stays honest about what is on the shelf. The reading shelf itself will live at <a href="/reading/">Books That Shaped Me</a> once that page is published.</p>
+      </section>
+
+      <p class="more-note"><a class="read-link" href="/outlived/">Back to Outlived →</a></p>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <nav aria-label="Footer">
+      <a href="/essays/">Essays</a><span class="sep" aria-hidden="true">·</span>
+      <a href="/books/">Books</a><span class="sep" aria-hidden="true">·</span>
+      <a href="/outlived/">Outlived</a><span class="sep" aria-hidden="true">·</span>
+      <a href="/about/">About</a><span class="sep" aria-hidden="true">·</span>
+      <a href="/rss.xml">Full-text RSS</a><span class="sep" aria-hidden="true">·</span>
+      <a href="https://www.amazon.com/stores/author/B0HW2MSX62" target="_blank" rel="me noopener noreferrer">Amazon Author page</a><span class="sep" aria-hidden="true">·</span>
+      <a href="https://x.com/Keithmmb" rel="me">@Keithmmb on X</a>
+    </nav>
+    <p class="copy">© 2026 Keith Soyars</p>
+  </footer>
+
+  <div class="map-drawer-backdrop" id="map-drawer-backdrop" hidden></div>
+  <aside class="map-drawer" id="map-drawer" hidden role="dialog" aria-modal="true" aria-labelledby="map-drawer-title">
+    <button class="map-drawer-close" id="map-drawer-close" type="button">Close</button>
+    <div id="map-drawer-body"></div>
+  </aside>
+  <noscript>
+    <p class="map-wrap">The Idea Map needs JavaScript for search, filters, and the detail drawer.</p>
+  </noscript>
+</body>
+</html>

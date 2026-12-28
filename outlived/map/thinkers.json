@@ -1,0 +1,832 @@
+{
+  "note": "Preview data for /outlived/map/. Season 1 titles, slugs, and dates come from staged episode metadata. Vavilov receipts and further reading come from the published episode page. Season 2 and Still Living further reading follow the verified Kindle map: Direct vs Adjacent stays labeled. No unpublished YouTube IDs, invented quotes, or archival shelfmarks.",
+  "eras": [
+    { "id": "ancient", "label": "Ancient" },
+    { "id": "early-modern", "label": "Early Modern" },
+    { "id": "nineteenth-twentieth", "label": "19th–20th Century" },
+    { "id": "still-living", "label": "Still Living" }
+  ],
+  "themes": [
+    { "id": "mortality-meaning", "label": "Mortality & Meaning" },
+    { "id": "courage-conviction", "label": "Courage & Conviction" },
+    { "id": "science-discovery", "label": "Science & Discovery" },
+    { "id": "endurance-discipline", "label": "Endurance & Discipline" },
+    { "id": "philosophy-mind", "label": "Philosophy & Mind" }
+  ],
+  "thinkers": [
+    {
+      "id": "socrates",
+      "name": "Socrates",
+      "era": "ancient",
+      "themes": ["mortality-meaning", "courage-conviction", "philosophy-mind"],
+      "series": "season-1",
+      "episode": 3,
+      "status": "upcoming-s1",
+      "statusLabel": "Upcoming Season 1 · Episode 3",
+      "scheduled": "January 10, 2027",
+      "title": "The Man Who Could Have Walked Away",
+      "subtitle": "Socrates and the Questions That Outlived Him",
+      "outlived": "Socrates left no writings of his own. What outlived him is the habit of questioning, carried forward by Plato and by later teachers who treated an examined life as a duty.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [],
+      "furtherReadingNote": "Further reading will publish with the episode."
+    },
+    {
+      "id": "epictetus",
+      "name": "Epictetus",
+      "era": "ancient",
+      "themes": ["philosophy-mind", "endurance-discipline"],
+      "series": "connecting",
+      "status": "connecting",
+      "statusLabel": "Connecting figure · not a scheduled episode",
+      "title": "The teacher Marcus read",
+      "subtitle": "Stoic instruction that reached the emperor through The Art of Living",
+      "outlived": "Epictetus left a body of teaching, later gathered as the Discourses and the Enchiridion, that later Stoics treated as a practical school of judgment.",
+      "receipt": { "kind": "connecting" },
+      "furtherReading": [
+        { "title": "The Art of Living", "author": "Epictetus", "relation": "adjacent", "note": "On Keith’s Kindle list. A voice memo notes Marcus Aurelius as a student of Epictetus." }
+      ]
+    },
+    {
+      "id": "marcus-aurelius",
+      "name": "Marcus Aurelius",
+      "era": "ancient",
+      "themes": ["mortality-meaning", "philosophy-mind", "endurance-discipline"],
+      "series": "season-2",
+      "episode": 15,
+      "status": "upcoming-s2",
+      "statusLabel": "Upcoming Season 2 · Episode 15",
+      "title": "Marcus Aurelius",
+      "subtitle": "Season 2 · Meditations and the Stoic line from Epictetus",
+      "outlived": "The private notebooks later called Meditations outlived the emperor who wrote them. They remain a working book of Stoic practice.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [
+        { "title": "Meditations and Other Classics of Stoic Philosophy", "author": "Stoics", "relation": "direct", "note": "Direct anthology on Keith’s Kindle list." },
+        { "title": "The Art of Living", "author": "Epictetus", "relation": "adjacent", "note": "Adjacent. A voice memo notes Marcus as a student of Epictetus." },
+        { "title": "The Inner Citadel", "author": "Pierre Hadot", "relation": "adjacent", "note": "Adjacent study of Marcus." }
+      ]
+    },
+    {
+      "id": "augustine",
+      "name": "Saint Augustine",
+      "era": "ancient",
+      "themes": ["mortality-meaning", "philosophy-mind"],
+      "series": "season-2",
+      "episode": 12,
+      "status": "upcoming-s2",
+      "statusLabel": "Upcoming Season 2 · Episode 12",
+      "title": "Saint Augustine",
+      "subtitle": "Season 2 · Confessions and the question of time",
+      "outlived": "Augustine’s Confessions, including Book XI on time, outlived him as a lasting inquiry into memory, conversion, and what a human life is for.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [
+        { "title": "The Order of Time", "author": "Carlo Rovelli", "relation": "adjacent", "note": "Adjacent. Voice memos connect Rovelli’s book with Augustine’s Book XI on time. Direct reading of Confessions is not confirmed." },
+        { "title": "The Story of Civilization, Vol. IV: The Age of Faith", "author": "Will Durant", "relation": "adjacent", "note": "Adjacent historical setting. On Keith’s Kindle list." },
+        { "title": "Cosmic Consciousness", "author": "Richard Maurice Bucke", "relation": "adjacent", "note": "Adjacent on illumination. On Keith’s Kindle list." }
+      ],
+      "furtherReadingNote": "No Augustine book is on the Kindle list."
+    },
+    {
+      "id": "michelangelo",
+      "name": "Michelangelo",
+      "era": "early-modern",
+      "themes": ["endurance-discipline", "courage-conviction"],
+      "series": "season-1",
+      "episode": 9,
+      "status": "upcoming-s1",
+      "statusLabel": "Upcoming Season 1 · Episode 9",
+      "scheduled": "February 21, 2027",
+      "title": "Four Years Under a Ceiling He Never Wanted to Paint",
+      "subtitle": "Michelangelo and the Sistine Chapel Ceiling",
+      "outlived": "The Sistine Chapel ceiling, painted across four years he did not seek, outlived the reluctant painter and remains the work most people meet first.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [],
+      "furtherReadingNote": "Further reading will publish with the episode."
+    },
+    {
+      "id": "copernicus",
+      "name": "Nicolaus Copernicus",
+      "era": "early-modern",
+      "themes": ["science-discovery", "courage-conviction"],
+      "series": "season-2",
+      "episode": 18,
+      "status": "upcoming-s2",
+      "statusLabel": "Upcoming Season 2 · Episode 18",
+      "title": "Nicolaus Copernicus",
+      "subtitle": "Season 2 · The rearrangement of the heavens",
+      "outlived": "De revolutionibus outlived Copernicus and moved the Earth from the center of the picture. Later astronomers and physicists worked inside the world that book opened.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [
+        { "title": "The Day the Universe Changed", "author": "James Burke", "relation": "adjacent", "note": "Adjacent. On Keith’s Kindle list." },
+        { "title": "The Story of Civilization, Vol. V: The Renaissance", "author": "Will Durant", "relation": "adjacent", "note": "Adjacent. On Keith’s Kindle list." },
+        { "title": "The Fabric of Reality", "author": "David Deutsch", "relation": "adjacent", "note": "Adjacent on how explanations change the picture of the world." }
+      ],
+      "furtherReadingNote": "No Copernicus book is on the Kindle list."
+    },
+    {
+      "id": "spinoza",
+      "name": "Baruch Spinoza",
+      "era": "early-modern",
+      "themes": ["philosophy-mind", "mortality-meaning"],
+      "series": "connecting",
+      "status": "connecting",
+      "statusLabel": "Connecting figure · future long-form Outlived slot approved",
+      "title": "Baruch Spinoza",
+      "subtitle": "Promoted from Short 16 to a future 10-minute long-form episode",
+      "outlived": "Spinoza’s Ethics outlived him as a severe, geometric account of God, mind, and freedom. Later writers, including Irvin Yalom in The Spinoza Problem, kept returning to that life and book.",
+      "receipt": { "kind": "connecting" },
+      "furtherReading": [
+        { "title": "The Spinoza Problem", "author": "Irvin D. Yalom", "relation": "adjacent", "note": "On Keith’s Kindle list. A neighboring book on Spinoza, not a text by Spinoza himself." }
+      ]
+    },
+    {
+      "id": "newton",
+      "name": "Isaac Newton",
+      "era": "early-modern",
+      "themes": ["science-discovery"],
+      "series": "season-2",
+      "episode": 14,
+      "status": "upcoming-s2",
+      "statusLabel": "Upcoming Season 2 · Episode 14",
+      "title": "Isaac Newton",
+      "subtitle": "Season 2 · Motion, gravity, and a new natural philosophy",
+      "outlived": "The Principia and the laws of motion and universal gravitation outlived Newton. Later physics, including Einstein’s, began from the world those laws described.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [
+        { "title": "The Day the Universe Changed", "author": "James Burke", "relation": "adjacent", "note": "Adjacent history of scientific change. Keith started reading it in June 2026." },
+        { "title": "Connections", "author": "James Burke", "relation": "adjacent", "note": "Adjacent. On Keith’s Kindle list." },
+        { "title": "The Story of Civilization, Vol. VIII: The Age of Louis XIV", "author": "Will Durant", "relation": "adjacent", "note": "Adjacent period. On Keith’s Kindle list." },
+        { "title": "Six Easy Pieces", "author": "Richard P. Feynman", "relation": "adjacent", "note": "Adjacent physics. On Keith’s Kindle list." }
+      ],
+      "furtherReadingNote": "No Newton biography is on the Kindle list."
+    },
+    {
+      "id": "hume",
+      "name": "David Hume",
+      "era": "early-modern",
+      "themes": ["philosophy-mind", "science-discovery"],
+      "series": "season-2",
+      "episode": 17,
+      "status": "upcoming-s2",
+      "statusLabel": "Upcoming Season 2 · Episode 17",
+      "title": "David Hume",
+      "subtitle": "Season 2 · Experience, causation, and the limits of certainty",
+      "outlived": "Hume’s Treatise and Enquiry outlived him as a standing challenge to easy claims about causation, the self, and what experience can prove.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [
+        { "title": "The Story of Philosophy", "author": "Will Durant", "relation": "adjacent", "note": "Adjacent. On Keith’s Kindle list." },
+        { "title": "The Lessons of History", "author": "Will & Ariel Durant", "relation": "adjacent", "note": "Adjacent. On Keith’s Kindle list." },
+        { "title": "The Order of Time", "author": "Carlo Rovelli", "relation": "adjacent", "note": "Adjacent only if the episode stays on time and skepticism; otherwise optional." }
+      ],
+      "furtherReadingNote": "No Hume book is on the Kindle list. Voice memos say Keith read “Hume’s book,” without a confirmed title."
+    },
+    {
+      "id": "champollion",
+      "name": "Jean-François Champollion",
+      "era": "nineteenth-twentieth",
+      "themes": ["science-discovery", "courage-conviction"],
+      "series": "season-1",
+      "episode": 2,
+      "status": "upcoming-s1",
+      "statusLabel": "Upcoming Season 1 · Episode 2",
+      "scheduled": "January 3, 2027",
+      "title": "The Writing That Had Been Silent for Fourteen Centuries",
+      "subtitle": "Jean-François Champollion and the Decipherment of Egyptian Hieroglyphs",
+      "outlived": "The decipherment of Egyptian hieroglyphs outlived Champollion. A writing system that had been silent for fourteen centuries became readable again.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [],
+      "furtherReadingNote": "Further reading will publish with the episode."
+    },
+    {
+      "id": "schopenhauer",
+      "name": "Arthur Schopenhauer",
+      "era": "nineteenth-twentieth",
+      "themes": ["mortality-meaning", "philosophy-mind"],
+      "series": "season-2",
+      "episode": 19,
+      "status": "upcoming-s2",
+      "statusLabel": "Upcoming Season 2 · Episode 19",
+      "title": "Arthur Schopenhauer",
+      "subtitle": "Season 2 · Will, suffering, and a philosophy of release",
+      "outlived": "The World as Will and Representation outlived Schopenhauer. Nietzsche read him early, and later writers kept returning to his account of striving and suffering.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [
+        { "title": "The Outsider", "author": "Colin Wilson", "relation": "adjacent", "note": "Adjacent. Voice memos name Schopenhauer while Keith was reading Colin Wilson." },
+        { "title": "The Story of Philosophy", "author": "Will Durant", "relation": "adjacent", "note": "Adjacent. On Keith’s Kindle list." },
+        { "title": "Staring at the Sun", "author": "Irvin D. Yalom", "relation": "adjacent", "note": "Adjacent on suffering and mortality, not a Schopenhauer text." }
+      ],
+      "furtherReadingNote": "No Schopenhauer book is on the Kindle list."
+    },
+    {
+      "id": "darwin",
+      "name": "Charles Darwin",
+      "era": "nineteenth-twentieth",
+      "themes": ["science-discovery", "courage-conviction"],
+      "series": "season-1",
+      "episode": 10,
+      "status": "upcoming-s1",
+      "statusLabel": "Upcoming Season 1 · Episode 10",
+      "scheduled": "February 28, 2027",
+      "title": "Twenty Years in a Locked Drawer",
+      "subtitle": "Charles Darwin and the Theory He Kept Back",
+      "outlived": "On the Origin of Species outlived Darwin. The theory he kept back for years became the framework later biology, including work on human culture, still has to answer.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [],
+      "furtherReadingNote": "Further reading will publish with the episode."
+    },
+    {
+      "id": "tolstoy",
+      "name": "Leo Tolstoy",
+      "era": "nineteenth-twentieth",
+      "themes": ["mortality-meaning", "courage-conviction"],
+      "series": "season-1",
+      "episode": 8,
+      "status": "upcoming-s1",
+      "statusLabel": "Upcoming Season 1 · Episode 8",
+      "scheduled": "February 14, 2027",
+      "title": "The Richest Writer Alive Who Walked Out Into the Snow",
+      "subtitle": "Leo Tolstoy and the Life He Walked Away From",
+      "outlived": "War and Peace, Anna Karenina, and Tolstoy’s late moral writing outlived him. Readers far from Yasnaya Polyana, including Christopher McCandless, carried those books into their own crises.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [],
+      "furtherReadingNote": "Further reading will publish with the episode."
+    },
+    {
+      "id": "bucke",
+      "name": "Richard Maurice Bucke",
+      "era": "nineteenth-twentieth",
+      "themes": ["philosophy-mind", "science-discovery"],
+      "series": "season-2",
+      "episode": 11,
+      "status": "upcoming-s2",
+      "statusLabel": "Upcoming Season 2 · Episode 11",
+      "title": "Richard Maurice Bucke",
+      "subtitle": "Season 2 · Cosmic Consciousness",
+      "outlived": "Cosmic Consciousness outlived Bucke as a documented attempt to describe a sudden widening of awareness, and it remains on Keith’s Kindle shelf.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [
+        { "title": "Cosmic Consciousness", "author": "Richard Maurice Bucke", "relation": "direct", "note": "Direct: the book is on the shelf." },
+        { "title": "Chaos, Creativity, and Cosmic Consciousness", "author": "Rupert Sheldrake", "relation": "adjacent", "note": "Adjacent. On Keith’s Kindle list." },
+        { "title": "The Order of Time", "author": "Carlo Rovelli", "relation": "adjacent", "note": "Adjacent on time and consciousness. Keith read and reread it." }
+      ]
+    },
+    {
+      "id": "van-gogh",
+      "name": "Vincent van Gogh",
+      "era": "nineteenth-twentieth",
+      "themes": ["endurance-discipline", "mortality-meaning"],
+      "series": "season-1",
+      "episode": 7,
+      "status": "upcoming-s1",
+      "statusLabel": "Upcoming Season 1 · Episode 7",
+      "scheduled": "February 7, 2027",
+      "title": "Ten Years of Paint, One Painting Sold",
+      "subtitle": "Vincent van Gogh, Theo, and Johanna van Gogh-Bonger",
+      "outlived": "The paintings, and the letters that kept the work together after his death, outlived Vincent. Recognition came later, through Theo and then Johanna van Gogh-Bonger.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [],
+      "furtherReadingNote": "Further reading will publish with the episode."
+    },
+    {
+      "id": "nietzsche",
+      "name": "Friedrich Nietzsche",
+      "era": "nineteenth-twentieth",
+      "themes": ["philosophy-mind", "mortality-meaning"],
+      "series": "season-2",
+      "episode": 16,
+      "status": "upcoming-s2",
+      "statusLabel": "Upcoming Season 2 · Episode 16",
+      "title": "Friedrich Nietzsche",
+      "subtitle": "Season 2 · Value, the self, and the books that followed Schopenhauer",
+      "outlived": "Nietzsche’s books outlived him as a lasting disturbance in European philosophy: questions about value, resentment, and what a person can become.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [
+        { "title": "The Story of Philosophy", "author": "Will Durant", "relation": "adjacent", "note": "Adjacent. On Keith’s Kindle list." },
+        { "title": "The Outsider", "author": "Colin Wilson", "relation": "adjacent", "note": "Adjacent on the outsider tradition." },
+        { "title": "Notes from Underground", "author": "Fyodor Dostoevsky", "relation": "adjacent", "note": "Adjacent existential literature. On Keith’s Kindle list." }
+      ],
+      "furtherReadingNote": "No Nietzsche book is on the Kindle list. Voice memos name Nietzsche among existential writers, which is engagement with the figure, not proof of a specific Nietzsche book."
+    },
+    {
+      "id": "keller",
+      "name": "Helen Keller",
+      "era": "nineteenth-twentieth",
+      "themes": ["endurance-discipline", "courage-conviction"],
+      "series": "season-1",
+      "episode": 5,
+      "status": "upcoming-s1",
+      "statusLabel": "Upcoming Season 1 · Episode 5",
+      "scheduled": "January 24, 2027",
+      "title": "The Girl Who Found the World Through One Word",
+      "subtitle": "Helen Keller, Anne Sullivan, and the Word That Opened the Dark",
+      "outlived": "Keller’s later writing and public work outlived the girl in the dark room. The breakthrough with Anne Sullivan became a lasting account of language, teaching, and a life built afterward.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [],
+      "furtherReadingNote": "Further reading will publish with the episode."
+    },
+    {
+      "id": "einstein",
+      "name": "Albert Einstein",
+      "era": "nineteenth-twentieth",
+      "themes": ["science-discovery", "philosophy-mind"],
+      "series": "season-2",
+      "episode": 20,
+      "status": "upcoming-s2",
+      "statusLabel": "Upcoming Season 2 · Episode 20",
+      "title": "Albert Einstein",
+      "subtitle": "Season 2 · Relativity, after Newton",
+      "outlived": "Special and general relativity outlived Einstein. Later physicists, including Carlo Rovelli, still work inside the questions those theories left about space, time, and gravity.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [
+        { "title": "The Fabric of Reality", "author": "David Deutsch", "relation": "adjacent", "note": "Adjacent. On Keith’s Kindle list." },
+        { "title": "The Beginning of Infinity", "author": "David Deutsch", "relation": "adjacent", "note": "Adjacent. On Keith’s Kindle list." },
+        { "title": "Six Easy Pieces", "author": "Richard P. Feynman", "relation": "adjacent", "note": "Adjacent. On Keith’s Kindle list." },
+        { "title": "The Tao of Physics", "author": "Fritjof Capra", "relation": "adjacent", "note": "Adjacent. On Keith’s Kindle list." },
+        { "title": "The Quantum Universe", "author": "Brian Cox", "relation": "adjacent", "note": "Adjacent. Keith started it. Not on the Kindle list. Completion is not confirmed." },
+        { "title": "The Order of Time", "author": "Carlo Rovelli", "relation": "adjacent", "note": "Adjacent. Keith read and reread it." }
+      ],
+      "furtherReadingNote": "No Einstein biography is on the Kindle list."
+    },
+    {
+      "id": "vavilov",
+      "name": "Nikolai Vavilov",
+      "era": "nineteenth-twentieth",
+      "themes": ["courage-conviction", "science-discovery", "endurance-discipline"],
+      "series": "season-1",
+      "episode": 1,
+      "status": "live",
+      "statusLabel": "Live on YouTube & X · Episode 1",
+      "scheduled": "December 27, 2026",
+      "title": "The Botanists Who Starved Surrounded by Food",
+      "subtitle": "Nikolai Vavilov and the Siege of Leningrad",
+      "path": "/outlived/vavilov",
+      "youtubeWatch": "https://youtu.be/iQrACX9tnDw",
+      "xVideo": "https://x.com/Keithmmb/status/2137232046359544041",
+      "outlived": "Vavilov’s living seed bank, and the colleagues who guarded it through the siege, outlived him. The collection he built across five continents became the architecture of modern genebanks.",
+      "receipt": {
+        "kind": "published",
+        "items": [
+          { "label": "Encyclopaedia Britannica — “Nikolai Vavilov”", "url": "https://www.britannica.com/biography/Nikolai-Vavilov", "note": "Born Nov. 25 (Nov. 13 O.S.), 1887 in Moscow; died Jan. 26, 1943 in Saratov. Expeditions 1916–1933. Conflict with Trofim Lysenko." },
+          { "label": "Simon Parkin — “The inspiring scientists who saved the world’s first seed bank”", "url": "https://www.theguardian.com/world/2024/nov/12/food-source-famine-leningrad-seed-bank-nikolai-vavilov", "note": "The Guardian, Nov. 12, 2024; adapted from The Forbidden Garden of Leningrad. VIR off St. Isaac’s Square; the wartime guard; at least 19 staff deaths." },
+          { "label": "Crop Trust — “Nikolai Vavilov: The Father of Genebanks”", "url": "https://www.croptrust.org/news-events/news/nikolai-vavilov-the-father-of-genebanks/", "note": "Centers of origin of cultivated plants; global collecting; the architecture of modern genebanks." },
+          { "label": "JSTOR Daily — “The Weed Scientist Who Brought Down the Wrath of Stalin”", "url": "https://daily.jstor.org/the-weed-scientist-who-brought-down-the-wrath-of-stalin/", "note": "Lysenko’s anti-Mendelian claims; the scapegoating of Vavilov." },
+          { "label": "Wikipedia — “Nikolai Vavilov”", "url": "https://en.wikipedia.org/wiki/Nikolai_Vavilov", "note": "Cross-checked on the episode page. Arrest August 6, 1940; death January 26, 1943 in Saratov Prison." },
+          { "label": "Science History Institute — “The Tragedy of the World’s First Seed Bank”", "url": "https://sciencehistory.org/stories/magazine/the-tragedy-of-the-worlds-first-seed-bank", "note": "Used with VIR historical records to cross-check arrest, imprisonment, death, and the wartime collection." }
+        ]
+      },
+      "furtherReading": [
+        { "title": "The Forbidden Garden of Leningrad", "author": "Simon Parkin", "relation": "published", "note": "Sceptre, 2024. Listed on the published episode page. The Guardian essay is adapted from the book." },
+        { "title": "Encyclopaedia Britannica, “Nikolai Vavilov”", "author": "Encyclopaedia Britannica", "relation": "published", "note": "Listed on the published episode page." },
+        { "title": "Crop Trust, “Nikolai Vavilov: The Father of Genebanks”", "author": "Crop Trust", "relation": "published", "note": "Listed on the published episode page." }
+      ]
+    },
+    {
+      "id": "turing",
+      "name": "Alan Turing",
+      "era": "nineteenth-twentieth",
+      "themes": ["science-discovery", "courage-conviction", "philosophy-mind"],
+      "series": "season-1",
+      "episode": 6,
+      "status": "upcoming-s1",
+      "statusLabel": "Upcoming Season 1 · Episode 6",
+      "scheduled": "January 31, 2027",
+      "title": "The Secret That Saved Millions",
+      "subtitle": "Alan Turing and the Work He Was Never Allowed to Tell",
+      "outlived": "The wartime work at Bletchley, and the later papers on computation and machine intelligence, outlived Turing. He was never allowed to tell the secret that saved millions.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [],
+      "furtherReadingNote": "Further reading will publish with the episode."
+    },
+    {
+      "id": "frankl",
+      "name": "Viktor Frankl",
+      "era": "nineteenth-twentieth",
+      "themes": ["mortality-meaning", "endurance-discipline", "philosophy-mind"],
+      "series": "season-2",
+      "episode": 13,
+      "status": "upcoming-s2",
+      "statusLabel": "Upcoming Season 2 · Episode 13",
+      "title": "Viktor Frankl",
+      "subtitle": "Season 2 · Meaning under extremity",
+      "outlived": "Man’s Search for Meaning and the practice of logotherapy outlived Frankl. Later existential therapists, including Irvin Yalom, worked in the same neighborhood of mortality and meaning.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [
+        { "title": "Staring at the Sun", "author": "Irvin D. Yalom", "relation": "adjacent", "note": "Adjacent on mortality and meaning. On Keith’s Kindle list." },
+        { "title": "Love’s Executioner", "author": "Irvin D. Yalom", "relation": "adjacent", "note": "Adjacent. On Keith’s Kindle list." },
+        { "title": "The Denial of Death", "author": "Ernest Becker", "relation": "adjacent", "note": "Adjacent. Keith was starting it. Do not present it as finished." },
+        { "title": "The Book Against Death", "author": "Elias Canetti", "relation": "adjacent", "note": "Adjacent. On Keith’s Kindle list." }
+      ],
+      "furtherReadingNote": "No Frankl book is on the Kindle list, and no archive line confirms Keith read Man’s Search for Meaning."
+    },
+    {
+      "id": "mccandless",
+      "name": "Christopher McCandless",
+      "era": "nineteenth-twentieth",
+      "themes": ["mortality-meaning", "courage-conviction"],
+      "series": "season-1",
+      "episode": 4,
+      "status": "upcoming-s1",
+      "statusLabel": "Upcoming Season 1 · Episode 4",
+      "scheduled": "January 17, 2027",
+      "title": "The Young Man Who Walked Into the Wild",
+      "subtitle": "Christopher McCandless and the Five Words He Left Behind",
+      "outlived": "The five words he left behind, and the books he carried, outlived McCandless. Tolstoy was among the writers whose pages traveled with him into the wild.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [],
+      "furtherReadingNote": "Further reading will publish with the episode."
+    },
+    {
+      "id": "yalom",
+      "name": "Irvin Yalom",
+      "era": "still-living",
+      "themes": ["mortality-meaning", "philosophy-mind"],
+      "series": "still-living",
+      "status": "still-living",
+      "statusLabel": "Outlived: Still Living · priority #4",
+      "title": "Irvin Yalom",
+      "subtitle": "Existential psychiatrist · Staring at the Sun, Love’s Executioner",
+      "outlived": "Yalom’s books on death anxiety, including Staring at the Sun and Love’s Executioner, are already a working literature for turning mortality into practical therapy. The Spinoza Problem keeps a living writer in conversation with Spinoza.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [
+        { "title": "Staring at the Sun", "author": "Irvin D. Yalom", "relation": "direct", "note": "On Keith’s Kindle list." },
+        { "title": "Love’s Executioner", "author": "Irvin D. Yalom", "relation": "direct", "note": "On Keith’s Kindle list." },
+        { "title": "Every Day Gets a Little Closer", "author": "Irvin D. Yalom", "relation": "direct", "note": "On Keith’s Kindle list." },
+        { "title": "Creatures of a Day", "author": "Irvin D. Yalom", "relation": "direct", "note": "On Keith’s Kindle list." },
+        { "title": "The Spinoza Problem", "author": "Irvin D. Yalom", "relation": "direct", "note": "On Keith’s Kindle list." },
+        { "title": "I’m Calling the Police", "author": "Irvin D. Yalom", "relation": "direct", "note": "On Keith’s Kindle list." },
+        { "title": "Becoming Myself", "author": "Irvin D. Yalom", "relation": "direct", "note": "Yalom’s memoir. Reading register: Keith was reading it. Not on the Kindle list." }
+      ]
+    },
+    {
+      "id": "rovelli",
+      "name": "Carlo Rovelli",
+      "era": "still-living",
+      "themes": ["science-discovery", "philosophy-mind", "mortality-meaning"],
+      "series": "still-living",
+      "status": "still-living",
+      "statusLabel": "Outlived: Still Living",
+      "title": "Carlo Rovelli",
+      "subtitle": "Physicist · The Order of Time",
+      "outlived": "The Order of Time is already a widely read account of what physics does to ordinary time. Keith read and reread it, and the memos connect that book with Augustine on time.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [
+        { "title": "The Order of Time", "author": "Carlo Rovelli", "relation": "direct", "note": "Direct, and not on the Kindle list. Voice memo / ChatGPT: read, then reread." },
+        { "title": "Cosmic Consciousness", "author": "Richard Maurice Bucke", "relation": "adjacent", "note": "Adjacent. On Keith’s Kindle list." },
+        { "title": "Time Travel: A History", "author": "James Gleick", "relation": "adjacent", "note": "Adjacent on time. On Keith’s Kindle list." }
+      ]
+    },
+    {
+      "id": "henrich",
+      "name": "Joseph Henrich",
+      "era": "still-living",
+      "themes": ["science-discovery", "philosophy-mind"],
+      "series": "still-living",
+      "status": "still-living",
+      "statusLabel": "Outlived: Still Living",
+      "title": "Joseph Henrich",
+      "subtitle": "The Secret of Our Success · The WEIRDest People in the World",
+      "outlived": "Henrich’s books on cultural evolution already extend Darwin’s question into human learning, institutions, and why some societies became WEIRD.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [
+        { "title": "The WEIRDest People in the World", "author": "Joseph Henrich", "relation": "direct", "note": "On Keith’s Kindle list." },
+        { "title": "The Secret of Our Success", "author": "Joseph Henrich", "relation": "direct", "note": "On Keith’s Kindle list." },
+        { "title": "Sapiens", "author": "Yuval Noah Harari", "relation": "adjacent", "note": "Adjacent. On Keith’s Kindle list." }
+      ]
+    },
+    {
+      "id": "chiang",
+      "name": "Ted Chiang",
+      "era": "still-living",
+      "themes": ["philosophy-mind", "science-discovery"],
+      "series": "still-living",
+      "status": "still-living",
+      "statusLabel": "Outlived: Still Living",
+      "title": "Ted Chiang",
+      "subtitle": "Exhalation · Stories of Your Life and Others",
+      "outlived": "Chiang’s stories, including those collected in Exhalation and Stories of Your Life and Others, already treat science and moral choice as one literary problem.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [
+        { "title": "Exhalation", "author": "Ted Chiang", "relation": "direct", "note": "Keith said in ChatGPT that he read it." },
+        { "title": "Stories of Your Life and Others", "author": "Ted Chiang", "relation": "direct", "note": "Same statement: Keith said he read it." },
+        { "title": "Snow Crash", "author": "Neal Stephenson", "relation": "adjacent", "note": "Adjacent speculative fiction only." }
+      ]
+    },
+    {
+      "id": "edgley",
+      "name": "Ross Edgley",
+      "era": "still-living",
+      "themes": ["endurance-discipline", "courage-conviction"],
+      "series": "still-living",
+      "status": "still-living",
+      "statusLabel": "Outlived: Still Living · front of next batch",
+      "title": "Ross Edgley",
+      "subtitle": "The World’s Fittest Book · The Art of Resilience",
+      "outlived": "Edgley’s endurance work and books on fitness and resilience are already a public record of discipline carried past ordinary limits.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [
+        { "title": "The World’s Fittest Book", "author": "Ross Edgley", "relation": "direct", "note": "On Keith’s Kindle list." },
+        { "title": "The Art of Resilience", "author": "Ross Edgley", "relation": "direct", "note": "On Keith’s Kindle list." },
+        { "title": "Blueprint", "author": "Ross Edgley", "relation": "direct", "note": "On Keith’s Kindle list." },
+        { "title": "Endure", "author": "Alex Hutchinson", "relation": "adjacent", "note": "Adjacent. On Keith’s Kindle list." }
+      ]
+    },
+    {
+      "id": "johnson",
+      "name": "Bryan Johnson",
+      "era": "still-living",
+      "themes": ["endurance-discipline", "science-discovery"],
+      "series": "still-living",
+      "status": "still-living",
+      "statusLabel": "Outlived: Still Living · front of next batch",
+      "title": "Bryan Johnson",
+      "subtitle": "DON’T DIE · a public experiment in longevity",
+      "outlived": "Johnson’s longevity project and DON’T DIE: Dialogues are already a public argument about measurement, discipline, and how long a body can be kept in play.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [
+        { "title": "DON’T DIE: Dialogues", "author": "Bryan Johnson", "relation": "direct", "note": "On Keith’s Kindle list." },
+        { "title": "Outlive", "author": "Peter Attia", "relation": "adjacent", "note": "Adjacent. On Keith’s Kindle list." },
+        { "title": "The Beginning of Infinity", "author": "David Deutsch", "relation": "adjacent", "note": "Adjacent. On Keith’s Kindle list." }
+      ]
+    },
+    {
+      "id": "senra",
+      "name": "David Senra",
+      "era": "still-living",
+      "themes": ["endurance-discipline", "courage-conviction"],
+      "series": "still-living",
+      "status": "still-living",
+      "statusLabel": "Outlived: Still Living · front of next batch",
+      "title": "David Senra",
+      "subtitle": "Founders · a living archive of founder biographies",
+      "outlived": "Senra’s Founders work is already a long-running attempt to keep founder biographies in circulation as practical instruction.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [
+        { "title": "Unstoppable", "author": "Joshua M. Greene", "relation": "adjacent", "note": "Adjacent biography. On Keith’s Kindle list." },
+        { "title": "The Gambler", "author": "William C. Rempel", "relation": "adjacent", "note": "Adjacent biography. On Keith’s Kindle list." },
+        { "title": "What It Takes", "author": "Stephen Schwarzman", "relation": "adjacent", "note": "Adjacent biography. On Keith’s Kindle list." },
+        { "title": "Hard Drive", "author": "James Wallace & Jim Erickson", "relation": "adjacent", "note": "Adjacent biography. On Keith’s Kindle list." }
+      ],
+      "furtherReadingNote": "No Senra book is on the Kindle list."
+    },
+    {
+      "id": "marsh",
+      "name": "Henry Marsh",
+      "era": "still-living",
+      "themes": ["mortality-meaning", "courage-conviction"],
+      "series": "still-living",
+      "status": "still-living",
+      "statusLabel": "Outlived: Still Living · banked from the Kindle shelf",
+      "title": "Henry Marsh",
+      "subtitle": "Do No Harm · honesty about medical error",
+      "outlived": "Do No Harm already stands as a surgeon’s public account of error, judgment, and the cost of operating on a living brain.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [
+        { "title": "Do No Harm", "author": "Henry Marsh", "relation": "direct", "note": "On Keith’s Kindle list." }
+      ]
+    },
+    {
+      "id": "john",
+      "name": "Dan John",
+      "era": "still-living",
+      "themes": ["endurance-discipline"],
+      "series": "still-living",
+      "status": "still-living",
+      "statusLabel": "Outlived: Still Living · banked from the Kindle shelf",
+      "title": "Dan John",
+      "subtitle": "Easy Strength · Never Let Go",
+      "outlived": "John’s minimalist strength books already outlast fitness fads by returning to a few principles that can be practiced for years.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [
+        { "title": "Easy Strength", "author": "Dan John & Pavel Tsatsouline", "relation": "direct", "note": "On Keith’s Kindle list." },
+        { "title": "Never Let Go", "author": "Dan John", "relation": "direct", "note": "On Keith’s Kindle list." },
+        { "title": "Easy Strength Omnibook", "author": "Dan John", "relation": "direct", "note": "On Keith’s Kindle list." },
+        { "title": "Before We Go", "author": "Dan John", "relation": "direct", "note": "On Keith’s Kindle list." }
+      ]
+    },
+    {
+      "id": "carrey",
+      "name": "Jim Carrey",
+      "era": "still-living",
+      "themes": ["mortality-meaning", "philosophy-mind"],
+      "series": "still-living",
+      "status": "still-living",
+      "statusLabel": "Outlived: Still Living · approved December 27, 2026",
+      "title": "Jim Carrey",
+      "subtitle": "The mask, the later turn, and the paintings",
+      "outlived": "Carrey’s films, including The Truman Show and Eternal Sunshine of the Spotless Mind, already work as lasting cultural philosophy. The later turn toward painting, including I Needed Color, is part of the approved narrative spine.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [
+        { "title": "The Outsider", "author": "Colin Wilson", "relation": "adjacent", "note": "Adjacent only on the mask versus the person, and only if the episode wants a book bridge." },
+        { "title": "Be Here Now", "author": "Ram Dass", "relation": "adjacent", "note": "Adjacent only if the episode uses the later spiritual turn, and only as a neighboring book." }
+      ],
+      "furtherReadingNote": "No Carrey book is on the Kindle list or confirmed as read."
+    },
+    {
+      "id": "thwaites",
+      "name": "Thomas Thwaites",
+      "era": "still-living",
+      "themes": ["science-discovery", "endurance-discipline"],
+      "series": "still-living",
+      "status": "still-living",
+      "statusLabel": "Outlived: Still Living",
+      "title": "Thomas Thwaites",
+      "subtitle": "The Toaster Project and the hidden chains of making",
+      "outlived": "Thwaites’s attempt to build a toaster from raw materials already stands as a public demonstration of how ordinary objects depend on hidden chains of work.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [
+        { "title": "Connections", "author": "James Burke", "relation": "adjacent", "note": "Adjacent on how made things depend on hidden chains of work." }
+      ],
+      "furtherReadingNote": "No Thwaites book is on the Kindle list or confirmed in the archive."
+    },
+    {
+      "id": "sheldrake",
+      "name": "Rupert Sheldrake",
+      "era": "still-living",
+      "themes": ["science-discovery", "philosophy-mind"],
+      "series": "still-living",
+      "status": "still-living",
+      "statusLabel": "Outlived: Still Living",
+      "title": "Rupert Sheldrake",
+      "subtitle": "Morphic Resonance · a contested biology of memory",
+      "outlived": "Sheldrake’s books, including Morphic Resonance, already keep a contested hypothesis in public view: that nature may carry a kind of memory.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [
+        { "title": "Morphic Resonance", "author": "Rupert Sheldrake", "relation": "direct", "note": "On Keith’s Kindle list." },
+        { "title": "Dogs That Know When Their Owners Are Coming Home", "author": "Rupert Sheldrake", "relation": "direct", "note": "On Keith’s Kindle list." },
+        { "title": "Chaos, Creativity, and Cosmic Consciousness", "author": "Rupert Sheldrake", "relation": "direct", "note": "On Keith’s Kindle list." }
+      ]
+    },
+    {
+      "id": "cohen",
+      "name": "Bram Cohen",
+      "era": "still-living",
+      "themes": ["science-discovery"],
+      "series": "still-living",
+      "status": "still-living",
+      "statusLabel": "Outlived: Still Living",
+      "title": "Bram Cohen",
+      "subtitle": "BitTorrent and a change in how files move",
+      "outlived": "BitTorrent already changed how large files move across the network. The protocol outlived the moment of its invention as everyday infrastructure.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [
+        { "title": "Snow Crash", "author": "Neal Stephenson", "relation": "adjacent", "note": "Weak adjacent fiction about code, not a Cohen source. A voice memo names an untitled sci-fi book about code breaking; no title is assigned." }
+      ],
+      "furtherReadingNote": "No Bram Cohen book is on the Kindle list."
+    },
+    {
+      "id": "musk",
+      "name": "Elon Musk",
+      "era": "still-living",
+      "themes": ["science-discovery", "courage-conviction"],
+      "series": "still-living",
+      "status": "still-living",
+      "statusLabel": "Outlived: Still Living",
+      "title": "Elon Musk",
+      "subtitle": "Companies, machines, and a public record of risk",
+      "outlived": "The companies and machines associated with Musk are already a public record of engineering ambition. The Book of Elon is the compilation on Keith’s shelf.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [
+        { "title": "The Book of Elon", "author": "Eric Jorgenson", "relation": "direct", "note": "Direct compilation. On Keith’s Kindle list." },
+        { "title": "Hard Drive", "author": "James Wallace & Jim Erickson", "relation": "adjacent", "note": "Adjacent founder biography." }
+      ]
+    },
+    {
+      "id": "peterson",
+      "name": "Jordan Peterson",
+      "era": "still-living",
+      "themes": ["philosophy-mind", "mortality-meaning"],
+      "series": "still-living",
+      "status": "still-living",
+      "statusLabel": "Outlived: Still Living",
+      "title": "Jordan Peterson",
+      "subtitle": "12 Rules for Life · Beyond Order",
+      "outlived": "12 Rules for Life and Beyond Order are already widely read attempts to turn clinical and literary material into rules for ordinary conduct.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [
+        { "title": "12 Rules for Life", "author": "Jordan Peterson", "relation": "direct", "note": "On Keith’s Kindle list." },
+        { "title": "Beyond Order", "author": "Jordan Peterson", "relation": "direct", "note": "On Keith’s Kindle list." }
+      ]
+    },
+    {
+      "id": "taleb",
+      "name": "Nassim Nicholas Taleb",
+      "era": "still-living",
+      "themes": ["philosophy-mind", "science-discovery"],
+      "series": "still-living",
+      "status": "still-living",
+      "statusLabel": "Outlived: Still Living",
+      "title": "Nassim Nicholas Taleb",
+      "subtitle": "The Black Swan · Antifragile · Skin in the Game",
+      "outlived": "Taleb’s books on randomness, fragility, and skin in the game are already a working vocabulary for uncertainty.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [
+        { "title": "Fooled by Randomness", "author": "Nassim Nicholas Taleb", "relation": "direct", "note": "On Keith’s Kindle list." },
+        { "title": "The Black Swan", "author": "Nassim Nicholas Taleb", "relation": "direct", "note": "On Keith’s Kindle list." },
+        { "title": "Antifragile", "author": "Nassim Nicholas Taleb", "relation": "direct", "note": "On Keith’s Kindle list." },
+        { "title": "Skin in the Game", "author": "Nassim Nicholas Taleb", "relation": "direct", "note": "On Keith’s Kindle list." }
+      ]
+    },
+    {
+      "id": "ferriss",
+      "name": "Tim Ferriss",
+      "era": "still-living",
+      "themes": ["endurance-discipline"],
+      "series": "still-living",
+      "status": "still-living",
+      "statusLabel": "Outlived: Still Living",
+      "title": "Tim Ferriss",
+      "subtitle": "The 4-Hour Body",
+      "outlived": "The 4-Hour Body is already a widely used practical book. The reading register records an author-confirmed practical use of it.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [
+        { "title": "The 4-Hour Body", "author": "Tim Ferriss", "relation": "direct", "note": "Direct. On Keith’s Kindle list. The reading register also records an author-confirmed practical use of this book." }
+      ]
+    },
+    {
+      "id": "chancellor",
+      "name": "Edward Chancellor",
+      "era": "still-living",
+      "themes": ["science-discovery", "philosophy-mind"],
+      "series": "still-living",
+      "status": "still-living",
+      "statusLabel": "Outlived: Still Living",
+      "title": "Edward Chancellor",
+      "subtitle": "The Price of Time",
+      "outlived": "The Price of Time already treats interest as a long historical subject: what money costs, and what happens when that price is suppressed.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [
+        { "title": "The Price of Time", "author": "Edward Chancellor", "relation": "direct", "note": "On Keith’s Kindle list." },
+        { "title": "The Ascent of Money", "author": "Niall Ferguson", "relation": "adjacent", "note": "Adjacent. On Keith’s Kindle list." },
+        { "title": "The Lords of Easy Money", "author": "Christopher Leonard", "relation": "adjacent", "note": "Adjacent. On Keith’s Kindle list." }
+      ]
+    },
+    {
+      "id": "hofstadter",
+      "name": "Douglas Hofstadter",
+      "era": "still-living",
+      "themes": ["philosophy-mind", "science-discovery"],
+      "series": "still-living",
+      "status": "still-living",
+      "statusLabel": "Outlived: Still Living",
+      "title": "Douglas Hofstadter",
+      "subtitle": "Minds, machines, and strange loops",
+      "outlived": "Hofstadter’s work on minds, analogy, and self-reference already sits downstream of Turing’s questions about computation and thought.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [
+        { "title": "The Beginning of Infinity", "author": "David Deutsch", "relation": "adjacent", "note": "Adjacent on explanation and minds, not a Hofstadter text." }
+      ],
+      "furtherReadingNote": "No Hofstadter book is on the Kindle list or confirmed as read in the archive."
+    },
+    {
+      "id": "hirsch",
+      "name": "Emile Hirsch",
+      "era": "still-living",
+      "themes": ["mortality-meaning"],
+      "series": "still-living",
+      "status": "still-living",
+      "statusLabel": "Outlived: Still Living",
+      "title": "Emile Hirsch",
+      "subtitle": "Into the Wild on screen",
+      "outlived": "Hirsch’s performance in Into the Wild already carries the McCandless story to a later audience. No Hirsch or Krakauer Into the Wild book is confirmed on Keith’s shelf.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [],
+      "furtherReadingNote": "No Hirsch book, and no Into the Wild book, is on the Kindle list. Into Thin Air is Krakauer on Everest, not Into the Wild, and is not used here."
+    },
+    {
+      "id": "dorsey",
+      "name": "Jack Dorsey",
+      "era": "still-living",
+      "themes": ["science-discovery", "courage-conviction"],
+      "series": "still-living",
+      "status": "still-living",
+      "statusLabel": "Outlived: Still Living",
+      "title": "Jack Dorsey",
+      "subtitle": "Twitter, Square, and a founder’s public record",
+      "outlived": "The products Dorsey helped build are already part of how public speech and payments move. No Dorsey book is confirmed on Keith’s shelf.",
+      "receipt": { "kind": "pending" },
+      "furtherReading": [
+        { "title": "The Book of Elon", "author": "Eric Jorgenson", "relation": "adjacent", "note": "Weak adjacent founder material only." }
+      ],
+      "furtherReadingNote": "No Dorsey book is on the Kindle list or confirmed as read."
+    }
+  ],
+  "threads": [
+    { "from": "socrates", "to": "epictetus", "label": "The examined life becomes a Stoic school" },
+    { "from": "epictetus", "to": "marcus-aurelius", "label": "Marcus reads Epictetus" },
+    { "from": "spinoza", "to": "yalom", "label": "Yalom’s The Spinoza Problem" },
+    { "from": "darwin", "to": "henrich", "label": "Natural selection to cultural evolution" },
+    { "from": "darwin", "to": "vavilov", "label": "Evolutionary plant geography" },
+    { "from": "copernicus", "to": "newton", "label": "Heliocentrism to celestial mechanics" },
+    { "from": "newton", "to": "hume", "label": "Newton’s method and Hume’s science of man" },
+    { "from": "newton", "to": "einstein", "label": "Gravitation, then relativity" },
+    { "from": "einstein", "to": "rovelli", "label": "Relativity and the physics of time" },
+    { "from": "augustine", "to": "rovelli", "label": "Augustine’s Book XI and The Order of Time" },
+    { "from": "tolstoy", "to": "mccandless", "label": "Tolstoy’s books on the road north" },
+    { "from": "mccandless", "to": "hirsch", "label": "The story carried to film" },
+    { "from": "schopenhauer", "to": "nietzsche", "label": "Nietzsche’s early debt to Schopenhauer" },
+    { "from": "frankl", "to": "yalom", "label": "Existential therapy and mortality" },
+    { "from": "turing", "to": "hofstadter", "label": "Computation, minds, and machines" },
+    { "from": "bucke", "to": "sheldrake", "label": "Cosmic consciousness as a neighboring inquiry" },
+    { "from": "spinoza", "to": "schopenhauer", "label": "Schopenhauer’s admiration for Spinoza" }
+  ]
+}
