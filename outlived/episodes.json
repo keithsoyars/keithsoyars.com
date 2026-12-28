@@ -29,6 +29,31 @@
         { "time": "06:22", "seconds": 382, "title": "The Quiet Guard" },
         { "time": "09:00", "seconds": 540, "title": "What Outlived Them" }
       ]
+    },
+    {
+      "number": 2,
+      "slug": "champollion",
+      "status": "published",
+      "seriesLabel": "OUTLIVED · EPISODE 2",
+      "title": "The Writing That Had Been Silent for Fourteen Centuries",
+      "subtitle": "Jean-François Champollion and the Decipherment of Egyptian Hieroglyphs",
+      "published": "2027-01-03",
+      "publishedDisplay": "January 3, 2027",
+      "path": "/outlived/champollion",
+      "canonical": "https://keithsoyars.com/outlived/champollion",
+      "youtubeId": "LH0pOg2P7oM",
+      "youtubeEmbed": "https://www.youtube.com/embed/LH0pOg2P7oM",
+      "youtubeWatch": "https://youtu.be/LH0pOg2P7oM",
+      "xVideo": null,
+      "duration": "10:12",
+      "chapters": [
+        { "time": "00:00", "seconds": 0, "title": "The Closed Door" },
+        { "time": "01:27", "seconds": 87, "title": "The Brother and the Languages" },
+        { "time": "02:36", "seconds": 156, "title": "The Man in London" },
+        { "time": "04:16", "seconds": 256, "title": "September 1822" },
+        { "time": "07:21", "seconds": 441, "title": "Up the Nile" },
+        { "time": "08:40", "seconds": 520, "title": "What Outlived Him" }
+      ]
     }
   ]
 }
