@@ -1,0 +1,563 @@
+{
+  "page": {
+    "title": "Books Worth Returning To",
+    "dek": "An evolving shelf of books I keep coming back to. It is not a complete canon, and it will change.",
+    "mapPath": "/outlived/map/",
+    "essayPath": "/essays/building-the-strength-to-read-the-book/",
+    "essayTitle": "Building the Strength to Read the Book"
+  },
+  "themes": [
+    { "id": "mind", "label": "Mind, Mortality & Meaning", "short": "Mind" },
+    { "id": "strength", "label": "Strength, Training & Longevity", "short": "Strength" },
+    { "id": "outsider", "label": "Outsider Thinkers, Biography & History", "short": "Outsiders" },
+    { "id": "money", "label": "Money, Risk & Systems", "short": "Money" },
+    { "id": "science", "label": "Science, Reality & First Principles", "short": "Science" }
+  ],
+  "books": [
+    {
+      "id": "staring-at-the-sun",
+      "title": "Staring at the Sun",
+      "author": "Irvin D. Yalom",
+      "theme": "mind",
+      "note": "The mortality book I return to when death anxiety needs to be faced in the open, and spoken with another person.",
+      "topics": ["mortality", "death", "meaning", "therapy", "yalom", "anxiety"],
+      "outlived": [
+        { "id": "still-yalom", "label": "Still Living · Irvin Yalom", "relation": "direct" },
+        { "id": "ep-13", "label": "Episode 13 · Viktor Frankl", "relation": "adjacent" },
+        { "id": "ep-19", "label": "Episode 19 · Arthur Schopenhauer", "relation": "adjacent" }
+      ],
+      "pairings": ["pair-1", "pair-3"]
+    },
+    {
+      "id": "creatures-of-a-day",
+      "title": "Creatures of a Day",
+      "author": "Irvin D. Yalom",
+      "theme": "mind",
+      "note": "Late stories about brief lives, and the work of meeting a person while they are still here.",
+      "topics": ["yalom", "mortality", "therapy", "meaning", "time"],
+      "outlived": [
+        { "id": "still-yalom", "label": "Still Living · Irvin Yalom", "relation": "direct" },
+        { "id": "ep-13", "label": "Episode 13 · Viktor Frankl", "relation": "adjacent" }
+      ],
+      "pairings": ["pair-11"]
+    },
+    {
+      "id": "death-of-ivan-ilyich",
+      "title": "The Death of Ivan Ilyich",
+      "author": "Leo Tolstoy",
+      "theme": "mind",
+      "note": "A short novel about a man who discovers, too late, that he has lived by other people’s measures.",
+      "topics": ["tolstoy", "mortality", "meaning", "death", "life"],
+      "outlived": [],
+      "pairings": []
+    },
+    {
+      "id": "the-outsider",
+      "title": "The Outsider",
+      "author": "Colin Wilson",
+      "theme": "mind",
+      "note": "Wilson on people who cannot live inside the crowd’s explanations, and what that independence costs.",
+      "topics": ["outsider", "independence", "existential", "wilson", "philosophy"],
+      "outlived": [
+        { "id": "ep-16", "label": "Episode 16 · Friedrich Nietzsche", "relation": "adjacent" },
+        { "id": "ep-19", "label": "Episode 19 · Arthur Schopenhauer", "relation": "adjacent" }
+      ],
+      "pairings": ["pair-4"]
+    },
+    {
+      "id": "modern-man-in-search-of-a-soul",
+      "title": "Modern Man in Search of a Soul",
+      "author": "Carl Jung",
+      "theme": "mind",
+      "note": "Jung on the inner life of people who have lost a living connection to meaning.",
+      "topics": ["jung", "psychology", "soul", "meaning", "inner life"],
+      "outlived": [],
+      "pairings": []
+    },
+    {
+      "id": "galileos-error",
+      "title": "Galileo’s Error",
+      "author": "Philip Goff",
+      "theme": "mind",
+      "note": "Goff on why consciousness remains a hard fact, even after physics has explained so much else.",
+      "topics": ["consciousness", "goff", "mind", "philosophy", "reality"],
+      "outlived": [],
+      "pairings": ["pair-5"]
+    },
+    {
+      "id": "master-and-his-emissary",
+      "title": "The Master and His Emissary",
+      "author": "Iain McGilchrist",
+      "theme": "mind",
+      "note": "McGilchrist on the two ways a mind can attend to the world, and what happens when one way takes over.",
+      "topics": ["mcgilchrist", "attention", "brain", "mind", "perception"],
+      "outlived": [],
+      "pairings": []
+    },
+    {
+      "id": "the-art-of-living",
+      "title": "The Art of Living",
+      "author": "Epictetus",
+      "theme": "mind",
+      "note": "The Stoic handbook: keep death in view, and keep what is yours distinct from what is not.",
+      "topics": ["stoicism", "epictetus", "mortality", "discipline", "attention"],
+      "outlived": [
+        { "id": "ep-15", "label": "Episode 15 · Marcus Aurelius", "relation": "adjacent" }
+      ],
+      "pairings": ["pair-1"]
+    },
+    {
+      "id": "the-denial-of-death",
+      "title": "The Denial of Death",
+      "author": "Ernest Becker",
+      "theme": "mind",
+      "note": "Becker on the fear of death as a hidden engine of human striving and culture.",
+      "topics": ["mortality", "becker", "death", "culture", "meaning"],
+      "outlived": [
+        { "id": "ep-13", "label": "Episode 13 · Viktor Frankl", "relation": "adjacent" }
+      ],
+      "pairings": []
+    },
+    {
+      "id": "easy-strength",
+      "title": "Easy Strength",
+      "author": "Dan John & Pavel Tsatsouline",
+      "theme": "strength",
+      "note": "The minimalist strength book: a small dose, repeated, after the fashionable program is gone.",
+      "topics": ["strength", "training", "dan john", "pavel", "minimalism", "repetition"],
+      "outlived": [
+        { "id": "still-dan-john", "label": "Still Living · Dan John", "relation": "direct" }
+      ],
+      "pairings": ["pair-2", "pair-4"]
+    },
+    {
+      "id": "the-stress-of-life",
+      "title": "The Stress of Life",
+      "author": "Hans Selye",
+      "theme": "strength",
+      "note": "The book that named biological stress as a process, not a mood.",
+      "topics": ["stress", "selye", "biology", "health", "adaptation"],
+      "outlived": [],
+      "pairings": ["pair-7"]
+    },
+    {
+      "id": "outlive",
+      "title": "Outlive",
+      "author": "Peter Attia",
+      "theme": "strength",
+      "note": "A longevity framework built around what actually extends a capable life.",
+      "topics": ["longevity", "attia", "health", "aging"],
+      "outlived": [
+        { "id": "still-johnson", "label": "Still Living · Bryan Johnson", "relation": "adjacent" }
+      ],
+      "pairings": []
+    },
+    {
+      "id": "beyond-the-universe",
+      "title": "Beyond the Universe",
+      "author": "Bill Pearl",
+      "theme": "strength",
+      "note": "A life in strength, told as a human story rather than a program.",
+      "topics": ["pearl", "strength", "biography", "training", "life"],
+      "outlived": [],
+      "pairings": ["pair-8"]
+    },
+    {
+      "id": "today-we-die-a-little",
+      "title": "Today We Die a Little!",
+      "author": "Richard Askwith",
+      "theme": "outsider",
+      "note": "The Zátopek biography: repetition, intervals, and a runner who made training almost brutally plain.",
+      "topics": ["zatopek", "running", "biography", "repetition", "training"],
+      "outlived": [],
+      "pairings": ["pair-2"]
+    },
+    {
+      "id": "unstoppable",
+      "title": "Unstoppable",
+      "subtitle": "Siggi B. Wilzig’s Astonishing Journey",
+      "author": "Joshua M. Greene",
+      "theme": "outsider",
+      "note": "A survival-and-reinvention life: Siggi Wilzig, from the camps to a rebuilt fortune.",
+      "topics": ["biography", "survival", "wilzig", "history"],
+      "outlived": [
+        { "id": "still-senra", "label": "Still Living · David Senra", "relation": "adjacent" }
+      ],
+      "pairings": []
+    },
+    {
+      "id": "ascent-of-bronowski",
+      "title": "The Ascent of Jacob Bronowski",
+      "author": "Timothy Sandefur",
+      "theme": "outsider",
+      "note": "Bronowski’s life as a warning about certainty without humility.",
+      "topics": ["bronowski", "biography", "science", "humility", "history"],
+      "outlived": [],
+      "pairings": []
+    },
+    {
+      "id": "black-elk",
+      "title": "Black Elk",
+      "subtitle": "The Life of an American Visionary",
+      "author": "Joe Jackson",
+      "theme": "outsider",
+      "note": "A visionary life outside the usual Western philosophy shelf.",
+      "topics": ["black elk", "biography", "vision", "history", "spirit"],
+      "outlived": [],
+      "pairings": []
+    },
+    {
+      "id": "the-gambler",
+      "title": "The Gambler",
+      "author": "William C. Rempel",
+      "theme": "outsider",
+      "note": "Kirk Kerkorian, a builder’s life told through risk, hotels, and long bets.",
+      "topics": ["kerkorian", "biography", "risk", "business"],
+      "outlived": [
+        { "id": "still-senra", "label": "Still Living · David Senra", "relation": "adjacent" }
+      ],
+      "pairings": []
+    },
+    {
+      "id": "do-no-harm",
+      "title": "Do No Harm",
+      "author": "Henry Marsh",
+      "theme": "outsider",
+      "note": "A neurosurgeon’s memoir of error, and what expertise owes when it can say what went wrong.",
+      "topics": ["marsh", "medicine", "honesty", "memoir", "error"],
+      "outlived": [
+        { "id": "still-marsh", "label": "Still Living · Henry Marsh", "relation": "direct" }
+      ],
+      "pairings": ["pair-11"]
+    },
+    {
+      "id": "lessons-of-history",
+      "title": "The Lessons of History",
+      "author": "Will & Ariel Durant",
+      "theme": "outsider",
+      "note": "Durant compresses centuries into patterns of rise, wealth, and decline.",
+      "topics": ["history", "durant", "civilization", "time", "life"],
+      "outlived": [
+        { "id": "ep-17", "label": "Episode 17 · David Hume", "relation": "adjacent" }
+      ],
+      "pairings": ["pair-9"]
+    },
+    {
+      "id": "dawn-of-everything",
+      "title": "The Dawn of Everything",
+      "author": "David Graeber & David Wengrow",
+      "theme": "outsider",
+      "note": "A long look at how many kinds of human society there have been, and how little of that history is inevitable.",
+      "topics": ["graeber", "wengrow", "history", "society", "anthropology"],
+      "outlived": [],
+      "pairings": []
+    },
+    {
+      "id": "antifragile",
+      "title": "Antifragile",
+      "author": "Nassim Nicholas Taleb",
+      "theme": "money",
+      "note": "Gaining from disorder: systems that need stressors if they are to grow stronger.",
+      "topics": ["taleb", "risk", "disorder", "toughness", "systems"],
+      "outlived": [
+        { "id": "still-taleb", "label": "Still Living · Nassim Nicholas Taleb", "relation": "direct" }
+      ],
+      "pairings": ["pair-8"]
+    },
+    {
+      "id": "the-price-of-time",
+      "title": "The Price of Time",
+      "author": "Edward Chancellor",
+      "theme": "money",
+      "note": "Interest as the price of time, and how cheap money distorts the future.",
+      "topics": ["time", "interest", "chancellor", "money", "rates"],
+      "outlived": [
+        { "id": "still-chancellor", "label": "Still Living · Edward Chancellor", "relation": "direct" }
+      ],
+      "pairings": ["pair-3"]
+    },
+    {
+      "id": "ascent-of-money",
+      "title": "The Ascent of Money",
+      "author": "Niall Ferguson",
+      "theme": "money",
+      "note": "An entry point to financial history: how money, credit, and institutions actually grew.",
+      "topics": ["money", "ferguson", "history", "finance"],
+      "outlived": [
+        { "id": "still-chancellor", "label": "Still Living · Edward Chancellor", "relation": "adjacent" }
+      ],
+      "pairings": []
+    },
+    {
+      "id": "worldly-philosophers",
+      "title": "The Worldly Philosophers",
+      "author": "Robert Heilbroner",
+      "theme": "money",
+      "note": "The lives of the economic thinkers, not only their models.",
+      "topics": ["economics", "heilbroner", "biography", "ideas"],
+      "outlived": [],
+      "pairings": []
+    },
+    {
+      "id": "die-with-zero",
+      "title": "Die with Zero",
+      "author": "Bill Perkins",
+      "theme": "money",
+      "note": "The counterweight to accumulation: spending life, not only saving it.",
+      "topics": ["money", "time", "life", "perkins", "spending"],
+      "outlived": [],
+      "pairings": ["pair-9"]
+    },
+    {
+      "id": "secrets-of-the-temple",
+      "title": "Secrets of the Temple",
+      "author": "William Greider",
+      "theme": "money",
+      "note": "Greider on the Federal Reserve, and how money is governed largely out of public view.",
+      "topics": ["greider", "federal reserve", "money", "banking", "power"],
+      "outlived": [],
+      "pairings": []
+    },
+    {
+      "id": "origin-of-wealth",
+      "title": "The Origin of Wealth",
+      "author": "Eric Beinhocker",
+      "theme": "money",
+      "note": "Beinhocker on economies as evolving systems, not static machines.",
+      "topics": ["beinhocker", "wealth", "complexity", "economics", "evolution"],
+      "outlived": [],
+      "pairings": []
+    },
+    {
+      "id": "beginning-of-infinity",
+      "title": "The Beginning of Infinity",
+      "author": "David Deutsch",
+      "theme": "science",
+      "note": "Explanation and progress: good explanations as the engine of an open future.",
+      "topics": ["deutsch", "explanation", "progress", "science", "knowledge"],
+      "outlived": [
+        { "id": "ep-18", "label": "Episode 18 · Nicolaus Copernicus", "relation": "adjacent" },
+        { "id": "ep-20", "label": "Episode 20 · Albert Einstein", "relation": "adjacent" },
+        { "id": "still-johnson", "label": "Still Living · Bryan Johnson", "relation": "adjacent" },
+        { "id": "still-hofstadter", "label": "Still Living · Douglas Hofstadter", "relation": "adjacent" }
+      ],
+      "pairings": ["pair-5", "pair-12"]
+    },
+    {
+      "id": "six-easy-pieces",
+      "title": "Six Easy Pieces",
+      "author": "Richard P. Feynman",
+      "theme": "science",
+      "note": "Feynman’s short physics: a clean first-principles entry.",
+      "topics": ["feynman", "physics", "science", "first principles"],
+      "outlived": [
+        { "id": "ep-14", "label": "Episode 14 · Isaac Newton", "relation": "adjacent" },
+        { "id": "ep-20", "label": "Episode 20 · Albert Einstein", "relation": "adjacent" }
+      ],
+      "pairings": []
+    },
+    {
+      "id": "weirdest-people",
+      "title": "The WEIRDest People in the World",
+      "author": "Joseph Henrich",
+      "theme": "science",
+      "note": "Henrich on the modern Western mind as a cultural outlier, trained by history.",
+      "topics": ["henrich", "culture", "psychology", "history", "mind"],
+      "outlived": [
+        { "id": "still-henrich", "label": "Still Living · Joseph Henrich", "relation": "direct" }
+      ],
+      "pairings": ["pair-6"]
+    },
+    {
+      "id": "order-of-time",
+      "title": "The Order of Time",
+      "author": "Carlo Rovelli",
+      "theme": "science",
+      "note": "Rovelli on what the present is, and a book that keeps returning to older questions about time.",
+      "topics": ["rovelli", "time", "physics", "present", "consciousness"],
+      "outlived": [
+        { "id": "still-rovelli", "label": "Still Living · Carlo Rovelli", "relation": "direct" },
+        { "id": "ep-11", "label": "Episode 11 · Richard Maurice Bucke", "relation": "adjacent" },
+        { "id": "ep-12", "label": "Episode 12 · Saint Augustine", "relation": "adjacent" },
+        { "id": "ep-20", "label": "Episode 20 · Albert Einstein", "relation": "adjacent" }
+      ],
+      "pairings": ["pair-10"]
+    },
+    {
+      "id": "thinking-in-systems",
+      "title": "Thinking in Systems",
+      "author": "Donella Meadows",
+      "theme": "science",
+      "note": "Meadows on stocks, flows, and the habit of seeing a whole rather than a single cause.",
+      "topics": ["meadows", "systems", "feedback", "complexity", "first principles"],
+      "outlived": [],
+      "pairings": []
+    },
+    {
+      "id": "chaos",
+      "title": "Chaos",
+      "subtitle": "Making a New Science",
+      "author": "James Gleick",
+      "theme": "science",
+      "note": "The discovery that simple rules can produce wild, patterned behavior.",
+      "topics": ["gleick", "chaos", "science", "complexity", "patterns"],
+      "outlived": [],
+      "pairings": []
+    },
+    {
+      "id": "dragons-of-eden",
+      "title": "The Dragons of Eden",
+      "author": "Carl Sagan",
+      "theme": "science",
+      "note": "Sagan on the evolution of intelligence, told with a scientist’s wonder and a storyteller’s patience.",
+      "topics": ["sagan", "intelligence", "evolution", "brain", "science"],
+      "outlived": [],
+      "pairings": []
+    }
+  ],
+  "companions": [
+    {
+      "id": "cosmic-consciousness",
+      "title": "Cosmic Consciousness",
+      "author": "Richard Maurice Bucke",
+      "note": "Bucke on a rare illumination that can remake one person’s picture of the cosmos."
+    },
+    {
+      "id": "when-the-body-says-no",
+      "title": "When the Body Says No",
+      "author": "Gabor Maté",
+      "note": "Maté on what the body refuses to keep carrying, and the stories people live inside."
+    },
+    {
+      "id": "exhalation",
+      "title": "Exhalation",
+      "author": "Ted Chiang",
+      "note": "Chiang’s stories make a strange premise feel morally exact."
+    },
+    {
+      "id": "augustine-on-time",
+      "title": "Augustine on time",
+      "author": "Saint Augustine",
+      "note": "Augustine locates time in memory, attention, and expectation. This pairing uses him as a figure met through Rovelli, not as a claim that the Confessions was read directly.",
+      "notAShelfBook": true
+    }
+  ],
+  "pairings": [
+    {
+      "id": "pair-1",
+      "title": "Yalom + Epictetus on mortality",
+      "books": ["staring-at-the-sun", "the-art-of-living"],
+      "hook": "The psychiatrist who spent his life on death anxiety and the Stoic who told students to keep death in view are answering the same fear from opposite chairs.",
+      "thesis": "Epictetus treats mortality as a discipline of attention: remember what is yours and what is not. Yalom treats it as a relationship: the fear loosens when it is spoken in the presence of another person. Together they ask whether peace with death is practiced alone or learned between people."
+    },
+    {
+      "id": "pair-2",
+      "title": "Zátopek + Dan John on minimalist training",
+      "books": ["today-we-die-a-little", "easy-strength"],
+      "hook": "One runner made training brutally repetitive. One coach made strength almost boring on purpose.",
+      "thesis": "Zátopek’s intervals and Dan John’s easy strength both reject novelty as the path to mastery. The pairing is about what survives after the fashionable program is gone: a small dose, repeated long enough to become a life."
+    },
+    {
+      "id": "pair-3",
+      "title": "Chancellor + Yalom on time",
+      "books": ["the-price-of-time", "staring-at-the-sun"],
+      "hook": "One book says interest is the price of time. The other says the terror of death is the price of knowing time ends.",
+      "thesis": "Chancellor shows how cheap money distorts the future. Yalom shows how avoided mortality distorts the present. The unlikely link is that both are books about mispricing time."
+    },
+    {
+      "id": "pair-4",
+      "title": "Colin Wilson + Dan John on the outsider’s method",
+      "books": ["the-outsider", "easy-strength"],
+      "hook": "The literary outsider and the strength coach are both suspicious of the approved path.",
+      "thesis": "Wilson’s outsider sees more because he stands apart from the crowd’s explanations. Dan John’s training advice survives because it refuses the crowd’s constant upgrades. Both argue that independence is a practice, not a mood."
+    },
+    {
+      "id": "pair-5",
+      "title": "Goff + Deutsch on what reality is made of",
+      "books": ["galileos-error", "beginning-of-infinity"],
+      "hook": "A philosopher of mind and a physicist both refuse to let the usual picture of matter be the whole story.",
+      "thesis": "Goff argues that consciousness cannot be brushed aside as a leftover of physics. Deutsch argues that good explanations are what make a picture of reality worth keeping. Putting them together asks what kind of understanding actually changes a life."
+    },
+    {
+      "id": "pair-6",
+      "title": "Henrich + Bucke on why minds differ",
+      "books": ["weirdest-people", "cosmic-consciousness"],
+      "hook": "One book says the modern Western mind is a cultural outlier. The other says a rare illumination can remake one person’s picture of the cosmos.",
+      "thesis": "Henrich explains ordinary consciousness as something history trained. Bucke describes an extraordinary state as something that arrives. The pairing asks whether a changed mind is built by institutions or broken open by an experience."
+    },
+    {
+      "id": "pair-7",
+      "title": "Selye + Gabor Maté on stress",
+      "books": ["the-stress-of-life", "when-the-body-says-no"],
+      "hook": "The scientist who named stress and the physician who asks what the body refuses to keep carrying.",
+      "thesis": "Selye made stress a biological process, not a mood. Maté follows that process into the stories people live inside. Together they move stress from a lab word to a life question: what is the body adapting to, and at what cost?"
+    },
+    {
+      "id": "pair-8",
+      "title": "Taleb + Bill Pearl on toughness",
+      "books": ["antifragile", "beyond-the-universe"],
+      "hook": "A trader’s theory of gaining from disorder, and a life spent building strength the long way.",
+      "thesis": "Taleb argues that some systems need stressors to grow stronger. Pearl’s story is a human life inside that same demand: practice, patience, and a refusal to treat strength as a passing fashion."
+    },
+    {
+      "id": "pair-9",
+      "title": "Durant + Die with Zero on what a life is for",
+      "books": ["lessons-of-history", "die-with-zero"],
+      "hook": "A historian’s long view of civilizations, and a financier’s argument against dying with unused life.",
+      "thesis": "Durant compresses centuries into patterns of rise, wealth, and decline. Perkins compresses one life into the question of when money should become experience. The pairing asks whether the long view makes a person save more, or spend attention while it can still be lived."
+    },
+    {
+      "id": "pair-10",
+      "title": "Rovelli + Augustine on time",
+      "books": ["order-of-time", "augustine-on-time"],
+      "hook": "A physicist and a bishop both ask what the present is, and neither lets the clock be the whole answer.",
+      "thesis": "Rovelli loosens the idea of a single flowing time. Augustine locates time in memory, attention, and expectation. The pairing belongs here because Rovelli’s book kept returning to that older question — Augustine as met through Rovelli, not as a claim that the Confessions was read directly."
+    },
+    {
+      "id": "pair-11",
+      "title": "Henry Marsh + Yalom on honesty",
+      "books": ["do-no-harm", "creatures-of-a-day"],
+      "hook": "A neurosurgeon confesses his errors. A psychiatrist sits with people whose time is short.",
+      "thesis": "Marsh breaks a professional silence about mistakes that harm the body. Yalom stays with the briefness of a life and the honesty that briefness asks for. Both books argue that care becomes trustworthy when it can tell the truth."
+    },
+    {
+      "id": "pair-12",
+      "title": "Ted Chiang + Deutsch on possible worlds",
+      "books": ["exhalation", "beginning-of-infinity"],
+      "hook": "A story writer and a physicist both treat explanation as something that can open a world, not just describe one.",
+      "thesis": "Chiang’s stories make a strange premise feel morally exact. Deutsch argues that good explanations are the engine of open-ended progress. The pairing is from a reader’s own fascination with Chiang, not a borrowed recommendation."
+    }
+  ],
+  "startPaths": [
+    {
+      "id": "mortality",
+      "label": "Facing mortality",
+      "prompt": "If death, meaning, or the fear of time ending is on your mind.",
+      "books": ["death-of-ivan-ilyich", "staring-at-the-sun", "creatures-of-a-day"]
+    },
+    {
+      "id": "strength",
+      "label": "Building real strength",
+      "prompt": "If you want training that survives fashion.",
+      "books": ["easy-strength", "outlive", "beyond-the-universe"]
+    },
+    {
+      "id": "money-time",
+      "label": "Understanding money & time",
+      "prompt": "If you want to see how money prices a life.",
+      "books": ["the-price-of-time", "die-with-zero", "ascent-of-money"]
+    },
+    {
+      "id": "independent",
+      "label": "Thinking independently",
+      "prompt": "If you want books that stand apart from the approved path.",
+      "books": ["the-outsider", "dawn-of-everything", "beginning-of-infinity"]
+    },
+    {
+      "id": "science",
+      "label": "Big-picture science",
+      "prompt": "If you want first principles, explanation, and a wider picture of reality.",
+      "books": ["six-easy-pieces", "thinking-in-systems", "order-of-time"]
+    }
+  ]
+}
