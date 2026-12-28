@@ -171,6 +171,7 @@ h1, h2, h3 { font-family: "Fraunces", "Iowan Old Style", Palatino, Georgia, seri
 .companion { border-top: 1px solid var(--rule); padding: 28px 0 4px; }
 .companion h2 { font-size: 26px; margin: 0 0 10px; }
 .companion p { margin: 0 0 8px; }
+.companion .read-link { margin-top: -4px; }
 
 /* ---------- Essay ---------- */
 .essay-head { margin-top: 6px; display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 12px; }
