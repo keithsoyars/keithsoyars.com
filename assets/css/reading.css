@@ -237,6 +237,8 @@
 }
 
 .pairing-book {
+  display: block;
+  width: 100%;
   min-height: 44px;
   padding: 12px;
   border: 1px solid var(--rule);
@@ -245,10 +247,13 @@
   text-align: left;
   cursor: pointer;
   color: inherit;
+  font: inherit;
+  appearance: none;
 }
 
 .pairing-book[disabled] {
   cursor: default;
+  opacity: 1;
 }
 
 .pairing-book h3 {
@@ -321,7 +326,52 @@
 
 .start-books {
   display: grid;
-  gap: 10px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.start-book-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 168px;
+  padding: 0;
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  background:
+    linear-gradient(180deg, rgba(255,255,255,.28), transparent 42%),
+    var(--panel);
+  box-shadow: 0 1px 0 rgba(28, 27, 24, 0.04), 2px 3px 0 rgba(28, 27, 24, 0.05);
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  overflow: hidden;
+  font: inherit;
+  appearance: none;
+}
+
+.start-book-card[data-theme="mind"] .shelf-spine { background: #7A2E2A; }
+.start-book-card[data-theme="strength"] .shelf-spine { background: #3D4A3A; }
+.start-book-card[data-theme="outsider"] .shelf-spine { background: #3A4558; }
+.start-book-card[data-theme="money"] .shelf-spine { background: #6A5430; }
+.start-book-card[data-theme="science"] .shelf-spine { background: #3E4E62; }
+
+:root[data-theme="night"] .start-book-card[data-theme="mind"] .shelf-spine { background: #D9A19A; }
+:root[data-theme="night"] .start-book-card[data-theme="strength"] .shelf-spine { background: #A8B89A; }
+:root[data-theme="night"] .start-book-card[data-theme="outsider"] .shelf-spine { background: #A8B4C8; }
+:root[data-theme="night"] .start-book-card[data-theme="money"] .shelf-spine { background: #D0B888; }
+:root[data-theme="night"] .start-book-card[data-theme="science"] .shelf-spine { background: #A8B8CC; }
+
+.start-book-card h3 {
+  font-size: 18px;
+  line-height: 1.22;
+  margin: 0;
+}
+
+.start-note {
+  margin: 8px 0 0;
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 1.45;
 }
 
 .companion-callout {
@@ -463,6 +513,7 @@
   .shelf-card h3 { font-size: 16px; }
   .pairing-books { grid-template-columns: 1fr; }
   .start-choices { grid-template-columns: 1fr; }
+  .start-books { grid-template-columns: 1fr; }
   .drawer-panel {
     top: auto;
     bottom: 0;

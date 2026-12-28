@@ -105,13 +105,14 @@
       var books = pairing.books.map(function (id) {
         var book = bookRecord(id);
         var onShelf = !!byId(state.data.books, id);
-        var tag = onShelf ? "button" : "div";
-        var extra = onShelf ? ' type="button" data-book-id="' + escapeHtml(id) + '"' : "";
+        var extra = onShelf
+          ? ' type="button" data-book-id="' + escapeHtml(id) + '"'
+          : ' type="button" disabled';
         return (
-          "<" + tag + ' class="pairing-book"' + extra + ">" +
+          '<button class="pairing-book"' + extra + ">" +
             "<h3>" + escapeHtml(book.title) + "</h3>" +
             "<p>" + escapeHtml(book.author) + "</p>" +
-          "</" + tag + ">"
+          "</button>"
         );
       }).join("");
       return (
@@ -145,12 +146,12 @@
     var cards = path.books.map(function (id) {
       var book = byId(state.data.books, id);
       return (
-        '<button class="shelf-card" type="button" data-theme="' + escapeHtml(book.theme) + '" data-book-id="' + escapeHtml(book.id) + '">' +
+        '<button class="start-book-card" type="button" data-theme="' + escapeHtml(book.theme) + '" data-book-id="' + escapeHtml(book.id) + '">' +
           '<span class="shelf-spine" aria-hidden="true"></span>' +
           '<span class="shelf-card-body">' +
             "<h3>" + escapeHtml(book.title) + "</h3>" +
             '<p class="shelf-author">' + escapeHtml(book.author) + "</p>" +
-            '<span class="shelf-theme">' + escapeHtml(book.note) + "</span>" +
+            '<p class="start-note">' + escapeHtml(book.note) + "</p>" +
           "</span>" +
         "</button>"
       );
@@ -184,7 +185,7 @@
     return "<ul>" + book.outlived.map(function (item) {
       var relation = item.relation === "direct" ? "Direct" : "Adjacent";
       return (
-        "<li><a href=\"" + escapeHtml(mapPath) + "\">" + escapeHtml(item.label) + "</a>" +
+        "<li><a href=\"" + escapeHtml(mapPath) + "#" + escapeHtml(item.id) + "\">" + escapeHtml(item.label) + "</a>" +
         '<span class="relation-tag">' + relation + "</span></li>"
       );
     }).join("") + "</ul>";
