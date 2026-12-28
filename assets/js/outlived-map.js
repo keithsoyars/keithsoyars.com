@@ -39,12 +39,23 @@
     return hay.indexOf(state.query) !== -1;
   }
 
-  function relatedIds(id) {
+  function connectedIds(id) {
     var ids = {};
-    state.data.threads.forEach(function (thread) {
-      if (thread.from === id) ids[thread.to] = true;
-      if (thread.to === id) ids[thread.from] = true;
-    });
+    var changed = true;
+    ids[id] = true;
+    while (changed) {
+      changed = false;
+      state.data.threads.forEach(function (thread) {
+        if (ids[thread.from] && !ids[thread.to]) {
+          ids[thread.to] = true;
+          changed = true;
+        }
+        if (ids[thread.to] && !ids[thread.from]) {
+          ids[thread.from] = true;
+          changed = true;
+        }
+      });
+    }
     return ids;
   }
 
@@ -99,7 +110,7 @@
   function renderMap() {
     var stage = $("map-stage");
     var visible = visibleThinkers();
-    var related = state.selectedId ? relatedIds(state.selectedId) : {};
+    var related = state.selectedId ? connectedIds(state.selectedId) : {};
     stage.querySelectorAll(".map-era").forEach(function (node) { node.remove(); });
 
     state.data.eras.forEach(function (era) {
@@ -158,15 +169,16 @@
     svg.setAttribute("height", stage.clientHeight);
     while (svg.firstChild) svg.removeChild(svg.firstChild);
 
+    var component = state.selectedId ? connectedIds(state.selectedId) : null;
     state.data.threads.forEach(function (thread) {
+      if (component && (!component[thread.from] || !component[thread.to])) return;
       var a = cardCenter(thread.from);
       var b = cardCenter(thread.to);
       if (!a || !b) return;
       var path = document.createElementNS("http://www.w3.org/2000/svg", "path");
       var midY = (a.y + b.y) / 2;
       path.setAttribute("d", "M " + a.x + " " + a.y + " C " + a.x + " " + midY + ", " + b.x + " " + midY + ", " + b.x + " " + b.y);
-      var active = state.selectedId && (thread.from === state.selectedId || thread.to === state.selectedId);
-      if (active) path.classList.add("is-active");
+      if (component) path.classList.add("is-active");
       svg.appendChild(path);
     });
   }
@@ -175,10 +187,11 @@
     var list = $("thread-list");
     list.innerHTML = "";
     var visibleIds = {};
+    var component = state.selectedId ? connectedIds(state.selectedId) : null;
     visibleThinkers().forEach(function (t) { visibleIds[t.id] = true; });
     state.data.threads.forEach(function (thread) {
       if (!visibleIds[thread.from] || !visibleIds[thread.to]) return;
-      if (state.selectedId && thread.from !== state.selectedId && thread.to !== state.selectedId) return;
+      if (component && (!component[thread.from] || !component[thread.to])) return;
       var from = thinkerById(thread.from);
       var to = thinkerById(thread.to);
       var li = document.createElement("li");
@@ -248,10 +261,10 @@
       links += "<a class=\"read-link\" href=\"" + thinker.path + "\">Open the episode page →</a>";
     }
     if (thinker.youtubeWatch) {
-      links += "<a href=\"" + thinker.youtubeWatch + "\" target=\"_blank\" rel=\"noopener noreferrer\">Watch on YouTube</a>";
+      links += "<a class=\"read-link\" href=\"" + thinker.youtubeWatch + "\" target=\"_blank\" rel=\"noopener noreferrer\">Watch on YouTube</a>";
     }
     if (thinker.xVideo) {
-      links += "<a href=\"" + thinker.xVideo + "\" target=\"_blank\" rel=\"noopener noreferrer\">Watch on X</a>";
+      links += "<a class=\"read-link\" href=\"" + thinker.xVideo + "\" target=\"_blank\" rel=\"noopener noreferrer\">Watch on X</a>";
     }
 
     body.innerHTML =
