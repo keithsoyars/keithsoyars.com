@@ -281,7 +281,6 @@
     state.data = data;
     $("reading-title").textContent = data.page.title;
     $("reading-dek").textContent = data.page.dek;
-    $("reading-preview").textContent = data.page.previewNote;
     $("companion-essay").setAttribute("href", data.page.essayPath);
     $("companion-essay").textContent = data.page.essayTitle;
     renderThemeTabs();

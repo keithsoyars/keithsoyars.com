@@ -12,5 +12,5 @@
 /outlived/vavilov /outlived/vavilov/ 200
 /outlived/map /outlived/map/ 200
 
-# Serve the reading-shelf preview with HTTP 200 whether or not the URL has a trailing slash.
+# Serve the reading shelf with HTTP 200 whether or not the URL has a trailing slash.
 /reading /reading/ 200
