@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>(function(){var d=document.documentElement;try{var t=localStorage.getItem('ks-theme');if(t!=='paper'&&t!=='day'&&t!=='night'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'night':'paper';}d.setAttribute('data-theme',t);}catch(e){d.setAttribute('data-theme','paper');}})();</script>
+  <title>Books That Shaped Me — Preview — Keith Soyars</title>
+  <meta name="description" content="A preview shelf of books that shaped Keith Soyars: forty titles, five themes, and twelve unlikely pairings.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://keithsoyars.com/reading/">
+  <meta name="author" content="Keith Soyars">
+  <meta name="theme-color" content="#FBF7EF">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/source-serif-4-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/fraunces-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/reading.css">
+  <meta property="og:site_name" content="Keith Soyars">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Books That Shaped Me — Preview — Keith Soyars">
+  <meta property="og:description" content="A preview shelf of books that shaped Keith Soyars: forty titles, five themes, and twelve unlikely pairings.">
+  <meta property="og:url" content="https://keithsoyars.com/reading/">
+  <meta property="og:image" content="https://keithsoyars.com/assets/images/og-default.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Keith Soyars — Essays on reading, human nature, and the ideas that shape how we see, with his two book covers">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@Keithmmb">
+  <meta name="twitter:creator" content="@Keithmmb">
+  <meta name="twitter:title" content="Books That Shaped Me — Preview — Keith Soyars">
+  <meta name="twitter:description" content="A preview shelf of books that shaped Keith Soyars: forty titles, five themes, and twelve unlikely pairings.">
+  <meta name="twitter:image" content="https://keithsoyars.com/assets/images/og-default.jpg">
+  <script src="/assets/js/site.js" defer></script>
+  <script src="/assets/js/reading.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/">Keith Soyars</a>
+      <div class="header-tools">
+        <nav class="site-nav" aria-label="Main">
+          <a href="/essays/">Essays</a>
+          <a href="/books/">Books</a>
+          <a href="/about/">About</a>
+          <a href="/outlived/">Outlived</a>
+          <a href="/third-round/">The Third Round</a>
+        </nav>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Color theme: Paper. Switch to Day." title="Color theme: Paper" hidden><span class="theme-dot" aria-hidden="true"></span><span data-theme-name>Paper</span></button>
+      </div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="wrap-reading">
+      <p class="reading-kicker">Reading shelf</p>
+      <p class="reading-preview" id="reading-preview">Preview only. This shelf is not published yet.</p>
+      <h1 class="reading-title" id="reading-title">Books That Shaped Me</h1>
+      <p class="reading-dek" id="reading-dek">Forty books, five shelves, and a few pairings that rarely sit together.</p>
+
+      <div class="reading-views" id="reading-views" role="tablist" aria-label="Shelf views">
+        <button type="button" role="tab" id="tab-shelf" data-view="shelf" aria-controls="view-shelf" aria-selected="true">The shelf</button>
+        <button type="button" role="tab" id="tab-pairings" data-view="pairings" aria-controls="view-pairings" aria-selected="false">Unlikely pairings</button>
+        <button type="button" role="tab" id="tab-start" data-view="start" aria-controls="view-start" aria-selected="false">Where should I start?</button>
+      </div>
+
+      <section id="view-shelf" role="tabpanel" aria-labelledby="tab-shelf">
+        <div class="shelf-toolbar">
+          <div class="search-field">
+            <label for="shelf-search">Search by title, author, or topic</label>
+            <input id="shelf-search" type="search" placeholder="Yalom, mortality, strength…" autocomplete="off">
+          </div>
+          <div class="theme-tabs" id="theme-tabs" role="tablist" aria-label="Book themes"></div>
+        </div>
+        <p class="shelf-status" id="shelf-status" aria-live="polite">Loading the shelf…</p>
+        <ul class="book-shelf" id="book-shelf"></ul>
+        <p class="empty-shelf" id="empty-shelf" hidden>No books match that search.</p>
+      </section>
+
+      <section id="view-pairings" role="tabpanel" aria-labelledby="tab-pairings" hidden>
+        <p class="start-intro">Twelve pairings of books that rarely sit together. Each one has a hook and a short thesis.</p>
+        <div class="pairings-list" id="pairings-list"></div>
+      </section>
+
+      <section id="view-start" role="tabpanel" aria-labelledby="tab-start" hidden>
+        <p class="start-intro">Pick what you are curious about. Two taps: a question, then a book.</p>
+        <div class="start-choices" id="start-choices"></div>
+        <div class="start-results" id="start-results" hidden></div>
+      </section>
+
+      <aside class="companion-callout" aria-labelledby="companion-title">
+        <p class="label" id="companion-title">A companion essay</p>
+        <h2>The strength to stay with a book</h2>
+        <p>This shelf is a map of books that stayed. The essay behind it is about building the strength to actually read them.</p>
+        <a class="read-link" id="companion-essay" href="/essays/building-the-strength-to-read-the-book/">Building the Strength to Read the Book →</a>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <nav aria-label="Footer">
+      <a href="/essays/">Essays</a><span class="sep" aria-hidden="true">·</span>
+      <a href="/books/">Books</a><span class="sep" aria-hidden="true">·</span>
+      <a href="/about/">About</a><span class="sep" aria-hidden="true">·</span>
+      <a href="/outlived/">Outlived</a><span class="sep" aria-hidden="true">·</span>
+      <a href="/rss.xml">Full-text RSS</a><span class="sep" aria-hidden="true">·</span>
+      <a href="https://www.amazon.com/stores/author/B0HW2MSX62" target="_blank" rel="me noopener noreferrer">Amazon Author page</a><span class="sep" aria-hidden="true">·</span>
+      <a href="https://x.com/Keithmmb" rel="me">@Keithmmb on X</a>
+    </nav>
+    <p class="copy">© 2026 Keith Soyars</p>
+  </footer>
+
+  <div class="book-drawer" id="book-drawer" hidden>
+    <button class="drawer-backdrop" id="drawer-backdrop" type="button" aria-label="Close book details"></button>
+    <div class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+      <button class="drawer-close" id="drawer-close" type="button">Close</button>
+      <p class="label" id="drawer-theme"></p>
+      <h2 id="drawer-title"></h2>
+      <p class="drawer-author" id="drawer-author"></p>
+      <p class="drawer-note" id="drawer-note"></p>
+      <div class="drawer-block">
+        <h3>Outlived</h3>
+        <div id="drawer-outlived"></div>
+      </div>
+      <div class="drawer-block">
+        <h3>Unlikely pairing</h3>
+        <div id="drawer-pairings"></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
