@@ -16,18 +16,18 @@
       "publishedDisplay": "December 27, 2026",
       "path": "/outlived/vavilov",
       "canonical": "https://keithsoyars.com/outlived/vavilov",
-      "youtubeId": "iQrACX9tnDw",
-      "youtubeEmbed": "https://www.youtube.com/embed/iQrACX9tnDw",
-      "youtubeWatch": "https://youtu.be/iQrACX9tnDw",
+      "youtubeId": "bM6rOfKpU6U",
+      "youtubeEmbed": "https://www.youtube.com/embed/bM6rOfKpU6U",
+      "youtubeWatch": "https://youtu.be/bM6rOfKpU6U",
       "xVideo": "https://x.com/Keithmmb/status/2137232046359544041",
-      "duration": "9:48",
+      "duration": "10:57",
       "chapters": [
         { "time": "00:00", "seconds": 0, "title": "The Living Library" },
-        { "time": "01:22", "seconds": 82, "title": "Five Continents" },
-        { "time": "02:54", "seconds": 174, "title": "The Pyre" },
-        { "time": "04:19", "seconds": 259, "title": "Saratov" },
-        { "time": "05:42", "seconds": 342, "title": "The Quiet Guard" },
-        { "time": "08:03", "seconds": 483, "title": "What Outlived Them" }
+        { "time": "01:26", "seconds": 86, "title": "Five Continents" },
+        { "time": "03:13", "seconds": 193, "title": "The Pyre" },
+        { "time": "04:47", "seconds": 287, "title": "Saratov" },
+        { "time": "06:22", "seconds": 382, "title": "The Quiet Guard" },
+        { "time": "09:00", "seconds": 540, "title": "What Outlived Them" }
       ]
     }
   ]
