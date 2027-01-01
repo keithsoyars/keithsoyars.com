@@ -225,6 +225,7 @@ h1, h2, h3 { font-family: "Fraunces", "Iowan Old Style", Palatino, Georgia, seri
 .prose p { margin: 0 0 1em; font-size: 19.5px; }
 .prose ul { padding-left: 1.2em; margin: 0 0 1em; }
 .prose li { margin: 0 0 .3em; }
+.prose.about-contact { margin-top: 28px; }
 .link-row { display: flex; flex-wrap: wrap; gap: 0 22px; }
 
 /* ---------- Signup ---------- */
