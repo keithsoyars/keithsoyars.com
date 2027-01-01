@@ -15,6 +15,7 @@ keithsoyars-site/
 │   └── building-the-strength-to-read-the-book/
 │       └── index.html              Essay #1
 ├── books/index.html                Books & The Reader's Companion
+├── subscribed/index.html           Newsletter welcome page (noindex; not in nav or sitemap)
 ├── about/index.html                About
 ├── outlived/
 │   ├── index.html                  Outlived documentary series
@@ -64,6 +65,8 @@ Every signup form posts to Buttondown:
 - `outlived/vavilov/index.html`
 
 If the Buttondown account ends up with a different username, replace `embed-subscribe/keithsoyars` with `embed-subscribe/YOUR-USERNAME` in those files (one find-and-replace across the repo). The Buttondown account has not been created yet, so the form will not accept signups until it exists and the username matches.
+
+The confirmation redirect is a Buttondown account setting, not a hidden field in these forms. After a subscriber confirms, Buttondown should send them to `https://keithsoyars.com/subscribed/`. Set that URL in Buttondown under Settings → Subscribing (confirmation redirect), or with the newsletter field `subscription_confirmation_redirect_url`. The site forms only post the email address.
 
 ## Reading settings
 

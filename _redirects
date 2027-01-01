@@ -15,3 +15,6 @@
 
 # Serve the reading shelf with HTTP 200 whether or not the URL has a trailing slash.
 /reading /reading/ 200
+
+# Serve the newsletter welcome page with HTTP 200 whether or not the URL has a trailing slash.
+/subscribed /subscribed/ 200
