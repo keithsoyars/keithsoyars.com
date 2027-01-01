@@ -10,6 +10,8 @@ keithsoyars-site/
 ├── 404.html                        Not-found page (Cloudflare Pages serves this automatically)
 ├── essays/
 │   ├── index.html                  Essays archive
+│   ├── letting-ideas-die/
+│   │   └── index.html              Essay #2
 │   └── building-the-strength-to-read-the-book/
 │       └── index.html              Essay #1
 ├── books/index.html                Books & The Reader's Companion
@@ -55,12 +57,13 @@ Every signup form posts to Buttondown:
 - `index.html`
 - `essays/index.html`
 - `essays/building-the-strength-to-read-the-book/index.html`
+- `essays/letting-ideas-die/index.html`
 - `books/index.html`
 - `about/index.html`
 - `outlived/index.html`
 - `outlived/vavilov/index.html`
 
-If the Buttondown account ends up with a different username, replace `embed-subscribe/keithsoyars` with `embed-subscribe/YOUR-USERNAME` in those seven files (one find-and-replace across the repo). The Buttondown account has not been created yet, so the form will not accept signups until it exists and the username matches.
+If the Buttondown account ends up with a different username, replace `embed-subscribe/keithsoyars` with `embed-subscribe/YOUR-USERNAME` in those files (one find-and-replace across the repo). The Buttondown account has not been created yet, so the form will not accept signups until it exists and the username matches.
 
 ## Reading settings
 

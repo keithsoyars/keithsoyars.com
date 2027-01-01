@@ -201,6 +201,9 @@ h1, h2, h3 { font-family: "Fraunces", "Iowan Old Style", Palatino, Georgia, seri
 .essay-end { font-style: italic; color: var(--muted); }
 
 /* Optional audio: rendered only when an essay supplies a real recording */
+.essay-cover { margin: 0 0 22px; }
+.essay-cover img { width: 100%; height: auto; }
+
 .essay-audio { margin: 0 0 26px; padding: 12px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
 .essay-audio .label { display: block; margin-bottom: 8px; }
 .essay-audio audio { width: 100%; max-width: 100%; min-height: 44px; }
@@ -277,6 +280,7 @@ h1, h2, h3 { font-family: "Fraunces", "Iowan Old Style", Palatino, Georgia, seri
   .essay-head { margin-top: 0; }
   .essay-meta .byline { margin-bottom: 14px; }
   .essay-meta .byline { font-size: 15px; }
+  .essay-cover { margin-bottom: 18px; }
   .essay-audio { margin-bottom: 22px; }
   .essay-audio-meta { font-size: 14.5px; }
   :root { --essay-size: 18.5px; }
