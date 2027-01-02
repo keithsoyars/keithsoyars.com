@@ -2,6 +2,7 @@
 /third-round /third-round/ 200
 /third-round/case-file /third-round/case-file/ 200
 /third-round/privacy-policy /third-round/privacy-policy/ 200
+/third-round/stress-test /third-round/stress-test/ 200
 
 # Redirect the unhyphenated Third Round alias to the canonical landing URL.
 /thirdround /third-round/ 301
